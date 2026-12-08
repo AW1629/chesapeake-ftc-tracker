@@ -1,0 +1,2861 @@
+{
+  "season": 2026,
+  "region": "USCHS",
+  "updatedAt": "2026-12-08T02:29:30.238194+00:00",
+  "events": [
+    {
+      "code": "USCHSABKO",
+      "name": "CONVERGE Center Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSARQ1",
+      "name": "Arlington VA Qualifier I",
+      "type": "2",
+      "dateStart": "2027-01-23T00:00:00",
+      "dateEnd": "2027-01-23T00:00:00",
+      "teams": [
+        4634,
+        5904,
+        6341,
+        11525,
+        11534,
+        13353,
+        14691,
+        16129,
+        16598,
+        17682,
+        18264,
+        20127,
+        21587,
+        22777,
+        23377,
+        24220,
+        24227,
+        24579,
+        26651,
+        27163,
+        27194,
+        27662,
+        30614,
+        31084,
+        31656,
+        31864,
+        35790,
+        35826,
+        36150,
+        36737,
+        36862,
+        36907,
+        37083,
+        37084,
+        37114,
+        37240,
+        37705,
+        37793,
+        38226,
+        38389
+      ]
+    },
+    {
+      "code": "USCHSARQ2",
+      "name": "Arlington VA Qualifier II",
+      "type": "2",
+      "dateStart": "2027-01-24T00:00:00",
+      "dateEnd": "2027-01-24T00:00:00",
+      "teams": [
+        4991,
+        7518,
+        9530,
+        11112,
+        12096,
+        13100,
+        14315,
+        14607,
+        18230,
+        20337,
+        22022,
+        22200,
+        23741,
+        23975,
+        24128,
+        24179,
+        24521,
+        25149,
+        25657,
+        26115,
+        26163,
+        26746,
+        27255,
+        27377,
+        27386,
+        27489,
+        27662,
+        31035,
+        31870,
+        32236,
+        32326,
+        32395,
+        34187,
+        36855,
+        37391,
+        37623,
+        38128,
+        38226,
+        38644,
+        38778
+      ]
+    },
+    {
+      "code": "USCHSBAQ",
+      "name": "Baltimore Qualifier I",
+      "type": "2",
+      "dateStart": "2027-01-16T00:00:00",
+      "dateEnd": "2027-01-16T00:00:00",
+      "teams": [
+        607,
+        8009,
+        8582,
+        9770,
+        10833,
+        11695,
+        16270,
+        16943,
+        19642,
+        20343,
+        22006,
+        22554,
+        23549,
+        25611,
+        31864,
+        31870,
+        31944,
+        35715,
+        36516,
+        36840,
+        37041,
+        37215,
+        37216,
+        38708
+      ]
+    },
+    {
+      "code": "USCHSBAQ2",
+      "name": "Baltimore Qualifier II",
+      "type": "2",
+      "dateStart": "2027-01-17T00:00:00",
+      "dateEnd": "2027-01-17T00:00:00",
+      "teams": [
+        6390,
+        8479,
+        9338,
+        9530,
+        10001,
+        10833,
+        11500,
+        15008,
+        16922,
+        17394,
+        18996,
+        20123,
+        23741,
+        24177,
+        25780,
+        26746,
+        26886,
+        31035,
+        31071,
+        35812,
+        36150,
+        37214,
+        37393,
+        38490
+      ]
+    },
+    {
+      "code": "USCHSBLKO",
+      "name": "Blacksburg Middle School Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSCHQ1",
+      "name": "Charlottesville Qualifier I",
+      "type": "2",
+      "dateStart": "2026-12-12T00:00:00",
+      "dateEnd": "2026-12-12T00:00:00",
+      "teams": [
+        2898,
+        4634,
+        7953,
+        8094,
+        8095,
+        8630,
+        9064,
+        12718,
+        14575,
+        15360,
+        16537,
+        16774,
+        17682,
+        18835,
+        19873,
+        20241,
+        20690,
+        22682,
+        24225,
+        25189,
+        25653,
+        25986,
+        26394,
+        26502,
+        31201,
+        31669,
+        31711,
+        31937,
+        32188,
+        32415,
+        32511,
+        35800,
+        37599,
+        37823,
+        38851
+      ]
+    },
+    {
+      "code": "USCHSCHQ2",
+      "name": "Charlottesville Qualifier II",
+      "type": "2",
+      "dateStart": "2026-12-13T00:00:00",
+      "dateEnd": "2026-12-13T00:00:00",
+      "teams": [
+        4970,
+        6383,
+        6417,
+        7039,
+        7080,
+        8535,
+        11112,
+        13804,
+        14253,
+        15317,
+        16720,
+        17774,
+        18442,
+        20194,
+        20257,
+        20342,
+        21587,
+        23382,
+        24521,
+        24579,
+        25780,
+        26886,
+        27475,
+        30348,
+        30614,
+        30623,
+        30748,
+        30819,
+        31904,
+        31944,
+        32419,
+        35826,
+        36149,
+        36907,
+        36908,
+        37041
+      ]
+    },
+    {
+      "code": "USCHSCMP",
+      "name": "Chesapeake Championship",
+      "type": "4",
+      "dateStart": "2027-02-06T00:00:00",
+      "dateEnd": "2027-02-07T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSHAKO",
+      "name": "The Gathering Place Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSLAKO",
+      "name": "Johns Hopkins University Applied Physics Laboratory - Building 201 (Semmel Center) Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSLYQ",
+      "name": "Lynchburg Qualifier I",
+      "type": "2",
+      "dateStart": "2027-01-23T00:00:00",
+      "dateEnd": "2027-01-23T00:00:00",
+      "teams": [
+        7,
+        2898,
+        4924,
+        6383,
+        7278,
+        7729,
+        7953,
+        8535,
+        8582,
+        8702,
+        9064,
+        9770,
+        14597,
+        15317,
+        15360,
+        16537,
+        17548,
+        17774,
+        18835,
+        19873,
+        20690,
+        22565,
+        25724,
+        26054,
+        26079,
+        26502,
+        30460,
+        30626,
+        31201,
+        31669,
+        31937,
+        32188,
+        32415,
+        36668,
+        37599,
+        38651,
+        38851
+      ]
+    },
+    {
+      "code": "USCHSLYQ2",
+      "name": "Lynchburg Qualifier II",
+      "type": "2",
+      "dateStart": "2027-01-24T00:00:00",
+      "dateEnd": "2027-01-24T00:00:00",
+      "teams": [
+        194,
+        354,
+        1885,
+        2930,
+        4970,
+        6158,
+        7039,
+        7080,
+        16605,
+        17709,
+        20194,
+        20342,
+        20675,
+        20714,
+        21358,
+        23382,
+        23565,
+        23566,
+        23567,
+        23928,
+        24158,
+        24219,
+        25986,
+        26309,
+        26502,
+        26873,
+        27019,
+        30348,
+        30623,
+        31811,
+        32086,
+        35773,
+        35800,
+        36908,
+        37452,
+        38161
+      ]
+    },
+    {
+      "code": "USCHSMAQ1",
+      "name": "Manassas Qualifier I",
+      "type": "2",
+      "dateStart": "2026-12-12T00:00:00",
+      "dateEnd": "2026-12-12T00:00:00",
+      "teams": [
+        7,
+        194,
+        226,
+        354,
+        369,
+        1885,
+        2818,
+        4234,
+        7729,
+        11534,
+        13353,
+        16129,
+        23549,
+        23565,
+        23566,
+        23567,
+        24179,
+        24420,
+        25724,
+        26651,
+        26873,
+        27255,
+        30329,
+        31084,
+        31828,
+        35790,
+        35812,
+        36773,
+        37083,
+        37084,
+        37114,
+        37209,
+        37452,
+        37793,
+        38033,
+        38189
+      ]
+    },
+    {
+      "code": "USCHSMAQ2",
+      "name": "Manassas Qualifier II",
+      "type": "2",
+      "dateStart": "2026-12-13T00:00:00",
+      "dateEnd": "2026-12-13T00:00:00",
+      "teams": [
+        519,
+        607,
+        5709,
+        5904,
+        6341,
+        9073,
+        13100,
+        14691,
+        19458,
+        22022,
+        22777,
+        23541,
+        24128,
+        24227,
+        25611,
+        26073,
+        26079,
+        26115,
+        26650,
+        30626,
+        31071,
+        31656,
+        32395,
+        36668,
+        36840,
+        36862,
+        37216,
+        37240,
+        37391,
+        37623,
+        37824,
+        38044,
+        38389,
+        38529,
+        38644,
+        38778
+      ]
+    },
+    {
+      "code": "USCHSMAQ3",
+      "name": "Martinsville Qualifier I",
+      "type": "2",
+      "dateStart": "2027-01-09T00:00:00",
+      "dateEnd": "2027-01-09T00:00:00",
+      "teams": [
+        4924,
+        8094,
+        8630,
+        9073,
+        13100,
+        13353,
+        13804,
+        14575,
+        14597,
+        16605,
+        16720,
+        17548,
+        18996,
+        20241,
+        20675,
+        20714,
+        21358,
+        22682,
+        23669,
+        23840,
+        24219,
+        25189,
+        25611,
+        25653,
+        27075,
+        27255,
+        27377,
+        27475,
+        27662,
+        30460,
+        31251,
+        31711,
+        35773,
+        36908
+      ]
+    },
+    {
+      "code": "USCHSMOKO",
+      "name": "STEMpact WV - Physics Building Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSMOQ",
+      "name": "Moorefield Qualifier I(Snow Date) ",
+      "type": "2",
+      "dateStart": "2027-01-30T00:00:00",
+      "dateEnd": "2027-01-30T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSMOQ2",
+      "name": "Moorefield Qualifier II(Snow Date) ",
+      "type": "2",
+      "dateStart": "2027-01-31T00:00:00",
+      "dateEnd": "2027-01-31T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSPOQ1",
+      "name": "Powhatan Qualifier I",
+      "type": "2",
+      "dateStart": "2026-12-05T00:00:00",
+      "dateEnd": "2026-12-05T00:00:00",
+      "teams": [
+        293,
+        3116,
+        3583,
+        3796,
+        5178,
+        6158,
+        7278,
+        12838,
+        14691,
+        15371,
+        16067,
+        16537,
+        16774,
+        17682,
+        20690,
+        23218,
+        23840,
+        24225,
+        24977,
+        25653,
+        26054,
+        26309,
+        26394,
+        27163,
+        27248,
+        30623,
+        31071,
+        31251,
+        31711,
+        31871,
+        31904,
+        32086,
+        32161,
+        32511,
+        37149,
+        38651
+      ]
+    },
+    {
+      "code": "USCHSPOQ2",
+      "name": "Powhatan Qualifier II",
+      "type": "2",
+      "dateStart": "2026-12-06T00:00:00",
+      "dateEnd": "2026-12-06T00:00:00",
+      "teams": [
+        226,
+        369,
+        3804,
+        7039,
+        8535,
+        8630,
+        11112,
+        12096,
+        16605,
+        18442,
+        22200,
+        23382,
+        23669,
+        23975,
+        24219,
+        25657,
+        26073,
+        26394,
+        26886,
+        27377,
+        30387,
+        30681,
+        30747,
+        30748,
+        31869,
+        31871,
+        32236,
+        32326,
+        33629,
+        34085,
+        35715,
+        35773,
+        36149,
+        37214,
+        37216,
+        38128
+      ]
+    },
+    {
+      "code": "USCHSRIKO",
+      "name": "Richmond, VA Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSUBKO",
+      "name": "Francis Scott Key High School Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSUBQ1",
+      "name": "Union Bridge Qualifier I",
+      "type": "2",
+      "dateStart": "2027-01-09T00:00:00",
+      "dateEnd": "2027-01-09T00:00:00",
+      "teams": [
+        226,
+        369,
+        519,
+        2818,
+        3583,
+        3796,
+        4451,
+        5014,
+        5178,
+        5225,
+        6417,
+        11500,
+        11525,
+        13463,
+        15008,
+        16270,
+        16598,
+        16922,
+        18264,
+        19458,
+        20127,
+        21828,
+        22554,
+        23975,
+        24177,
+        24420,
+        25149,
+        27386,
+        27427,
+        30329,
+        30387,
+        31811,
+        31828,
+        32161,
+        36516,
+        36737,
+        36855,
+        37209,
+        37705,
+        38147
+      ]
+    },
+    {
+      "code": "USCHSUBQ2",
+      "name": "Union Bridge Qualifier II",
+      "type": "2",
+      "dateStart": "2027-01-10T00:00:00",
+      "dateEnd": "2027-01-10T00:00:00",
+      "teams": [
+        4234,
+        6390,
+        6406,
+        8479,
+        10001,
+        10216,
+        12096,
+        17219,
+        17477,
+        18442,
+        19642,
+        19876,
+        21587,
+        23362,
+        23377,
+        24463,
+        26073,
+        26163,
+        26650,
+        26826,
+        27163,
+        27194,
+        27489,
+        30626,
+        30736,
+        30747,
+        30819,
+        31161,
+        32086,
+        33629,
+        35715,
+        36773,
+        37214,
+        37393,
+        37824,
+        38033,
+        38044,
+        38161,
+        38529,
+        38708
+      ]
+    },
+    {
+      "code": "USCHSVBQ",
+      "name": "Virginia Beach Qualifier",
+      "type": "2",
+      "dateStart": "2027-01-17T00:00:00",
+      "dateEnd": "2027-01-17T00:00:00",
+      "teams": [
+        293,
+        2930,
+        3116,
+        3804,
+        8095,
+        8702,
+        12838,
+        13270,
+        13463,
+        15371,
+        16067,
+        22565,
+        23218,
+        23541,
+        23840,
+        23928,
+        24220,
+        24977,
+        27019,
+        27075,
+        27164,
+        27248,
+        27427,
+        30348,
+        30681,
+        31161,
+        31251,
+        31869,
+        32034,
+        32035,
+        35763,
+        35826,
+        36907,
+        37149,
+        37491,
+        38189
+      ]
+    },
+    {
+      "code": "USCHSWAKO",
+      "name": "DC International School Kickoff",
+      "type": "12",
+      "dateStart": "2026-09-12T00:00:00",
+      "dateEnd": "2026-09-12T00:00:00",
+      "teams": []
+    },
+    {
+      "code": "USCHSWAQ2",
+      "name": "Washington DC Qualifier II",
+      "type": "2",
+      "dateStart": "2026-12-06T00:00:00",
+      "dateEnd": "2026-12-06T00:00:00",
+      "teams": [
+        4991,
+        10216,
+        12718,
+        13270,
+        14315,
+        14607,
+        17219,
+        17394,
+        17477,
+        17709,
+        18230,
+        20123,
+        20337,
+        21828,
+        23362,
+        24220,
+        24521,
+        27164,
+        30736,
+        32034,
+        32035,
+        34187,
+        37491,
+        37823
+      ]
+    },
+    {
+      "code": "USCHSWDQ",
+      "name": "Washington DC Qualifier I",
+      "type": "2",
+      "dateStart": "2026-12-05T00:00:00",
+      "dateEnd": "2026-12-05T00:00:00",
+      "teams": [
+        4451,
+        5014,
+        5225,
+        5709,
+        6406,
+        7518,
+        8702,
+        9338,
+        14253,
+        18996,
+        19876,
+        20257,
+        20343,
+        22565,
+        23928,
+        24158,
+        24463,
+        26826,
+        27019,
+        27075,
+        32419,
+        35763,
+        37215,
+        38490
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "teamNumber": 7,
+      "nameShort": "Tactical Sheep",
+      "city": "Aberdeen Proving Ground",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 194,
+      "nameShort": "Black Jack",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 226,
+      "nameShort": "Oakton Cougar Robotics 226",
+      "city": "Vienna",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 293,
+      "nameShort": "Dolphin Tech Force",
+      "city": "Virginia Beach",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 354,
+      "nameShort": "UltraViolet",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 369,
+      "nameShort": "Oakton Cougar Robotics 369",
+      "city": "Vienna",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 519,
+      "nameShort": "Epsilon Delta Too",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 607,
+      "nameShort": "Dragoneers",
+      "city": "Ellicot City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 1885,
+      "nameShort": "Bobcats ASPIRE",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 2818,
+      "nameShort": "G-FORCE",
+      "city": "Mc Henry",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 2898,
+      "nameShort": "The BaronBots",
+      "city": "Dyke",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 2930,
+      "nameShort": "Team Cookie Monster",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 3116,
+      "nameShort": "Robo Warriors",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 3583,
+      "nameShort": "Cybirds",
+      "city": "Edgewater",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 3796,
+      "nameShort": "Talons",
+      "city": "Edgewater",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 3804,
+      "nameShort": "Team Snuffleupagus",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 4234,
+      "nameShort": "Engineered Chaos",
+      "city": "Aberdeen Proving Ground",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 4451,
+      "nameShort": "Fighting Foxes",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 4634,
+      "nameShort": "FROGbots - Purple",
+      "city": "Gainesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 4924,
+      "nameShort": "Red Beard Pandas",
+      "city": "Christiansburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 4970,
+      "nameShort": "Loose Screws",
+      "city": "Crozet",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 4991,
+      "nameShort": "Gear Freaks",
+      "city": "Eldersburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 5014,
+      "nameShort": "Future Gadget Lab",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 5178,
+      "nameShort": "Mech Hawks",
+      "city": "Edgewater",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 5225,
+      "nameShort": "The Best Friends",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 5709,
+      "nameShort": "Gators",
+      "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 5904,
+      "nameShort": "Symphony Dolphins",
+      "city": "Oakton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 6158,
+      "nameShort": "Spartabots",
+      "city": "Henrico",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 6341,
+      "nameShort": "The Tamimers",
+      "city": "Oakton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 6383,
+      "nameShort": "HCPS Robotics - Error Code 301",
+      "city": "Harrisonburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 6390,
+      "nameShort": "Falcons",
+      "city": "Finksburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 6406,
+      "nameShort": "First Tech Coyotes",
+      "city": "Clarksburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 6417,
+      "nameShort": "Blu Cru",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7039,
+      "nameShort": "Lord of the Bricks",
+      "city": "Mechanicsville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7080,
+      "nameShort": "BACON",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7278,
+      "nameShort": "LibraryBots",
+      "city": "Chesterfield",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7518,
+      "nameShort": "QO CouGears",
+      "city": "Gaithersburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7729,
+      "nameShort": "Seahawks Robotics",
+      "city": "Reston",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7953,
+      "nameShort": "Vertigo",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8009,
+      "nameShort": "DeltaV",
+      "city": "BALTIMORE",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8094,
+      "nameShort": "Robotic Rampage",
+      "city": "Salem",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8095,
+      "nameShort": "NA TECH",
+      "city": "Norfolk",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8479,
+      "nameShort": "RoboCavs Gold",
+      "city": "Sykesville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8535,
+      "nameShort": "Shark Bytes",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8582,
+      "nameShort": "Heavy Metal",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8630,
+      "nameShort": "Sparky Jr.",
+      "city": "Henrico",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8702,
+      "nameShort": "Duck Tape",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 9064,
+      "nameShort": "Firefly",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 9073,
+      "nameShort": "Knightrix",
+      "city": "Chantilly",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 9338,
+      "nameShort": "Lightning Coalition Robotics",
+      "city": "Annapolis",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 9530,
+      "nameShort": "Honey Nut Gearios",
+      "city": "Centreville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 9770,
+      "nameShort": "Techtonic",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 10001,
+      "nameShort": "RoboCavs Silver",
+      "city": "Sykesville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 10216,
+      "nameShort": "SpiderByte",
+      "city": "Laurel",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 10833,
+      "nameShort": "Robo-Scorps",
+      "city": "Columbia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 11112,
+      "nameShort": "RoboLords",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 11500,
+      "nameShort": "Please Work This Time!",
+      "city": "Catonsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 11525,
+      "nameShort": "Minerva's Mechanics",
+      "city": "Brunswick",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 11534,
+      "nameShort": "Bot Brigade Quartic",
+      "city": "California",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 11695,
+      "nameShort": "Coco's Coders",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 12096,
+      "nameShort": "Absolute Zero",
+      "city": "Sterling",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 12718,
+      "nameShort": "St. Andrew's Lion's Claw (FTC)",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 12838,
+      "nameShort": "LHS Kinetic Storm",
+      "city": "Irvington",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 13100,
+      "nameShort": "47 Beavers",
+      "city": "Boyds",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 13270,
+      "nameShort": "Electric Slide",
+      "city": "Owings Mills",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 13353,
+      "nameShort": "Circuit Breakers",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 13463,
+      "nameShort": "Wired Cats",
+      "city": "Columbia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 13804,
+      "nameShort": "Powhatan SPEAR  ",
+      "city": "Powhatan",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 14253,
+      "nameShort": "Magic School Bots",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 14315,
+      "nameShort": "MobiUs",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 14575,
+      "nameShort": "(LDN-05) Capital Bots",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 14597,
+      "nameShort": "PC Rocket Robotics",
+      "city": "Stuart",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 14607,
+      "nameShort": "Robot Uprising",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 14691,
+      "nameShort": "Mechanical Mafia",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 15008,
+      "nameShort": "403 Team Forbidden",
+      "city": "Pikesville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 15317,
+      "nameShort": "HCPS Robotics - Error Code 404",
+      "city": "Harrisonburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 15360,
+      "nameShort": "Paradigm Break",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 15371,
+      "nameShort": "O.A.K.S.",
+      "city": "Norfolk",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16067,
+      "nameShort": "Retronic Lions Purple",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16129,
+      "nameShort": "Buzzerz",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16270,
+      "nameShort": "Gaelstrom",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16537,
+      "nameShort": "LOGICoyote",
+      "city": "Lanexa",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16598,
+      "nameShort": "Fairfax Roarbotics",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16605,
+      "nameShort": "YogicTransformers",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16720,
+      "nameShort": "Powhatan ARROWS",
+      "city": "Powhatan",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16774,
+      "nameShort": "Raider Robotics",
+      "city": "Norton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16922,
+      "nameShort": "The Chainsaw Cats",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16943,
+      "nameShort": "BioBlazers",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17219,
+      "nameShort": "SpiderBits",
+      "city": "Laurel",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17394,
+      "nameShort": "Lithium Lions",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17477,
+      "nameShort": "Kettle 4 the Medal",
+      "city": "Union Bridge",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17548,
+      "nameShort": "Bland County Sci-Tec CyberBears",
+      "city": "Rocky Gap",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17682,
+      "nameShort": "TimberX",
+      "city": "Woodberry Forest",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17709,
+      "nameShort": "Bulldog Tech",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17774,
+      "nameShort": "Monroe Robotics",
+      "city": "Stanardsville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 18230,
+      "nameShort": "LuminUs",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 18264,
+      "nameShort": "TheElectronovas",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 18442,
+      "nameShort": "Gear Rotation 18442",
+      "city": "Sykesville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 18835,
+      "nameShort": "Deep Blue Robotics",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 18996,
+      "nameShort": "S.T.A.T.I.C.",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 19458,
+      "nameShort": "Equilibrium.exe ",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 19642,
+      "nameShort": "Eagles",
+      "city": "Crownsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 19873,
+      "nameShort": "Robo-Raptors",
+      "city": "Harrisonburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 19876,
+      "nameShort": "N-1",
+      "city": "Aberdeen",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20123,
+      "nameShort": "Cryptic",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20127,
+      "nameShort": "Apollo's Architects",
+      "city": "Brunswick",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20194,
+      "nameShort": "JackBots",
+      "city": "Moorefield",
+      "stateProv": "WV",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20241,
+      "nameShort": "Roaring Robotics",
+      "city": "Blacksburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20257,
+      "nameShort": "The Team That Shall Not Be Named",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20337,
+      "nameShort": "Say Watt?",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20342,
+      "nameShort": "BACON 20342",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20343,
+      "nameShort": "R.I.P. (Robot in Pieces)",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20675,
+      "nameShort": "Data Demons Robotics ",
+      "city": "Christiansburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20690,
+      "nameShort": "PCHS Knights",
+      "city": "Newport News",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20714,
+      "nameShort": "FloCo BuffBots",
+      "city": "Floyd",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 21358,
+      "nameShort": "Shockwave Robotics ",
+      "city": "Martinsville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 21587,
+      "nameShort": "Orca Robotics",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 21828,
+      "nameShort": "Deal Donuts",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22006,
+      "nameShort": "EdgeRunners",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22022,
+      "nameShort": "Electric Eagles",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22200,
+      "nameShort": "Power Potatoes",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22554,
+      "nameShort": "Bionic Bears",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22565,
+      "nameShort": "Rocket Robotics ",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22682,
+      "nameShort": "Da Bananas",
+      "city": "Blacksburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22777,
+      "nameShort": "The Lucky Sevens",
+      "city": "Woodbridge",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23218,
+      "nameShort": "Glory",
+      "city": "Poquoson",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23362,
+      "nameShort": "Metal Magic",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23377,
+      "nameShort": "Robotanicals",
+      "city": "Woodstock",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23382,
+      "nameShort": "Fifth Dimension",
+      "city": "Gaithersburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23541,
+      "nameShort": "Cyber Sages",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23549,
+      "nameShort": "Sailbots",
+      "city": "Catonsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23565,
+      "nameShort": "Buzzer Bee-ters",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23566,
+      "nameShort": "Ctrl Alt Defeat",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23567,
+      "nameShort": "Zitron",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23669,
+      "nameShort": "Fiery Phoenix",
+      "city": "Midlothian",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23741,
+      "nameShort": "Team Metal Pipe",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23840,
+      "nameShort": "Howard Dynamics",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23928,
+      "nameShort": "Double Quarter Pounders",
+      "city": "Mc Lean",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23975,
+      "nameShort": "PigeonBots",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24128,
+      "nameShort": "Quantum Warriors",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24158,
+      "nameShort": "Green Gang",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24177,
+      "nameShort": "The Carpenter Bees",
+      "city": "Pikesville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24179,
+      "nameShort": "Ancora Imparo",
+      "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24219,
+      "nameShort": "Duck Robotics",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24220,
+      "nameShort": "Ingenuity",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24225,
+      "nameShort": "Junkyard Pups",
+      "city": "Goochland",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24227,
+      "nameShort": "Techno Rexs",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24420,
+      "nameShort": "Cyber Dogs",
+      "city": "Harwood",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24463,
+      "nameShort": "Firebird Robotics FTC",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24521,
+      "nameShort": "Robo Wizards",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24579,
+      "nameShort": "Gonzaga Eagles Robotics",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24977,
+      "nameShort": "Retronic Lions Gold",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25149,
+      "nameShort": "Incredibelles",
+      "city": "Front Royal",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25189,
+      "nameShort": "Wave Riding Robots",
+      "city": "Wirtz",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25611,
+      "nameShort": "Robotechs",
+      "city": "Clarksburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25653,
+      "nameShort": "The Atomic Bots",
+      "city": "Ruther Glen",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25657,
+      "nameShort": "Foxbots",
+      "city": "Bethesda",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25724,
+      "nameShort": "OverEngineers",
+      "city": "Street",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25780,
+      "nameShort": "CyberChaos",
+      "city": "Frederick",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25986,
+      "nameShort": "Level Up",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26054,
+      "nameShort": "Redox Robotix",
+      "city": "Midlothian",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26073,
+      "nameShort": "BeaverBots",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26079,
+      "nameShort": "VI Bots",
+      "city": "Chantilly",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26115,
+      "nameShort": "Alphabots",
+      "city": "Columbia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26163,
+      "nameShort": "Red White and Bots",
+      "city": "rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26309,
+      "nameShort": "Code-iak Attack",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26394,
+      "nameShort": "Mecha Minds",
+      "city": "Clifton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26502,
+      "nameShort": "BRB Robotics",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26650,
+      "nameShort": "Berman Cyber Cougars",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26651,
+      "nameShort": "LoCo Lions",
+      "city": "Leesburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26746,
+      "nameShort": "HE Mooberry",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26826,
+      "nameShort": "Kettle 2 the Mettle",
+      "city": "Union Bridge",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26873,
+      "nameShort": "ISW Robotics",
+      "city": "Winchester",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26886,
+      "nameShort": "Overchargers ",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27019,
+      "nameShort": "Solar Storm",
+      "city": "Clarksville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27075,
+      "nameShort": "ByteForce",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27163,
+      "nameShort": "SYZYGY",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27164,
+      "nameShort": "Bumble Rumble",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27194,
+      "nameShort": "Chicken Nugget Robotics",
+      "city": "Bethesda",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27248,
+      "nameShort": "\u26f4 Blackwater Robotics \u26f4",
+      "city": "Franklin",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27255,
+      "nameShort": "Odyssey Robotics",
+      "city": "Boyds",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27377,
+      "nameShort": "ITKAN-404",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27386,
+      "nameShort": "Falcon Robotics",
+      "city": "Olney",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27427,
+      "nameShort": "Vienna Voltage",
+      "city": "Mc Lean",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27475,
+      "nameShort": "FROGs",
+      "city": "Roanoke",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27489,
+      "nameShort": "System Overload",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27662,
+      "nameShort": "Cyber Eagles",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30329,
+      "nameShort": "Mechanical Masterminds",
+      "city": "Columbia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30348,
+      "nameShort": "Turbo Terminators",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30387,
+      "nameShort": "Wasabi Warriors",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30460,
+      "nameShort": "Cyber Raiders",
+      "city": "Amelia Court House",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30614,
+      "nameShort": "Wildcat Robotics",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30623,
+      "nameShort": "ASTROBYTES",
+      "city": "Chantilly",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30626,
+      "nameShort": "Fear Of Bot",
+      "city": "Frederick",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30681,
+      "nameShort": "Seafarers",
+      "city": "Norfolk",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30736,
+      "nameShort": "Spinn-E",
+      "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30747,
+      "nameShort": "NSBE Storming Bolts",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30748,
+      "nameShort": "Loudoun County Area Alliance (LCAA) FTC Team",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30819,
+      "nameShort": "Torque Tyrants",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31035,
+      "nameShort": "Washington Latin Robotics",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31071,
+      "nameShort": "STRATOS",
+      "city": "Chantilly",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31084,
+      "nameShort": "Stingerz",
+      "city": "Chantilly",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31161,
+      "nameShort": "HoCo RoBo",
+      "city": "Clarksville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31201,
+      "nameShort": "The Screaming Goats",
+      "city": "Penn Laird",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31251,
+      "nameShort": "Great Dismal Robotics",
+      "city": "Suffolk",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31656,
+      "nameShort": "Brontosaurus Bots",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31669,
+      "nameShort": "Rooster Bots",
+      "city": "Wardensville",
+      "stateProv": "WV",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31711,
+      "nameShort": "Wild Wires",
+      "city": "Ruther Glen",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31811,
+      "nameShort": "Apex",
+      "city": "Laurel",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31828,
+      "nameShort": "ACRobots",
+      "city": "Cumberland",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31864,
+      "nameShort": "The Calvertrons",
+      "city": "Huntingtown",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31869,
+      "nameShort": "Mecha Mice",
+      "city": "Chesterfield",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31870,
+      "nameShort": "Rise Robotics",
+      "city": "Gambrills",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31871,
+      "nameShort": "Synergy",
+      "city": "North Chesterfield",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31904,
+      "nameShort": "Panther Precision Robotics 1643 FTC",
+      "city": "Charles City ",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31937,
+      "nameShort": "Star City Tronics",
+      "city": "Salem",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31944,
+      "nameShort": "Sonic Bots",
+      "city": "Monrovia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32034,
+      "nameShort": "Please Don't Explode",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32035,
+      "nameShort": "Foxes Ate My Robot",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32086,
+      "nameShort": "Photon Phoenix",
+      "city": "CLARKSBURG",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32161,
+      "nameShort": "HexWings",
+      "city": "Edgewater",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32188,
+      "nameShort": "JP Burley Bears Tech Challenge",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32236,
+      "nameShort": "Infinity Foxes",
+      "city": "Bethesda",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32326,
+      "nameShort": "NOVA Knights",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32395,
+      "nameShort": "Resonance",
+      "city": "Davidsonville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32415,
+      "nameShort": "Classified",
+      "city": "Salem",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32419,
+      "nameShort": "LRHS Lightning Robotics",
+      "city": "Columbia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32511,
+      "nameShort": "Goochland Junkyard Strays",
+      "city": "Goochland",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 33629,
+      "nameShort": "SWE Sparks",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 34085,
+      "nameShort": "PG Clements 1",
+      "city": "Prince George",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 34187,
+      "nameShort": "Neo Monarchs ",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 35715,
+      "nameShort": "Advanced Robotics Team",
+      "city": "WOODSTOCK",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 35763,
+      "nameShort": "Firewall Robotics",
+      "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 35773,
+      "nameShort": "Momentum Robotics",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 35790,
+      "nameShort": "Nuclear Narwhals",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 35800,
+      "nameShort": "WillowTree Robotics",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 35812,
+      "nameShort": "Dauntless Dragons",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 35826,
+      "nameShort": "Deltabots",
+      "city": "Clarksville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36149,
+      "nameShort": "Academies of Loudoun NSBE FTC Team ",
+      "city": "Leesburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36150,
+      "nameShort": "Short Circuit",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36516,
+      "nameShort": "Mechanical Mayhem",
+      "city": "Marriottsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36668,
+      "nameShort": "P=VI",
+      "city": "Chantilly",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36737,
+      "nameShort": "Torque Titans",
+      "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36773,
+      "nameShort": "Loose Screws",
+      "city": "Chantilly",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36840,
+      "nameShort": "Merso Robotics",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36855,
+      "nameShort": "250 Eagles",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36862,
+      "nameShort": "RAD Raptors",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36907,
+      "nameShort": "Cookies Enabled",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36908,
+      "nameShort": "Edge Robotics",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37041,
+      "nameShort": "Novacore01",
+      "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37083,
+      "nameShort": "OtterBots",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37084,
+      "nameShort": "BadgerBots",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37114,
+      "nameShort": "CAVineers Spark",
+      "city": "Severn",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37149,
+      "nameShort": "Crab Chaos",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37209,
+      "nameShort": "BONSAI.exe",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37214,
+      "nameShort": "Infinite Bytes!",
+      "city": "woodstock",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37215,
+      "nameShort": "NoSlides.404",
+      "city": "Olney",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37216,
+      "nameShort": "Optim Robotics",
+      "city": "Clarksville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37240,
+      "nameShort": "BIonic Cardinals",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37391,
+      "nameShort": "Queen Builders ",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37393,
+      "nameShort": "Infinity Bots",
+      "city": "Highland",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37452,
+      "nameShort": "Nacho Average",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37491,
+      "nameShort": "Azimuth",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37599,
+      "nameShort": "Juice Bots",
+      "city": "Harrisonburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37623,
+      "nameShort": "Roboticals",
+      "city": "Leesburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37705,
+      "nameShort": "Delta Dragons",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37793,
+      "nameShort": "CAVineers Surge",
+      "city": "Severn",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37823,
+      "nameShort": "St. Andrew's Lion's Tooth  (FTC)",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37824,
+      "nameShort": "WolfBots",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38033,
+      "nameShort": "The Innovators",
+      "city": "Manassas",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38044,
+      "nameShort": "Spartabots",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38128,
+      "nameShort": "Titanium Foxes",
+      "city": "Bethesda",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38147,
+      "nameShort": "Divide By Zero",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38161,
+      "nameShort": "Loudoun Valley",
+      "city": "Purcellville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38189,
+      "nameShort": "Techno Tigers",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38226,
+      "nameShort": "ATI Mechworks",
+      "city": "Fredericksburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38389,
+      "nameShort": "ChainBreakers",
+      "city": "Woodbridge",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38490,
+      "nameShort": "BarakahBots",
+      "city": "Columbia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38529,
+      "nameShort": "PandaBots",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38644,
+      "nameShort": "Northwood Gladiators",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38651,
+      "nameShort": "Redux Robotix",
+      "city": "Midlothian",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38708,
+      "nameShort": "Robo Sapiens",
+      "city": "Columbia",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38778,
+      "nameShort": "Piece Makers",
+      "city": "Leesburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38851,
+      "nameShort": "NoorMinds",
+      "city": "Germantown",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    }
+  ]
+}
