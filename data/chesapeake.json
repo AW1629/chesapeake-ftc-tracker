@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-09T13:27:23.247817+00:00",
+  "updatedAt": "2026-12-09T15:34:57.147132+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -29836,6 +29836,46 @@
     },
     "38505": {
       "checked": 1796822995.277049,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "38868": {
+      "checked": 1796830679.451554,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "38901": {
+      "checked": 1796830679.451554,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "38996": {
+      "checked": 1796830679.451554,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "39077": {
+      "checked": 1796830679.451554,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "39439": {
+      "checked": 1796830679.451554,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "39455": {
+      "checked": 1796830679.451554,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "39469": {
+      "checked": 1796830679.451554,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "39746": {
+      "checked": 1796830679.451554,
       "avatar": null,
       "source": "scout-documented"
     }
