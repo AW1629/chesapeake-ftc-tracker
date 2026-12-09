@@ -32,6 +32,20 @@ def teams(**params):
 def public_team(t):
     return {k:t.get(k) for k in ("teamNumber","nameShort","city","stateProv","homeRegion")}
 
+def chesapeake_slots(code):
+    url = f"https://www.firstchesapeake.org/ftc-q/{season+1}/{urllib.parse.quote(code.lower(), safe='')}"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent":"ChesapeakeFTCTracker/1.0"})
+        with urllib.request.urlopen(req, timeout=12) as response:
+            raw = response.read().decode("utf-8", errors="replace")
+        plain = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+        match = re.search(r"\b(\d+)\s+teams?\s+advance\s+from\s+this\s+event\b", plain, re.I)
+        if match and int(match.group(1)) > 0:
+            return int(match.group(1)), url
+    except (OSError, ValueError) as exc:
+        print(f"Chesapeake allocation unavailable for {code}: {exc}")
+    return None, None
+
 def published_slots(code):
     url = f"https://ftc-events.firstinspires.org/{season}/{urllib.parse.quote(code, safe='')}"
     try:
@@ -86,10 +100,13 @@ def main():
         api_slots = source.get("slots") or (existing.get("slots") if isinstance(existing, dict) else None)
         if isinstance(api_slots, int) and api_slots > 0:
             continue
-        slots = published_slots(e["code"])
+        slots, source_url = chesapeake_slots(e["code"])
+        if slots is None:
+            slots = published_slots(e["code"])
+            source_url = f"https://ftc-events.firstinspires.org/{season}/{e['code']}"
         if slots is not None:
             e["publishedSlots"] = slots
-            e["publishedSlotsSource"] = f"https://ftc-events.firstinspires.org/{season}/{e['code']}"
+            e["publishedSlotsSource"] = source_url
     # Fetch event-level FTC Scout data in a small number of requests.
     scout = {}
     failures = []
