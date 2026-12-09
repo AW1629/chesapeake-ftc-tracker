@@ -73,6 +73,9 @@ def main():
         attendees = [public_team(t) for t in teams(eventCode=code,excludeNonCompeting="true")]
         for t in attendees: roster[t["teamNumber"]] = t
         output["events"].append({"code":code,"name":e.get("name"),"type":e.get("type"),"dateStart":e.get("dateStart"),"dateEnd":e.get("dateEnd"),"teams":[t["teamNumber"] for t in attendees]})
+    for t in teams():
+        if t.get("homeRegion") == region:
+            roster[t["teamNumber"]] = public_team(t)
     output["teams"] = sorted(roster.values(),key=lambda t:t["teamNumber"])
     output["regionalAllocation"] = optional("advancement")
     if isinstance(output["regionalAllocation"]["data"], list):
@@ -110,8 +113,9 @@ def main():
     # Fetch event-level FTC Scout data in a small number of requests.
     scout = {}
     failures = []
-    for e in output["events"]:
-        if not e.get("advancementPoints", {}).get("data"):
+    today = datetime.now(timezone.utc).date().isoformat()
+    for e in events:
+        if (e.get("dateStart") or "9999")[:10] > today:
             continue
         code = e["code"]
         try:
@@ -121,7 +125,9 @@ def main():
                 rows = json.load(response)
             if not isinstance(rows, list):
                 raise ValueError("Unexpected FTC Scout response")
-            scout[code] = rows
+            relevant = [row for row in rows if row.get("teamNumber") in roster]
+            if relevant:
+                scout[code] = relevant
         except (OSError, ValueError) as exc:
             failures.append({"event":code,"error":str(exc)})
             print(f"FTC Scout unavailable for {code}: {exc}")
