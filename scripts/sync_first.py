@@ -1,5 +1,6 @@
 import os, json, base64, urllib.request, urllib.parse
 from pathlib import Path
+from urllib.error import HTTPError
 from datetime import datetime, timezone
 
 season = int(os.getenv("FTC_SEASON", "2026"))
@@ -10,6 +11,14 @@ def get(path, **params):
     req = urllib.request.Request(url, headers={"Authorization": "Basic " + auth, "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=45) as response:
         return json.load(response)
+
+def optional(path, **params):
+    try:
+        return {"status":"available","data":get(path, **params)}
+    except HTTPError as e:
+        if e.code in (204, 404):
+            return {"status":"not published","data":None}
+        raise
 
 def teams(**params):
     result = []
@@ -38,6 +47,23 @@ def main():
         for t in attendees: roster[t["teamNumber"]] = t
         output["events"].append({"code":code,"name":e.get("name"),"type":e.get("type"),"dateStart":e.get("dateStart"),"dateEnd":e.get("dateEnd"),"teams":[t["teamNumber"] for t in attendees]})
     output["teams"] = sorted(roster.values(),key=lambda t:t["teamNumber"])
+    output["regionalAllocation"] = optional("advancement")
+    if isinstance(output["regionalAllocation"]["data"], list):
+        output["regionalAllocation"]["data"] = [a for a in output["regionalAllocation"]["data"] if a.get("regionCode") == region]
+    for e in output["events"]:
+        if str(e["type"]) == "2":
+            code = e["code"]
+            e["advancement"] = optional(f"advancement/{code}", excludeSkipped="true")
+            if (e.get("dateStart") or "9999")[:10] <= datetime.now(timezone.utc).date().isoformat():
+                e["advancementPoints"] = optional(f"advancement/{code}/points")
+    allocations = output["regionalAllocation"]["data"]
+    if isinstance(allocations, list):
+        for a in allocations:
+            code = a.get("rcmpEventCode")
+            if code:
+                output["championshipSource"] = optional(f"advancement/{code}/source")
+                output["championshipCode"] = code
+                break
     target = Path("data/chesapeake.json")
     target.parent.mkdir(exist_ok=True)
     temp = target.with_suffix(".tmp")
