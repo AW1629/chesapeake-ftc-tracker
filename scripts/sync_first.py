@@ -33,7 +33,7 @@ def public_team(t):
     return {k:t.get(k) for k in ("teamNumber","nameShort","city","stateProv","homeRegion")}
 
 def chesapeake_slots(code):
-    url = f"https://www.firstchesapeake.org/ftc-q/{season+1}/{urllib.parse.quote(code.lower(), safe='')}"
+    url = f"https://www.firstchesapeake.org/ftc-q/{season+1}/{urllib.parse.quote(re.sub(r'^uschs', 'usfch', code.lower()), safe='')}"
     try:
         req = urllib.request.Request(url, headers={"User-Agent":"ChesapeakeFTCTracker/1.0"})
         with urllib.request.urlopen(req, timeout=12) as response:
