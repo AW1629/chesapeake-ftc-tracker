@@ -64,6 +64,25 @@ def main():
                 output["championshipSource"] = optional(f"advancement/{code}/source")
                 output["championshipCode"] = code
                 break
+    # Fetch event-level FTC Scout data in a small number of requests.
+    scout = {}
+    failures = []
+    for e in output["events"]:
+        if not e.get("advancementPoints", {}).get("data"):
+            continue
+        code = e["code"]
+        try:
+            url = f"https://api.ftcscout.org/rest/v1/events/{season}/{code}/teams"
+            with urllib.request.urlopen(url, timeout=30) as response:
+                rows = json.load(response)
+            if not isinstance(rows, list):
+                raise ValueError("Unexpected FTC Scout response")
+            scout[code] = rows
+        except (OSError, ValueError) as exc:
+            failures.append(code)
+            print(f"FTC Scout unavailable for {code}: {type(exc).__name__}")
+    output["scoutEvents"] = scout
+    output["scoutFailures"] = failures
     target = Path("data/chesapeake.json")
     target.parent.mkdir(exist_ok=True)
     temp = target.with_suffix(".tmp")
