@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-09T01:49:52.341103+00:00",
+  "updatedAt": "2026-12-09T02:04:55.311390+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -5310,5 +5310,12 @@
       }
     ]
   },
-  "championshipCode": "USCHSCMP"
+  "championshipCode": "USCHSCMP",
+  "scoutEvents": {},
+  "scoutFailures": [
+    "USCHSPOQ1",
+    "USCHSPOQ2",
+    "USCHSWAQ2",
+    "USCHSWDQ"
+  ]
 }
