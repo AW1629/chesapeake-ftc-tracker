@@ -1,4 +1,4 @@
-import os, json, base64, urllib.request, urllib.parse
+import os, json, base64, urllib.request, urllib.parse, re, html
 from pathlib import Path
 from urllib.error import HTTPError
 from datetime import datetime, timezone
@@ -32,6 +32,19 @@ def teams(**params):
 def public_team(t):
     return {k:t.get(k) for k in ("teamNumber","nameShort","city","stateProv","homeRegion")}
 
+def published_slots(code):
+    url = f"https://ftc-events.firstinspires.org/{season}/{urllib.parse.quote(code, safe='')}"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent":"ChesapeakeFTCTracker/1.0"})
+        with urllib.request.urlopen(req, timeout=12) as response:
+            raw = response.read().decode("utf-8", errors="replace")
+        plain = html.unescape(re.sub(r"<[^>]+>", " ", raw))
+        match = re.search(r"\b(\d+)\s+teams?\s+advance\s+to\s+Chesapeake\s+Championship\b", plain, re.I)
+        return int(match.group(1)) if match else None
+    except (OSError, ValueError) as exc:
+        print(f"Published slots unavailable for {code}: {exc}")
+        return None
+
 def main():
     anchor = teams(teamNumber=2818)
     region = anchor[0].get("homeRegion") if anchor else None
@@ -64,6 +77,19 @@ def main():
                 output["championshipSource"] = optional(f"advancement/{code}/source")
                 output["championshipCode"] = code
                 break
+    sources = output.get("championshipSource", {}).get("data")
+    for e in output["events"]:
+        if str(e["type"]) != "2":
+            continue
+        source = next((a for a in sources if a.get("advancedFrom") == e["code"]), {}) if isinstance(sources, list) else {}
+        existing = e.get("advancement", {}).get("data")
+        api_slots = source.get("slots") or (existing.get("slots") if isinstance(existing, dict) else None)
+        if isinstance(api_slots, int) and api_slots > 0:
+            continue
+        slots = published_slots(e["code"])
+        if slots is not None:
+            e["publishedSlots"] = slots
+            e["publishedSlotsSource"] = f"https://ftc-events.firstinspires.org/{season}/{e['code']}"
     # Fetch event-level FTC Scout data in a small number of requests.
     scout = {}
     failures = []
