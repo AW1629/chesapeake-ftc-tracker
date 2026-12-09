@@ -135,12 +135,12 @@ def main():
         avatars = {}
     now = datetime.now(timezone.utc).timestamp()
     pending = sorted(roster, key=lambda n: (n != 2818, n))
-    for number in [n for n in pending if now - avatars.get(str(n), {}).get("checked", 0) > 7*86400][:20]:
+    for number in [n for n in pending if (avatars.get(str(n), {}).get("source") != "scout-documented" or now - avatars.get(str(n), {}).get("checked", 0) > 7*86400)][:20]:
         try:
-            req = urllib.request.Request(f"https://api.ftcscout.org/rest/v1/teams/{number}", headers={"Accept":"application/json","User-Agent":"ChesapeakeFTCTracker/1.0"})
+            req = urllib.request.Request(f"https://ftcscout-api.mmathijs.nl/rest/v1/teams/{number}", headers={"Accept":"application/json","User-Agent":"ChesapeakeFTCTracker/1.0"})
             with urllib.request.urlopen(req, timeout=15) as response:
                 row = json.load(response)
-            avatars[str(number)] = {"checked":now,"avatar":row.get("avatar")}
+            avatars[str(number)] = {"checked":now,"avatar":row.get("avatar"),"source":"scout-documented"}
         except HTTPError as exc:
             if exc.code == 429: break
             print(f"Avatar lookup unavailable for {number}: {exc}")
