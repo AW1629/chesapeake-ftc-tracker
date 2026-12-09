@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-09T02:07:05.959744+00:00",
+  "updatedAt": "2026-12-09T02:51:53.325639+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -67,7 +67,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 7,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfcharq1"
     },
     {
       "code": "USCHSARQ2",
@@ -125,7 +127,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 7,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfcharq2"
     },
     {
       "code": "USCHSBAQ",
@@ -270,7 +274,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 6,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchchq1"
     },
     {
       "code": "USCHSCHQ2",
@@ -324,7 +330,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 6,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchchq2"
     },
     {
       "code": "USCHSCMP",
@@ -457,7 +465,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 6,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchlyq2"
     },
     {
       "code": "USCHSMAQ1",
@@ -511,7 +521,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 6,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchmaq1"
     },
     {
       "code": "USCHSMAQ2",
@@ -565,7 +577,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 6,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchmaq2"
     },
     {
       "code": "USCHSMAQ3",
@@ -2029,7 +2043,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 7,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchubq1"
     },
     {
       "code": "USCHSUBQ2",
@@ -2087,7 +2103,9 @@
           "fcmpReserved": 0,
           "advancement": null
         }
-      }
+      },
+      "publishedSlots": 7,
+      "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchubq2"
     },
     {
       "code": "USCHSVBQ",
@@ -3076,6 +3094,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 392,
+      "nameShort": "Pending",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 519,
       "nameShort": "Epsilon Delta Too",
       "city": "Herndon",
@@ -3090,6 +3115,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 965,
+      "nameShort": "The League of Incompetent Gentlemen",
+      "city": "Springfield",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 1885,
       "nameShort": "Bobcats ASPIRE",
       "city": "Haymarket",
@@ -3100,6 +3132,13 @@
       "teamNumber": 2818,
       "nameShort": "G-FORCE",
       "city": "Mc Henry",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 2897,
+      "nameShort": "Bearly Awake",
+      "city": "Owings Mills",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -3129,6 +3168,13 @@
       "nameShort": "Cybirds",
       "city": "Edgewater",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 3749,
+      "nameShort": "while(e()) {coyotes()}",
+      "city": "Springfield",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -3209,6 +3255,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 5233,
+      "nameShort": "Vector",
+      "city": "Marriottsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 5262,
+      "nameShort": "Botcats",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 5709,
       "nameShort": "Gators",
       "city": "Fulton",
@@ -3265,6 +3325,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 6633,
+      "nameShort": "Technosaurus Rex",
+      "city": "Reston",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 6652,
+      "nameShort": "NotInUse",
+      "city": "Oakton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 7039,
       "nameShort": "Lord of the Bricks",
       "city": "Mechanicsville",
@@ -3276,6 +3350,20 @@
       "nameShort": "BACON",
       "city": "Charlottesville",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7182,
+      "nameShort": "Mechanical Paradox",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7265,
+      "nameShort": "Gear Grinders",
+      "city": "Ellicott City ",
+      "stateProv": "MD",
       "homeRegion": "USCHS"
     },
     {
@@ -3293,9 +3381,30 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 7519,
+      "nameShort": "QO CougarBotics (V)",
+      "city": "Gaithersburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7631,
+      "nameShort": "The Fighting Foxes",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 7729,
       "nameShort": "Seahawks Robotics",
       "city": "Reston",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 7844,
+      "nameShort": "Ratchet Bots",
+      "city": "Fork Union",
       "stateProv": "VA",
       "homeRegion": "USCHS"
     },
@@ -3325,6 +3434,20 @@
       "nameShort": "NA TECH",
       "city": "Norfolk",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8194,
+      "nameShort": "Digi-Gators",
+      "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 8395,
+      "nameShort": "The A-Team",
+      "city": "Cumberland",
+      "stateProv": "MD",
       "homeRegion": "USCHS"
     },
     {
@@ -3363,6 +3486,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 8735,
+      "nameShort": "Mechanical Mustangs",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 9064,
       "nameShort": "Firefly",
       "city": "Charlottesville",
@@ -3398,6 +3528,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 9803,
+      "nameShort": "Orange County High School Hornets",
+      "city": "Orange",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 9830,
+      "nameShort": "RobotLits",
+      "city": "Clifton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 10001,
       "nameShort": "RoboCavs Silver",
       "city": "Sykesville",
@@ -3408,6 +3552,13 @@
       "teamNumber": 10216,
       "nameShort": "SpiderByte",
       "city": "Laurel",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 10778,
+      "nameShort": "JAG BOT",
+      "city": "Upper Marlboro",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -3461,6 +3612,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 12655,
+      "nameShort": "North Cross Raider Robotics",
+      "city": "Roanoke",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 12718,
       "nameShort": "St. Andrew's Lion's Claw (FTC)",
       "city": "Potomac",
@@ -3496,6 +3654,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 13381,
+      "nameShort": "Accept All Cookies",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 13463,
       "nameShort": "Wired Cats",
       "city": "Columbia",
@@ -3503,9 +3668,30 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 13599,
+      "nameShort": "BruinBots",
+      "city": "Burke",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 13621,
+      "nameShort": "Cable Management",
+      "city": "Crozet",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 13804,
       "nameShort": "Powhatan SPEAR  ",
       "city": "Powhatan",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 14052,
+      "nameShort": "Nerdy Narwhals",
+      "city": "Reston",
       "stateProv": "VA",
       "homeRegion": "USCHS"
     },
@@ -3559,6 +3745,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 15167,
+      "nameShort": "Robo Troopers",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 15317,
       "nameShort": "HCPS Robotics - Error Code 404",
       "city": "Harrisonburg",
@@ -3580,6 +3773,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 15664,
+      "nameShort": "G2C2",
+      "city": "Brooklandville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 16067,
       "nameShort": "Retronic Lions Purple",
       "city": "Richmond",
@@ -3598,6 +3798,13 @@
       "nameShort": "Gaelstrom",
       "city": "Baltimore",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 16439,
+      "nameShort": "AlphaGo",
+      "city": "Ashburn",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -3636,6 +3843,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 16862,
+      "nameShort": "Terabyte Triceratops",
+      "city": "Alexandria",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 16922,
       "nameShort": "The Chainsaw Cats",
       "city": "Baltimore",
@@ -3650,6 +3864,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 17150,
+      "nameShort": "Trojans",
+      "city": "Dry Fork",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17160,
+      "nameShort": "FROGbots - Green",
+      "city": "Gainesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 17219,
       "nameShort": "SpiderBits",
       "city": "Laurel",
@@ -3660,6 +3888,13 @@
       "teamNumber": 17394,
       "nameShort": "Lithium Lions",
       "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 17476,
+      "nameShort": "Mavtronics",
+      "city": "Manchester",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -3699,6 +3934,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 17824,
+      "nameShort": "Tiger Byte",
+      "city": "Yorktown",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 18052,
+      "nameShort": "Perryville Robotics Gonkies",
+      "city": "Perryville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 18230,
       "nameShort": "LuminUs",
       "city": "Washington",
@@ -3720,6 +3969,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 18697,
+      "nameShort": "Monke Bang Rock",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 18835,
       "nameShort": "Deep Blue Robotics",
       "city": "Charlottesville",
@@ -3734,6 +3990,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 19069,
+      "nameShort": "Ryken Robotics",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 19434,
+      "nameShort": "Redstone",
+      "city": "Germantown",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 19458,
       "nameShort": "Equilibrium.exe ",
       "city": "Potomac",
@@ -3741,10 +4011,31 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 19640,
+      "nameShort": "Foxcroft",
+      "city": "Middleburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 19642,
       "nameShort": "Eagles",
       "city": "Crownsville",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 19818,
+      "nameShort": "Jade Innovations",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 19832,
+      "nameShort": "SBS R0b0tics",
+      "city": "Chesapeake",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -3762,8 +4053,22 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 19890,
+      "nameShort": "Distractors",
+      "city": "Clarksburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 20123,
       "nameShort": "Cryptic",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20124,
+      "nameShort": "Epsilon",
       "city": "Ellicott City",
       "stateProv": "MD",
       "homeRegion": "USCHS"
@@ -3818,6 +4123,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 20447,
+      "nameShort": "Turing Squad",
+      "city": "Radford",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 20675,
       "nameShort": "Data Demons Robotics ",
       "city": "Christiansburg",
@@ -3839,10 +4151,45 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 20830,
+      "nameShort": "NGHS Blue",
+      "city": "Accident",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 20831,
+      "nameShort": "NGHS Gold",
+      "city": "Accident",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 21310,
+      "nameShort": "nexUs",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 21358,
       "nameShort": "Shockwave Robotics ",
       "city": "Martinsville",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 21442,
+      "nameShort": "RoboX",
+      "city": "Lorton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 21459,
+      "nameShort": "Techy Titans",
+      "city": "Frederick",
+      "stateProv": "MD",
       "homeRegion": "USCHS"
     },
     {
@@ -3857,6 +4204,13 @@
       "nameShort": "Deal Donuts",
       "city": "Washington",
       "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 21929,
+      "nameShort": "Profound Pythons",
+      "city": "Fairfax",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -3877,6 +4231,13 @@
       "teamNumber": 22200,
       "nameShort": "Power Potatoes",
       "city": "Fairfax",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 22254,
+      "nameShort": "Veritech",
+      "city": "Richmond",
       "stateProv": "VA",
       "homeRegion": "USCHS"
     },
@@ -3923,6 +4284,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 23374,
+      "nameShort": "RoboXplorers",
+      "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 23377,
       "nameShort": "Robotanicals",
       "city": "Woodstock",
@@ -3933,6 +4301,13 @@
       "teamNumber": 23382,
       "nameShort": "Fifth Dimension",
       "city": "Gaithersburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23456,
+      "nameShort": "101 Robomatians",
+      "city": "Ellicott City",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -3948,6 +4323,13 @@
       "nameShort": "Sailbots",
       "city": "Catonsville",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23553,
+      "nameShort": "Robobugs",
+      "city": "Haymarket",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -3972,6 +4354,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 23568,
+      "nameShort": "Voorv",
+      "city": "Haymarket",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 23669,
       "nameShort": "Fiery Phoenix",
       "city": "Midlothian",
@@ -3986,10 +4375,24 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 23818,
+      "nameShort": "The Calverton Cougars",
+      "city": "Huntingtown",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 23840,
       "nameShort": "Howard Dynamics",
       "city": "Ellicott City",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 23888,
+      "nameShort": "Frost Falcons",
+      "city": "Fairfax",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -4007,6 +4410,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 24028,
+      "nameShort": "Lionfish.exe",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 24128,
       "nameShort": "Quantum Warriors",
       "city": "Herndon",
@@ -4017,6 +4427,13 @@
       "teamNumber": 24158,
       "nameShort": "Green Gang",
       "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 24163,
+      "nameShort": "Illuminate",
+      "city": "Potomac",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -4063,6 +4480,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 24262,
+      "nameShort": "St. Anne's Belfield",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 24420,
       "nameShort": "Cyber Dogs",
       "city": "Harwood",
@@ -4105,10 +4529,24 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 25188,
+      "nameShort": "Herndon Hawks",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 25189,
       "nameShort": "Wave Riding Robots",
       "city": "Wirtz",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25295,
+      "nameShort": "Brookland Breeze",
+      "city": "Washington",
+      "stateProv": "DC",
       "homeRegion": "USCHS"
     },
     {
@@ -4133,6 +4571,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 25660,
+      "nameShort": "FTC (Unused)",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25684,
+      "nameShort": "System64",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 25724,
       "nameShort": "OverEngineers",
       "city": "Street",
@@ -4144,6 +4596,20 @@
       "nameShort": "CyberChaos",
       "city": "Frederick",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25865,
+      "nameShort": "FeNiX.exe",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 25958,
+      "nameShort": "~ Impossible Missions Force ~",
+      "city": "Newport News",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -4196,9 +4662,23 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 26362,
+      "nameShort": "TBD",
+      "city": "Roanoke",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 26394,
       "nameShort": "Mecha Minds",
       "city": "Clifton",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26450,
+      "nameShort": "Raptor-Botics",
+      "city": "Harrisonburg",
       "stateProv": "VA",
       "homeRegion": "USCHS"
     },
@@ -4224,10 +4704,45 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 26652,
+      "nameShort": "Deep Creek Hornets",
+      "city": "Chesapeake",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26653,
+      "nameShort": "Eagles Engineering",
+      "city": "Vienna",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26665,
+      "nameShort": "EP Brainiacs",
+      "city": "GAITHERSBURG",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26714,
+      "nameShort": "Pantherbots",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 26746,
       "nameShort": "HE Mooberry",
       "city": "Washington",
       "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26760,
+      "nameShort": "Community Team for Hopewell",
+      "city": "Hopewell",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -4252,6 +4767,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 26904,
+      "nameShort": "Byrd Bots",
+      "city": "Goochland",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 26935,
+      "nameShort": "MennoKnights",
+      "city": "Harrisonburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 27019,
       "nameShort": "Solar Storm",
       "city": "Clarksville",
@@ -4259,9 +4788,37 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 27025,
+      "nameShort": "OWLS.exe",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27054,
+      "nameShort": "Keter",
+      "city": "Chevy Chase",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 27075,
       "nameShort": "ByteForce",
       "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27083,
+      "nameShort": "DC Bots",
+      "city": "Clarksburg",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27122,
+      "nameShort": "Hexa",
+      "city": "Marriottsville",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -4301,10 +4858,38 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 27309,
+      "nameShort": "Colonial Heights Tech Team",
+      "city": "Colonial Heights",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27321,
+      "nameShort": "Robotic Gladiators",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27337,
+      "nameShort": "Gearheads",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 27377,
       "nameShort": "ITKAN-404",
       "city": "Alexandria",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27380,
+      "nameShort": "Robert Frost Eagles",
+      "city": "Rockville",
+      "stateProv": "MD",
       "homeRegion": "USCHS"
     },
     {
@@ -4315,10 +4900,31 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 27403,
+      "nameShort": "Crimson Wave 1",
+      "city": "PETERSBURG",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 27427,
       "nameShort": "Vienna Voltage",
       "city": "Mc Lean",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27459,
+      "nameShort": "VJMS Wildcats",
+      "city": "Petersburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27466,
+      "nameShort": "Dunbar Competitive Robotics",
+      "city": "Washington",
+      "stateProv": "DC",
       "homeRegion": "USCHS"
     },
     {
@@ -4336,8 +4942,22 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 27527,
+      "nameShort": "STEM DMV",
+      "city": "Silver Spring",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 27662,
       "nameShort": "Cyber Eagles",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 27814,
+      "nameShort": "ASTRO DROIDS",
       "city": "Ashburn",
       "stateProv": "VA",
       "homeRegion": "USCHS"
@@ -4357,6 +4977,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 30370,
+      "nameShort": "Varina High School Robotics",
+      "city": "Henrico",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 30387,
       "nameShort": "Wasabi Warriors",
       "city": "Potomac",
@@ -4367,6 +4994,13 @@
       "teamNumber": 30460,
       "nameShort": "Cyber Raiders",
       "city": "Amelia Court House",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30505,
+      "nameShort": "Congressional Colts",
+      "city": "Falls Church, VA",
       "stateProv": "VA",
       "homeRegion": "USCHS"
     },
@@ -4392,9 +5026,23 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 30669,
+      "nameShort": "Sunny Circuits",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 30681,
       "nameShort": "Seafarers",
       "city": "Norfolk",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 30691,
+      "nameShort": "Gear Grizzlies",
+      "city": "Ashburn",
       "stateProv": "VA",
       "homeRegion": "USCHS"
     },
@@ -4469,6 +5117,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 31461,
+      "nameShort": "Equinox",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31576,
+      "nameShort": "PlasmaBots!",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 31656,
       "nameShort": "Brontosaurus Bots",
       "city": "Alexandria",
@@ -4480,6 +5142,13 @@
       "nameShort": "Rooster Bots",
       "city": "Wardensville",
       "stateProv": "WV",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31676,
+      "nameShort": "STELARK",
+      "city": "Clarksville",
+      "stateProv": "MD",
       "homeRegion": "USCHS"
     },
     {
@@ -4504,10 +5173,24 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 31837,
+      "nameShort": "Husky Bots",
+      "city": "Falls Church",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 31864,
       "nameShort": "The Calvertrons",
       "city": "Huntingtown",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31867,
+      "nameShort": "RCHS Pharaoh Tech Team",
+      "city": "Richmond",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -4550,6 +5233,13 @@
       "nameShort": "Sonic Bots",
       "city": "Monrovia",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 31945,
+      "nameShort": "Short Circuit",
+      "city": "Aldie",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -4602,6 +5292,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 32336,
+      "nameShort": "Flounder Robotics",
+      "city": "Olney",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32367,
+      "nameShort": "Steel Serpents",
+      "city": "Rockville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 32395,
       "nameShort": "Resonance",
       "city": "Davidsonville",
@@ -4630,6 +5334,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 32805,
+      "nameShort": "R.E.D Devils",
+      "city": "Washington DC",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 32871,
+      "nameShort": "Raider Robotics A",
+      "city": "Greenbelt",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 33629,
       "nameShort": "SWE Sparks",
       "city": "Aldie",
@@ -4641,6 +5359,13 @@
       "nameShort": "PG Clements 1",
       "city": "Prince George",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 34185,
+      "nameShort": "KIPP DC College Prep High School",
+      "city": "Washington",
+      "stateProv": "DC",
       "homeRegion": "USCHS"
     },
     {
@@ -4693,10 +5418,45 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 35819,
+      "nameShort": "Merso Tech",
+      "city": "Aldie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 35826,
       "nameShort": "Deltabots",
       "city": "Clarksville",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36037,
+      "nameShort": "Titians ",
+      "city": "Virginia beach",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36088,
+      "nameShort": "Dauntless Dragons",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36147,
+      "nameShort": "Loudoun County District FTC Team B ",
+      "city": "Leesburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36148,
+      "nameShort": "Loudoun County District FTC Team C",
+      "city": "Leesburg",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -4714,9 +5474,37 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 36151,
+      "nameShort": "Harper Park Middle School FTC ",
+      "city": "Leesburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36152,
+      "nameShort": "JL Simpson Middle School FTC Team",
+      "city": "Leesburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 36516,
       "nameShort": "Mechanical Mayhem",
       "city": "Marriottsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36548,
+      "nameShort": "Titan Labs",
+      "city": "Clarksville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36599,
+      "nameShort": "LFS Patriots",
+      "city": "Great Mills",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -4728,9 +5516,58 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 36720,
+      "nameShort": "Aviators",
+      "city": "Herndon",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36726,
+      "nameShort": "Spd",
+      "city": "Ellicott City",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36731,
+      "nameShort": "test",
+      "city": "Perry Hall",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36734,
+      "nameShort": "akr",
+      "city": "Catonsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 36737,
       "nameShort": "Torque Titans",
       "city": "Fulton",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36741,
+      "nameShort": "AAA",
+      "city": "Catonsville",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36747,
+      "nameShort": "213",
+      "city": "Perry Hall",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36758,
+      "nameShort": "AAAA",
+      "city": "Perry Hall",
       "stateProv": "MD",
       "homeRegion": "USCHS"
     },
@@ -4739,6 +5576,34 @@
       "nameShort": "Loose Screws",
       "city": "Chantilly",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36780,
+      "nameShort": "SFF",
+      "city": "Perry Hall",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36785,
+      "nameShort": "ewfouhwef",
+      "city": "Perry Hall",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36787,
+      "nameShort": "wefwe",
+      "city": "Perry Hall",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36824,
+      "nameShort": "LegoBotics",
+      "city": "Clarksville",
+      "stateProv": "MD",
       "homeRegion": "USCHS"
     },
     {
@@ -4763,6 +5628,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 36905,
+      "nameShort": "Boboa Robo",
+      "city": "Hagerstown",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 36907,
       "nameShort": "Cookies Enabled",
       "city": "Alexandria",
@@ -4773,6 +5645,27 @@
       "teamNumber": 36908,
       "nameShort": "Edge Robotics",
       "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36971,
+      "nameShort": "Goose Gang",
+      "city": "Potomac",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 36996,
+      "nameShort": "Vienna Voltage",
+      "city": "Great Falls",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37039,
+      "nameShort": "Bio Warriors ",
+      "city": "Henrico",
       "stateProv": "VA",
       "homeRegion": "USCHS"
     },
@@ -4861,6 +5754,34 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 37402,
+      "nameShort": "Dinwiddie ",
+      "city": "Dinwiddie",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37407,
+      "nameShort": "Hammers of Durin",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37412,
+      "nameShort": "Calvert Robotics",
+      "city": "Baltimore",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37421,
+      "nameShort": "Hartwood Havoc",
+      "city": "Fredericksburg",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 37452,
       "nameShort": "Nacho Average",
       "city": "Ashburn",
@@ -4896,6 +5817,13 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 37730,
+      "nameShort": "GFHS Redwolves 2",
+      "city": "Woodbridge",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 37793,
       "nameShort": "CAVineers Surge",
       "city": "Severn",
@@ -4914,6 +5842,13 @@
       "nameShort": "WolfBots",
       "city": "Aldie",
       "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 37934,
+      "nameShort": "Goose Gears",
+      "city": "Potomac",
+      "stateProv": "MD",
       "homeRegion": "USCHS"
     },
     {
@@ -4966,6 +5901,20 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 38257,
+      "nameShort": "Project Aeternyx",
+      "city": "Ashburn",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38265,
+      "nameShort": "Mars-Sample",
+      "city": "Hyattsville ",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 38389,
       "nameShort": "ChainBreakers",
       "city": "Woodbridge",
@@ -4973,10 +5922,31 @@
       "homeRegion": "USCHS"
     },
     {
+      "teamNumber": 38433,
+      "nameShort": "Test Cassie FG FTC Team 2",
+      "city": "Arlington",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38487,
+      "nameShort": "fillinlater",
+      "city": "Montgomery Village",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
       "teamNumber": 38490,
       "nameShort": "BarakahBots",
       "city": "Columbia",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38505,
+      "nameShort": "Warhawk Robotics",
+      "city": "Vienna",
+      "stateProv": "VA",
       "homeRegion": "USCHS"
     },
     {
@@ -5019,6 +5989,62 @@
       "nameShort": "NoorMinds",
       "city": "Germantown",
       "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38868,
+      "nameShort": "Itkan Intel Innovations",
+      "city": "Richmond",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38901,
+      "nameShort": "Agility Network Innovators 1",
+      "city": "Owings Mills",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 38996,
+      "nameShort": "Crystal4Tech",
+      "city": "Bethesda",
+      "stateProv": "MD",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 39077,
+      "nameShort": "Charlottesville Middle School",
+      "city": "Charlottesville",
+      "stateProv": "VA",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 39439,
+      "nameShort": "Sousa Cobras",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 39455,
+      "nameShort": "1Johnson",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 39469,
+      "nameShort": "C2C (Chaos2Creation: From Controlled Chaos to Engineered Innovation)",
+      "city": "Washington",
+      "stateProv": "DC",
+      "homeRegion": "USCHS"
+    },
+    {
+      "teamNumber": 39746,
+      "nameShort": "BBAHS Robotics Team",
+      "city": "Washington",
+      "stateProv": "DC",
       "homeRegion": "USCHS"
     }
   ],
@@ -5312,6 +6338,17 @@
   },
   "championshipCode": "USCHSCMP",
   "scoutEvents": {
+    "USCALACOS1": [
+      {
+        "season": 2026,
+        "eventCode": "USCALACOS1",
+        "teamNumber": 23549,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-21T00:55:53.415Z",
+        "updatedAt": "2026-10-21T00:55:53.415Z"
+      }
+    ],
     "USCHSPOQ1": [
       {
         "season": 2026,
@@ -26346,7 +27383,461 @@
         "createdAt": "2026-10-14T15:44:55.912Z",
         "updatedAt": "2026-12-06T00:20:44.836Z"
       }
+    ],
+    "USWVFAN": [
+      {
+        "season": 2026,
+        "eventCode": "USWVFAN",
+        "teamNumber": 2818,
+        "isRemote": false,
+        "stats": {
+          "rank": 1,
+          "rp": 5.666666666666667,
+          "tb1": 175,
+          "tb2": 7.5,
+          "wins": 6,
+          "losses": 0,
+          "ties": 0,
+          "dqs": 0,
+          "qualMatchesPlayed": 6,
+          "tot": {
+            "autoLeavePointsIndividual": 18,
+            "autoLeavePoints": 33,
+            "autoParkPointsIndividual": 15,
+            "autoParkPoints": 40,
+            "autoHivePoints": 200,
+            "dcHivePoints": 714,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 8,
+            "dcParkPointsIndividual": 30,
+            "dcParkPoints": 55,
+            "tips": 45,
+            "swarmRp": 6,
+            "pollinator1Rp": 6,
+            "pollinator2Rp": 4,
+            "autoPoints": 273,
+            "dcPoints": 777,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 20,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 20,
+            "totalPointsNp": 1050,
+            "totalPoints": 1070
+          },
+          "avg": {
+            "autoLeavePointsIndividual": 3,
+            "autoLeavePoints": 5.5,
+            "autoParkPointsIndividual": 2.5,
+            "autoParkPoints": 6.666666666666667,
+            "autoHivePoints": 33.333333333333336,
+            "dcHivePoints": 119,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 1.3333333333333333,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 9.166666666666666,
+            "tips": 7.5,
+            "swarmRp": 1,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 0.6666666666666666,
+            "autoPoints": 45.5,
+            "dcPoints": 129.5,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 3.3333333333333335,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 3.3333333333333335,
+            "totalPointsNp": 175,
+            "totalPoints": 178.33333333333334
+          },
+          "opr": {
+            "autoLeavePointsIndividual": 3,
+            "autoLeavePoints": 3.5000000000000044,
+            "autoParkPointsIndividual": 2.5,
+            "autoParkPoints": 3.750000000000005,
+            "autoHivePoints": 25.00000000000002,
+            "dcHivePoints": 87.00000000000009,
+            "dcFlowerPoints": -0.3749999999999997,
+            "dcGardenPoints": 0.4583333333333343,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 5.20833333333334,
+            "tips": 5.625000000000005,
+            "swarmRp": 0.6666666666666674,
+            "pollinator1Rp": 0.7500000000000008,
+            "pollinator2Rp": 0.5833333333333339,
+            "autoPoints": 32.250000000000036,
+            "dcPoints": 92.29166666666676,
+            "majorsCommittedPoints": -5.236256547818314e-16,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": -5.236256547818314e-16,
+            "majorsByOppPoints": 3.3333333333333353,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 3.3333333333333353,
+            "totalPointsNp": 124.5416666666668,
+            "totalPoints": 127.87500000000016
+          },
+          "min": {
+            "autoLeavePointsIndividual": 3,
+            "autoLeavePoints": 3,
+            "autoParkPointsIndividual": 0,
+            "autoParkPoints": 5,
+            "autoHivePoints": 20,
+            "dcHivePoints": 60,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 0,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 5,
+            "tips": 5,
+            "swarmRp": 1,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 0,
+            "autoPoints": 31,
+            "dcPoints": 73,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 0,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 0,
+            "totalPointsNp": 124,
+            "totalPoints": 124
+          },
+          "max": {
+            "autoLeavePointsIndividual": 3,
+            "autoLeavePoints": 6,
+            "autoParkPointsIndividual": 5,
+            "autoParkPoints": 10,
+            "autoHivePoints": 40,
+            "dcHivePoints": 162,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 3,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 10,
+            "tips": 10,
+            "swarmRp": 1,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 1,
+            "autoPoints": 56,
+            "dcPoints": 173,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 20,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 20,
+            "totalPointsNp": 224,
+            "totalPoints": 244
+          },
+          "dev": {
+            "autoLeavePointsIndividual": 0,
+            "autoLeavePoints": 1.118033988749895,
+            "autoParkPointsIndividual": 2.5,
+            "autoParkPoints": 2.357022603955158,
+            "autoHivePoints": 9.428090415820632,
+            "dcHivePoints": 34.19064199455752,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 0.9428090415820634,
+            "dcParkPointsIndividual": 0,
+            "dcParkPoints": 1.863389981249825,
+            "tips": 1.707825127659933,
+            "swarmRp": 0,
+            "pollinator1Rp": 0,
+            "pollinator2Rp": 0.4714045207910317,
+            "autoPoints": 9.72539630726344,
+            "dcPoints": 32.82656444609051,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 7.4535599249993,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 7.4535599249993,
+            "totalPointsNp": 34.30257521916783,
+            "totalPoints": 39.48276698622943
+          }
+        },
+        "createdAt": "2026-12-06T05:03:05.559Z",
+        "updatedAt": "2026-12-06T19:44:12.848Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USWVFAN",
+        "teamNumber": 20194,
+        "isRemote": false,
+        "stats": {
+          "rank": 3,
+          "rp": 3.6666666666666665,
+          "tb1": 120.33333333333333,
+          "tb2": 5,
+          "wins": 4,
+          "losses": 2,
+          "ties": 0,
+          "dqs": 0,
+          "qualMatchesPlayed": 6,
+          "tot": {
+            "autoLeavePointsIndividual": 15,
+            "autoLeavePoints": 30,
+            "autoParkPointsIndividual": 5,
+            "autoParkPoints": 25,
+            "autoHivePoints": 140,
+            "dcHivePoints": 468,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 9,
+            "dcParkPointsIndividual": 25,
+            "dcParkPoints": 50,
+            "tips": 30,
+            "swarmRp": 4,
+            "pollinator1Rp": 5,
+            "pollinator2Rp": 1,
+            "autoPoints": 195,
+            "dcPoints": 527,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 20,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 20,
+            "totalPointsNp": 722,
+            "totalPoints": 742
+          },
+          "avg": {
+            "autoLeavePointsIndividual": 2.5,
+            "autoLeavePoints": 5,
+            "autoParkPointsIndividual": 0.8333333333333334,
+            "autoParkPoints": 4.166666666666667,
+            "autoHivePoints": 23.333333333333332,
+            "dcHivePoints": 78,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 1.5,
+            "dcParkPointsIndividual": 4.166666666666667,
+            "dcParkPoints": 8.333333333333334,
+            "tips": 5,
+            "swarmRp": 0.6666666666666666,
+            "pollinator1Rp": 0.8333333333333334,
+            "pollinator2Rp": 0.16666666666666666,
+            "autoPoints": 32.5,
+            "dcPoints": 87.83333333333333,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 3.3333333333333335,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 3.3333333333333335,
+            "totalPointsNp": 120.33333333333333,
+            "totalPoints": 123.66666666666667
+          },
+          "opr": {
+            "autoLeavePointsIndividual": 2.5,
+            "autoLeavePoints": 2.9999999999999996,
+            "autoParkPointsIndividual": 0.8333333333333334,
+            "autoParkPoints": 1.0416666666666634,
+            "autoHivePoints": 10.83333333333333,
+            "dcHivePoints": 40.74999999999997,
+            "dcFlowerPoints": -8.118505867571457e-16,
+            "dcGardenPoints": 0.7916666666666656,
+            "dcParkPointsIndividual": 4.166666666666667,
+            "dcParkPoints": 4.374999999999997,
+            "tips": 2.6249999999999982,
+            "swarmRp": 0.2916666666666664,
+            "pollinator1Rp": 0.4999999999999999,
+            "pollinator2Rp": -1.3530843112619095e-16,
+            "autoPoints": 14.874999999999993,
+            "dcPoints": 45.91666666666663,
+            "majorsCommittedPoints": -0.8333333333333331,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": -0.8333333333333331,
+            "majorsByOppPoints": 3.333333333333335,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 3.333333333333335,
+            "totalPointsNp": 60.79166666666663,
+            "totalPoints": 64.12499999999997
+          },
+          "min": {
+            "autoLeavePointsIndividual": 0,
+            "autoLeavePoints": 3,
+            "autoParkPointsIndividual": 0,
+            "autoParkPoints": 0,
+            "autoHivePoints": 0,
+            "dcHivePoints": 26,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 0,
+            "dcParkPointsIndividual": 0,
+            "dcParkPoints": 5,
+            "tips": 1,
+            "swarmRp": 0,
+            "pollinator1Rp": 0,
+            "pollinator2Rp": 0,
+            "autoPoints": 8,
+            "dcPoints": 31,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 0,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 0,
+            "totalPointsNp": 39,
+            "totalPoints": 39
+          },
+          "max": {
+            "autoLeavePointsIndividual": 3,
+            "autoLeavePoints": 6,
+            "autoParkPointsIndividual": 5,
+            "autoParkPoints": 10,
+            "autoHivePoints": 40,
+            "dcHivePoints": 162,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 4,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 10,
+            "tips": 10,
+            "swarmRp": 1,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 1,
+            "autoPoints": 56,
+            "dcPoints": 173,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 20,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 20,
+            "totalPointsNp": 224,
+            "totalPoints": 244
+          },
+          "dev": {
+            "autoLeavePointsIndividual": 1.118033988749895,
+            "autoLeavePoints": 1.4142135623730951,
+            "autoParkPointsIndividual": 1.8633899812498247,
+            "autoParkPoints": 3.435921354681384,
+            "autoHivePoints": 13.743685418725535,
+            "dcHivePoints": 41.66533331199932,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 1.5,
+            "dcParkPointsIndividual": 1.8633899812498245,
+            "dcParkPoints": 2.357022603955158,
+            "tips": 2.6457513110645907,
+            "swarmRp": 0.4714045207910317,
+            "pollinator1Rp": 0.372677996249965,
+            "pollinator2Rp": 0.372677996249965,
+            "autoPoints": 16.479785597310826,
+            "dcPoints": 42.74504519694521,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 7.4535599249993,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 7.4535599249993,
+            "totalPointsNp": 54.631085981843306,
+            "totalPoints": 61.08373124017738
+          }
+        },
+        "createdAt": "2026-12-06T05:03:05.559Z",
+        "updatedAt": "2026-12-06T19:44:12.848Z"
+      }
     ]
   },
-  "scoutFailures": []
+  "scoutFailures": [],
+  "teamAvatars": {
+    "607": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "2898": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "7": {
+      "checked": 1796784836.478484,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/7_050f2636-ea41-43e1-9626-ce5a32934ccf.png",
+      "source": "scout-documented"
+    },
+    "194": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "354": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "1885": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "2930": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "226": {
+      "checked": 1796784836.478484,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/226_134f6ea9-9b5a-4536-8ce2-37c9e44dd91c.png",
+      "source": "scout-documented"
+    },
+    "369": {
+      "checked": 1796784836.478484,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/369_90948fb8-427e-434b-8aac-e54b674d9b21.png",
+      "source": "scout-documented"
+    },
+    "2818": {
+      "checked": 1796784836.478484,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/2818_9e677721-fd46-4c08-a5f8-0adea820ff5f.png",
+      "source": "scout-documented"
+    },
+    "519": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "293": {
+      "checked": 1796784836.478484,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/293_ce3233a7-7e80-4d03-a6b5-e870cb2052c4.png",
+      "source": "scout-documented"
+    },
+    "3116": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "3583": {
+      "checked": 1796784836.478484,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/3583_bcd7ca3e-7e27-44af-8e76-09a2964c32fe.png",
+      "source": "scout-documented"
+    },
+    "3796": {
+      "checked": 1796784836.478484,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/3796_7ef978cc-be2e-4ad3-9d06-ccc9a27773be.png",
+      "source": "scout-documented"
+    },
+    "3804": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "392": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "965": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "2897": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "3749": {
+      "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    }
+  }
 }
