@@ -85,6 +85,25 @@ def main():
     output["scoutEvents"] = scout
     output["scoutFailures"] = failures
     target = Path("data/chesapeake.json")
+    # Cache avatar metadata; limit new lookups per sync to avoid API overload.
+    try:
+        avatars = json.loads(target.read_text(encoding="utf-8")).get("teamAvatars", {})
+    except (OSError, ValueError):
+        avatars = {}
+    now = datetime.now(timezone.utc).timestamp()
+    pending = sorted(roster, key=lambda n: (n != 2818, n))
+    for number in [n for n in pending if now - avatars.get(str(n), {}).get("checked", 0) > 7*86400][:20]:
+        try:
+            req = urllib.request.Request(f"https://api.ftcscout.org/rest/v1/teams/{number}", headers={"Accept":"application/json","User-Agent":"ChesapeakeFTCTracker/1.0"})
+            with urllib.request.urlopen(req, timeout=15) as response:
+                row = json.load(response)
+            avatars[str(number)] = {"checked":now,"avatar":row.get("avatar")}
+        except HTTPError as exc:
+            if exc.code == 429: break
+            print(f"Avatar lookup unavailable for {number}: {exc}")
+        except (OSError, ValueError) as exc:
+            print(f"Avatar lookup unavailable for {number}: {exc}")
+    output["teamAvatars"] = {str(n):avatars[str(n)] for n in roster if str(n) in avatars}
     target.parent.mkdir(exist_ok=True)
     temp = target.with_suffix(".tmp")
     temp.write_text(json.dumps(output,indent=2),encoding="utf-8")
