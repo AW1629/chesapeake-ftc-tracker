@@ -2,7 +2,7 @@ name: Sync FIRST FTC data
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '*/5 * * * *'
 permissions:
   contents: write
 concurrency:
