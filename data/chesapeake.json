@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-09T02:51:53.325639+00:00",
+  "updatedAt": "2026-12-09T05:26:59.399012+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -27739,8 +27739,168 @@
   },
   "scoutFailures": [],
   "teamAvatars": {
+    "4634": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/4634_cf529d56-58af-423d-bfb7-f58767e86de3.png",
+      "source": "scout-documented"
+    },
+    "5904": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "6341": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "11525": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/11525_d16ef426-8ddf-48a6-9afd-3ce9e279a533.png",
+      "source": "scout-documented"
+    },
+    "11534": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "13353": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/13353_35cf974a-47b8-480e-872a-32018a31318d.png",
+      "source": "scout-documented"
+    },
+    "14691": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16129": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16598": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "4991": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/4991_3adaf2d8-2304-4553-adfe-8b24fc063039.png",
+      "source": "scout-documented"
+    },
+    "7518": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "9530": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/9530_692be595-050e-4e45-adda-771288f036ce.png",
+      "source": "scout-documented"
+    },
+    "11112": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/11112_118d915d-9e19-4119-9f83-ad91981450a1.png",
+      "source": "scout-documented"
+    },
+    "12096": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/12096_2d1a54dc-df52-4d48-b5cc-9090cda54abc.png",
+      "source": "scout-documented"
+    },
+    "13100": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/13100_b9a83350-c5e2-4a64-81e4-4d25863b5a7b.png",
+      "source": "scout-documented"
+    },
+    "14315": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/14315_8d91da1a-630a-4f9d-a0d5-ba0cf5dbfa7f.png",
+      "source": "scout-documented"
+    },
+    "14607": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
     "607": {
       "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8009": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8582": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "9770": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "10833": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "11695": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16270": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16943": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "6390": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8479": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "9338": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "10001": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "11500": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "15008": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16922": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "17394": {
+      "checked": 1796794215.356577,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -27749,9 +27909,134 @@
       "avatar": null,
       "source": "scout-documented"
     },
+    "7953": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8094": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8095": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8630": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/8630_4fdb95b9-678b-4b93-8f25-581b120c0f3c.png",
+      "source": "scout-documented"
+    },
+    "9064": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "12718": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/12718_b36e1adb-2dfe-4db0-80dc-6b353e25626f.png",
+      "source": "scout-documented"
+    },
+    "14575": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "15360": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16537": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/16537_dd166800-1928-4a47-a074-68cb57a6974d.png",
+      "source": "scout-documented"
+    },
+    "16774": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "4970": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "6383": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "6417": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/6417_a2d0b57f-dccf-4109-9625-61c0779dfa9e.png",
+      "source": "scout-documented"
+    },
+    "7039": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "7080": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/7080_26db5ba4-215b-4840-a0ab-a7600addb591.png",
+      "source": "scout-documented"
+    },
+    "8535": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/8535_8d41d85f-078c-4964-9486-0da7ae6791c4.png",
+      "source": "scout-documented"
+    },
+    "13804": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/13804_b533dd31-d6f3-4f93-a36a-803a7cc9a796.png",
+      "source": "scout-documented"
+    },
+    "14253": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "15317": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16720": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
     "7": {
       "checked": 1796784836.478484,
       "avatar": "https://ftcscout-api.mmathijs.nl/avatars/7_050f2636-ea41-43e1-9626-ce5a32934ccf.png",
+      "source": "scout-documented"
+    },
+    "4924": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/4924_4b125ce0-02b7-497a-b07e-47c728500535.png",
+      "source": "scout-documented"
+    },
+    "7278": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "7729": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8702": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/8702_48d91c70-8c3a-4964-88da-4eae71244a5f.png",
+      "source": "scout-documented"
+    },
+    "14597": {
+      "checked": 1796794215.356577,
+      "avatar": null,
       "source": "scout-documented"
     },
     "194": {
@@ -27774,6 +28059,16 @@
       "avatar": null,
       "source": "scout-documented"
     },
+    "6158": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16605": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
     "226": {
       "checked": 1796784836.478484,
       "avatar": "https://ftcscout-api.mmathijs.nl/avatars/226_134f6ea9-9b5a-4536-8ce2-37c9e44dd91c.png",
@@ -27789,8 +28084,23 @@
       "avatar": "https://ftcscout-api.mmathijs.nl/avatars/2818_9e677721-fd46-4c08-a5f8-0adea820ff5f.png",
       "source": "scout-documented"
     },
+    "4234": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/4234_eccc9652-e52d-4abe-b533-1fd4786833f6.png",
+      "source": "scout-documented"
+    },
     "519": {
       "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "5709": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "9073": {
+      "checked": 1796794215.356577,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -27814,9 +28124,69 @@
       "avatar": "https://ftcscout-api.mmathijs.nl/avatars/3796_7ef978cc-be2e-4ad3-9d06-ccc9a27773be.png",
       "source": "scout-documented"
     },
+    "5178": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/5178_4b699ddb-7a68-4678-8932-780074540735.png",
+      "source": "scout-documented"
+    },
+    "12838": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "15371": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16067": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
     "3804": {
       "checked": 1796784836.478484,
       "avatar": null,
+      "source": "scout-documented"
+    },
+    "4451": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "5014": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "5225": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "13463": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "6406": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "10216": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/10216_7b1abd14-1f1b-4542-8f60-0ba3ea47451c.png",
+      "source": "scout-documented"
+    },
+    "17219": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/17219_18723d49-3726-49a6-a1dc-3b521f709a0c.png",
+      "source": "scout-documented"
+    },
+    "13270": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/13270_a0de88be-ee6c-4a93-8fd3-c40aaa03c408.png",
       "source": "scout-documented"
     },
     "392": {
@@ -27836,6 +28206,136 @@
     },
     "3749": {
       "checked": 1796784836.478484,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "5233": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "5262": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "6633": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "6652": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "7182": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/7182_119b833a-8bd3-4733-a6a4-d55b0d99e900.png",
+      "source": "scout-documented"
+    },
+    "7265": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "7519": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "7631": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "7844": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8194": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8395": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "8735": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "9803": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "9830": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "10778": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "12655": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "13381": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "13599": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/13599_3a3ab785-c918-4e9b-8210-b655b1be2d2e.png",
+      "source": "scout-documented"
+    },
+    "13621": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "14052": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "15167": {
+      "checked": 1796794215.356577,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/15167_55e5c17e-0f7b-4707-b606-461cb5c322fd.png",
+      "source": "scout-documented"
+    },
+    "15664": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16439": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "16862": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "17150": {
+      "checked": 1796794215.356577,
+      "avatar": null,
+      "source": "scout-documented"
+    },
+    "17160": {
+      "checked": 1796794215.356577,
       "avatar": null,
       "source": "scout-documented"
     }
