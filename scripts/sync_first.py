@@ -73,14 +73,15 @@ def main():
         code = e["code"]
         try:
             url = f"https://api.ftcscout.org/rest/v1/events/{season}/{code}/teams"
-            with urllib.request.urlopen(url, timeout=30) as response:
+            req = urllib.request.Request(url, headers={"Accept":"application/json","User-Agent":"ChesapeakeFTCTracker/1.0"})
+            with urllib.request.urlopen(req, timeout=30) as response:
                 rows = json.load(response)
             if not isinstance(rows, list):
                 raise ValueError("Unexpected FTC Scout response")
             scout[code] = rows
         except (OSError, ValueError) as exc:
-            failures.append(code)
-            print(f"FTC Scout unavailable for {code}: {type(exc).__name__}")
+            failures.append({"event":code,"error":str(exc)})
+            print(f"FTC Scout unavailable for {code}: {exc}")
     output["scoutEvents"] = scout
     output["scoutFailures"] = failures
     target = Path("data/chesapeake.json")
