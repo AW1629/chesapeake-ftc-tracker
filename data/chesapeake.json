@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-09T23:57:56.769475+00:00",
+  "updatedAt": "2026-12-10T01:37:11.141357+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -3963,7 +3963,7 @@
     },
     {
       "teamNumber": 18442,
-      "nameShort": "Gear Rotation 18442",
+      "nameShort": "Gear Rotation",
       "city": "Sykesville",
       "stateProv": "MD",
       "homeRegion": "USCHS"
