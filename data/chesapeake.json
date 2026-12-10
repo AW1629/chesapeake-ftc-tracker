@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-10T19:16:45.121092+00:00",
+  "updatedAt": "2026-12-10T21:09:03.294588+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -27739,7 +27739,11 @@
   },
   "scoutFailures": [
     {
-      "event": "CABCVIKO",
+      "event": "AEDUKO",
+      "error": "The read operation timed out"
+    },
+    {
+      "event": "USCANOATQ",
       "error": "The read operation timed out"
     }
   ],
