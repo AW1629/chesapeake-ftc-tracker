@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-11T17:21:43.157802+00:00",
+  "updatedAt": "2026-12-11T19:13:00.633017+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -27739,7 +27739,7 @@
   },
   "scoutFailures": [
     {
-      "event": "USCALAMVS7",
+      "event": "USIAHUKO",
       "error": "The read operation timed out"
     }
   ],
@@ -27850,7 +27850,7 @@
       "source": "scout-documented"
     },
     "27662": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -27860,12 +27860,12 @@
       "source": "scout-documented"
     },
     "31084": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31656": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -27885,7 +27885,7 @@
       "source": "scout-documented"
     },
     "36150": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -27895,32 +27895,32 @@
       "source": "scout-documented"
     },
     "36862": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36907": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37083": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37084": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37114": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37240": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28070,17 +28070,17 @@
       "source": "scout-documented"
     },
     "27489": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31035": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31870": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28100,17 +28100,17 @@
       "source": "scout-documented"
     },
     "34187": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36855": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37391": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28205,37 +28205,37 @@
       "source": "scout-documented"
     },
     "31944": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "35715": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36516": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36840": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37041": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37215": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37216": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28315,17 +28315,17 @@
       "source": "scout-documented"
     },
     "35812": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37214": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37393": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28445,7 +28445,7 @@
       "source": "scout-documented"
     },
     "31201": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28465,22 +28465,22 @@
       "source": "scout-documented"
     },
     "32188": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "32415": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "32511": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "35800": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28580,7 +28580,7 @@
       "source": "scout-documented"
     },
     "27475": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28590,37 +28590,37 @@
       "source": "scout-documented"
     },
     "30623": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "30748": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "30819": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31904": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "32419": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36149": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36908": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28680,7 +28680,7 @@
       "source": "scout-documented"
     },
     "30460": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28805,7 +28805,7 @@
       "source": "scout-documented"
     },
     "35773": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28850,17 +28850,17 @@
       "source": "scout-documented"
     },
     "31828": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36773": {
-      "checked": 1796910059.922198,
-      "avatar": null,
+      "checked": 1797016621.96667,
+      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/36773_c5e21c88-cc35-438d-958d-5c8a5c3c3cb1.png",
       "source": "scout-documented"
     },
     "37209": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -28940,7 +28940,7 @@
       "source": "scout-documented"
     },
     "31251": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -29000,7 +29000,7 @@
       "source": "scout-documented"
     },
     "31871": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -29010,7 +29010,7 @@
       "source": "scout-documented"
     },
     "37149": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -29025,27 +29025,27 @@
       "source": "scout-documented"
     },
     "30681": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "30747": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31869": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "33629": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "34085": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -29125,7 +29125,7 @@
       "source": "scout-documented"
     },
     "30736": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -29145,12 +29145,12 @@
       "source": "scout-documented"
     },
     "32034": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "32035": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -29580,62 +29580,62 @@
       "source": "scout-documented"
     },
     "27466": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "27527": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "27814": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "30370": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "30505": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "30669": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "30691": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31461": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31576": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31676": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31837": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "31867": {
-      "checked": 1796903464.262568,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -29645,167 +29645,167 @@
       "source": "scout-documented"
     },
     "32336": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "32367": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "32805": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "32871": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "34185": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "35819": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36037": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36088": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36147": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36148": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36151": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36152": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36548": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36599": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36720": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36726": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36731": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36734": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36741": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36747": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36758": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36780": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36785": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36787": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36824": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36905": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36971": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "36996": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37039": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37402": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37407": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37412": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
     "37421": {
-      "checked": 1796910059.922198,
+      "checked": 1797016621.96667,
       "avatar": null,
       "source": "scout-documented"
     },
