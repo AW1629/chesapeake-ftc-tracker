@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-11T23:02:43.414505+00:00",
+  "updatedAt": "2026-12-12T01:22:46.723740+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -275,6 +275,10 @@
           "advancement": null
         }
       },
+      "advancementPoints": {
+        "status": "available",
+        "data": []
+      },
       "publishedSlots": 6,
       "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchchq1"
     },
@@ -521,6 +525,10 @@
           "fcmpReserved": 0,
           "advancement": null
         }
+      },
+      "advancementPoints": {
+        "status": "available",
+        "data": []
       },
       "publishedSlots": 6,
       "publishedSlotsSource": "https://www.firstchesapeake.org/ftc-q/2027/usfchmaq1"
@@ -6347,6 +6355,676 @@
         "stats": null,
         "createdAt": "2026-10-21T00:55:53.415Z",
         "updatedAt": "2026-10-21T00:55:53.415Z"
+      }
+    ],
+    "USCHSCHQ1": [
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 607,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 2898,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 4634,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 7953,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 8094,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 8095,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 8630,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 9064,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 12718,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 14575,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-11-12T05:54:30.832Z",
+        "updatedAt": "2026-11-12T05:54:30.832Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 15360,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 16537,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 16774,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 17682,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 18835,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 19873,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 20241,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 20690,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 22682,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 24225,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 25189,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 25653,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 25986,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 26394,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 26502,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 31201,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 31669,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 31711,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 31937,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 32086,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 32188,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 32415,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 32511,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 35800,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 37599,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 37823,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 38147,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:52.420Z",
+        "updatedAt": "2026-10-14T15:44:52.420Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSCHQ1",
+        "teamNumber": 38851,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-11-02T20:56:57.342Z",
+        "updatedAt": "2026-11-02T20:56:57.342Z"
+      }
+    ],
+    "USCHSMAQ1": [
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 7,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 194,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 226,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 354,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 369,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 1885,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 2818,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 4234,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 7729,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 11534,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 13353,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 16129,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 23549,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 23565,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 23566,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 23567,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 24179,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 24420,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 25724,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 26651,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 26873,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 27255,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 30329,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 31084,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 31828,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 35790,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 35812,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 36773,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 37083,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 37084,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 37114,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 37209,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 37452,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 37793,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 38033,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USCHSMAQ1",
+        "teamNumber": 38189,
+        "isRemote": false,
+        "stats": null,
+        "createdAt": "2026-10-14T15:44:53.664Z",
+        "updatedAt": "2026-10-14T15:44:53.664Z"
       }
     ],
     "USCHSPOQ1": [
