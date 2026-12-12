@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-12T22:11:09.274717+00:00",
+  "updatedAt": "2026-12-12T23:58:01.372812+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -273,12 +273,602 @@
           "advancesTo": "USCHSCMP",
           "slots": 6,
           "fcmpReserved": 0,
-          "advancement": null
+          "advancement": [
+            {
+              "team": 4634,
+              "displayTeam": "4634",
+              "slot": 1,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 8630,
+              "displayTeam": "8630",
+              "slot": 3,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 20690,
+              "displayTeam": "20690",
+              "slot": 4,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 20241,
+              "displayTeam": "20241",
+              "slot": 5,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 8094,
+              "displayTeam": "8094",
+              "slot": 6,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 12718,
+              "displayTeam": "12718",
+              "slot": 7,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            }
+          ]
         }
       },
       "advancementPoints": {
         "status": "available",
-        "data": []
+        "data": [
+          {
+            "team": 4634,
+            "points": [
+              113,
+              60,
+              20,
+              19,
+              14,
+              58.0,
+              23.6,
+              91,
+              61,
+              480629.3622
+            ]
+          },
+          {
+            "team": 26394,
+            "points": [
+              87,
+              12,
+              40,
+              20,
+              15,
+              68.8,
+              38.0,
+              88,
+              75,
+              202080.7625
+            ]
+          },
+          {
+            "team": 8630,
+            "points": [
+              82,
+              6,
+              40,
+              20,
+              16,
+              96.8,
+              27.2,
+              121,
+              92,
+              256920.934
+            ]
+          },
+          {
+            "team": 20690,
+            "points": [
+              57,
+              30,
+              0,
+              16,
+              11,
+              53.8,
+              19.0,
+              58,
+              57,
+              482508.2569
+            ]
+          },
+          {
+            "team": 20241,
+            "points": [
+              54,
+              0,
+              20,
+              19,
+              15,
+              43.0,
+              14.4,
+              57,
+              46,
+              785742.1667
+            ]
+          },
+          {
+            "team": 8094,
+            "points": [
+              47,
+              15,
+              0,
+              18,
+              14,
+              53.4,
+              15.8,
+              66,
+              57,
+              643284.7497
+            ]
+          },
+          {
+            "team": 12718,
+            "points": [
+              44,
+              12,
+              5,
+              15,
+              12,
+              56.8,
+              21.8,
+              66,
+              65,
+              443098.0002
+            ]
+          },
+          {
+            "team": 16774,
+            "points": [
+              44,
+              12,
+              5,
+              15,
+              12,
+              50.2,
+              15.8,
+              74,
+              64,
+              850934.4431
+            ]
+          },
+          {
+            "team": 32511,
+            "points": [
+              40,
+              0,
+              10,
+              17,
+              13,
+              52.8,
+              13.2,
+              74,
+              65,
+              304776.0627
+            ]
+          },
+          {
+            "team": 24225,
+            "points": [
+              38,
+              0,
+              10,
+              17,
+              11,
+              52.6,
+              11.6,
+              121,
+              47,
+              16677.1714
+            ]
+          },
+          {
+            "team": 32415,
+            "points": [
+              31,
+              0,
+              0,
+              18,
+              13,
+              53.2,
+              18.4,
+              62,
+              56,
+              249644.8247
+            ]
+          },
+          {
+            "team": 37599,
+            "points": [
+              29,
+              0,
+              0,
+              16,
+              13,
+              51.0,
+              17.2,
+              89,
+              64,
+              753560.5901
+            ]
+          },
+          {
+            "team": 9064,
+            "points": [
+              22,
+              12,
+              0,
+              0,
+              10,
+              44.8,
+              15.8,
+              50,
+              49,
+              716690.324
+            ]
+          },
+          {
+            "team": 26502,
+            "points": [
+              21,
+              12,
+              0,
+              0,
+              9,
+              34.8,
+              14.4,
+              70,
+              39,
+              96033.4157
+            ]
+          },
+          {
+            "team": 16537,
+            "points": [
+              20,
+              12,
+              0,
+              0,
+              8,
+              41.0,
+              14.2,
+              53,
+              47,
+              76899.5526
+            ]
+          },
+          {
+            "team": 18835,
+            "points": [
+              20,
+              12,
+              0,
+              0,
+              8,
+              24.0,
+              7.8,
+              45,
+              26,
+              156087.6605
+            ]
+          },
+          {
+            "team": 8095,
+            "points": [
+              18,
+              12,
+              0,
+              0,
+              6,
+              33.2,
+              10.4,
+              47,
+              37,
+              80774.2185
+            ]
+          },
+          {
+            "team": 14575,
+            "points": [
+              12,
+              0,
+              0,
+              0,
+              12,
+              55.8,
+              27.4,
+              88,
+              58,
+              36166.8514
+            ]
+          },
+          {
+            "team": 38851,
+            "points": [
+              11,
+              0,
+              0,
+              0,
+              11,
+              53.2,
+              18.8,
+              75,
+              53,
+              502117.1949
+            ]
+          },
+          {
+            "team": 31711,
+            "points": [
+              11,
+              0,
+              0,
+              0,
+              11,
+              45.8,
+              16.4,
+              57,
+              51,
+              854625.8728
+            ]
+          },
+          {
+            "team": 35800,
+            "points": [
+              10,
+              0,
+              0,
+              0,
+              10,
+              50.6,
+              10.6,
+              92,
+              51,
+              489811.4558
+            ]
+          },
+          {
+            "team": 31904,
+            "points": [
+              10,
+              0,
+              0,
+              0,
+              10,
+              30.4,
+              12.0,
+              62,
+              26,
+              562484.1792
+            ]
+          },
+          {
+            "team": 25189,
+            "points": [
+              9,
+              0,
+              0,
+              0,
+              9,
+              51.6,
+              13.8,
+              60,
+              53,
+              195697.8947
+            ]
+          },
+          {
+            "team": 25986,
+            "points": [
+              9,
+              0,
+              0,
+              0,
+              9,
+              49.6,
+              13.8,
+              65,
+              64,
+              100634.4888
+            ]
+          },
+          {
+            "team": 19873,
+            "points": [
+              9,
+              0,
+              0,
+              0,
+              9,
+              40.2,
+              14.2,
+              60,
+              49,
+              461310.2417
+            ]
+          },
+          {
+            "team": 17682,
+            "points": [
+              8,
+              0,
+              0,
+              0,
+              8,
+              42.0,
+              17.2,
+              64,
+              50,
+              508826.0609
+            ]
+          },
+          {
+            "team": 22682,
+            "points": [
+              8,
+              0,
+              0,
+              0,
+              8,
+              30.6,
+              12.2,
+              49,
+              37,
+              745227.1993
+            ]
+          },
+          {
+            "team": 15360,
+            "points": [
+              7,
+              0,
+              0,
+              0,
+              7,
+              41.0,
+              19.8,
+              57,
+              47,
+              673976.4438
+            ]
+          },
+          {
+            "team": 31937,
+            "points": [
+              7,
+              0,
+              0,
+              0,
+              7,
+              35.2,
+              10.8,
+              56,
+              43,
+              220236.5599
+            ]
+          },
+          {
+            "team": 37823,
+            "points": [
+              7,
+              0,
+              0,
+              0,
+              7,
+              34.8,
+              14.8,
+              65,
+              34,
+              412006.1081
+            ]
+          },
+          {
+            "team": 31201,
+            "points": [
+              6,
+              0,
+              0,
+              0,
+              6,
+              34.2,
+              9.6,
+              47,
+              43,
+              175457.9665
+            ]
+          },
+          {
+            "team": 25653,
+            "points": [
+              6,
+              0,
+              0,
+              0,
+              6,
+              31.8,
+              7.8,
+              50,
+              42,
+              15015.9048
+            ]
+          },
+          {
+            "team": 31669,
+            "points": [
+              5,
+              0,
+              0,
+              0,
+              5,
+              29.6,
+              10.8,
+              42,
+              31,
+              396565.2841
+            ]
+          },
+          {
+            "team": 32188,
+            "points": [
+              5,
+              0,
+              0,
+              0,
+              5,
+              27.4,
+              7.2,
+              36,
+              31,
+              627013.9851
+            ]
+          },
+          {
+            "team": 2898,
+            "points": [
+              4,
+              0,
+              0,
+              0,
+              4,
+              33.6,
+              11.2,
+              91,
+              21,
+              58791.4372
+            ]
+          },
+          {
+            "team": 7953,
+            "points": [
+              4,
+              0,
+              0,
+              0,
+              4,
+              19.2,
+              6.6,
+              29,
+              28,
+              155534.9667
+            ]
+          }
+        ]
       }
     },
     {
@@ -316,7 +906,6 @@
         30623,
         30748,
         30819,
-        31904,
         31944,
         32419,
         35826,
@@ -522,12 +1111,602 @@
           "advancesTo": "USCHSCMP",
           "slots": 6,
           "fcmpReserved": 0,
-          "advancement": null
+          "advancement": [
+            {
+              "team": 2818,
+              "displayTeam": "2818",
+              "slot": 3,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 30329,
+              "displayTeam": "30329",
+              "slot": 4,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 13353,
+              "displayTeam": "13353",
+              "slot": 5,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 37209,
+              "displayTeam": "37209",
+              "slot": 6,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 26651,
+              "displayTeam": "26651",
+              "slot": 7,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            },
+            {
+              "team": 27255,
+              "displayTeam": "27255",
+              "slot": 8,
+              "criteria": "Points",
+              "declined": false,
+              "status": "FIRST"
+            }
+          ]
         }
       },
       "advancementPoints": {
         "status": "available",
-        "data": []
+        "data": [
+          {
+            "team": 369,
+            "points": [
+              113,
+              60,
+              20,
+              18,
+              15,
+              106.4,
+              26.8,
+              122,
+              119,
+              126609.6049
+            ]
+          },
+          {
+            "team": 226,
+            "points": [
+              103,
+              30,
+              40,
+              20,
+              13,
+              100.2,
+              29.2,
+              184,
+              94,
+              31671.4336
+            ]
+          },
+          {
+            "team": 2818,
+            "points": [
+              88,
+              12,
+              40,
+              20,
+              16,
+              161.2,
+              38.2,
+              184,
+              168,
+              468483.505
+            ]
+          },
+          {
+            "team": 30329,
+            "points": [
+              56,
+              12,
+              10,
+              19,
+              15,
+              84.0,
+              28.4,
+              168,
+              68,
+              423582.6468
+            ]
+          },
+          {
+            "team": 13353,
+            "points": [
+              55,
+              12,
+              10,
+              19,
+              14,
+              85.2,
+              16.6,
+              161,
+              111,
+              785358.1472
+            ]
+          },
+          {
+            "team": 37209,
+            "points": [
+              52,
+              0,
+              20,
+              18,
+              14,
+              72.0,
+              20.4,
+              138,
+              62,
+              452440.403
+            ]
+          },
+          {
+            "team": 26651,
+            "points": [
+              44,
+              12,
+              5,
+              15,
+              12,
+              49.8,
+              9.6,
+              65,
+              62,
+              678179.4551
+            ]
+          },
+          {
+            "team": 27255,
+            "points": [
+              34,
+              6,
+              0,
+              16,
+              12,
+              51.2,
+              21.2,
+              78,
+              52,
+              210458.9921
+            ]
+          },
+          {
+            "team": 37452,
+            "points": [
+              32,
+              0,
+              5,
+              15,
+              12,
+              60.6,
+              14.4,
+              93,
+              57,
+              212652.2898
+            ]
+          },
+          {
+            "team": 35790,
+            "points": [
+              30,
+              0,
+              0,
+              17,
+              13,
+              61.4,
+              29.2,
+              81,
+              66,
+              650048.7584
+            ]
+          },
+          {
+            "team": 23567,
+            "points": [
+              29,
+              0,
+              0,
+              16,
+              13,
+              64.4,
+              17.4,
+              78,
+              68,
+              325349.4259
+            ]
+          },
+          {
+            "team": 23566,
+            "points": [
+              27,
+              0,
+              0,
+              17,
+              10,
+              45.2,
+              16.6,
+              65,
+              50,
+              656763.0419
+            ]
+          },
+          {
+            "team": 1885,
+            "points": [
+              26,
+              15,
+              0,
+              0,
+              11,
+              54.4,
+              15.4,
+              60,
+              60,
+              124792.6001
+            ]
+          },
+          {
+            "team": 7729,
+            "points": [
+              22,
+              12,
+              0,
+              0,
+              10,
+              33.4,
+              12.4,
+              50,
+              36,
+              637464.1286
+            ]
+          },
+          {
+            "team": 35812,
+            "points": [
+              21,
+              12,
+              0,
+              0,
+              9,
+              46.4,
+              11.8,
+              69,
+              50,
+              716787.9522
+            ]
+          },
+          {
+            "team": 7,
+            "points": [
+              17,
+              12,
+              0,
+              0,
+              5,
+              34.2,
+              9.6,
+              43,
+              39,
+              406510.0668
+            ]
+          },
+          {
+            "team": 4234,
+            "points": [
+              17,
+              12,
+              0,
+              0,
+              5,
+              28.4,
+              7.4,
+              51,
+              26,
+              497992.2363
+            ]
+          },
+          {
+            "team": 11534,
+            "points": [
+              11,
+              0,
+              0,
+              0,
+              11,
+              53.6,
+              19.8,
+              82,
+              57,
+              35885.5431
+            ]
+          },
+          {
+            "team": 37114,
+            "points": [
+              11,
+              0,
+              0,
+              0,
+              11,
+              49.2,
+              22.2,
+              94,
+              67,
+              544684.9775
+            ]
+          },
+          {
+            "team": 23565,
+            "points": [
+              11,
+              0,
+              0,
+              0,
+              11,
+              35.2,
+              19.2,
+              46,
+              44,
+              558679.9283
+            ]
+          },
+          {
+            "team": 31084,
+            "points": [
+              10,
+              0,
+              0,
+              0,
+              10,
+              74.6,
+              28.0,
+              119,
+              81,
+              580728.0612
+            ]
+          },
+          {
+            "team": 24179,
+            "points": [
+              9,
+              0,
+              0,
+              0,
+              9,
+              69.2,
+              19.2,
+              155,
+              65,
+              510111.3438
+            ]
+          },
+          {
+            "team": 31828,
+            "points": [
+              9,
+              0,
+              0,
+              0,
+              9,
+              54.4,
+              12.8,
+              122,
+              50,
+              772442.0804
+            ]
+          },
+          {
+            "team": 37793,
+            "points": [
+              9,
+              0,
+              0,
+              0,
+              9,
+              41.8,
+              8.4,
+              76,
+              44,
+              610929.0034
+            ]
+          },
+          {
+            "team": 194,
+            "points": [
+              8,
+              0,
+              0,
+              0,
+              8,
+              55.6,
+              18.2,
+              84,
+              82,
+              422642.5183
+            ]
+          },
+          {
+            "team": 36773,
+            "points": [
+              8,
+              0,
+              0,
+              0,
+              8,
+              52.0,
+              10.8,
+              104,
+              50,
+              518095.1771
+            ]
+          },
+          {
+            "team": 38033,
+            "points": [
+              8,
+              0,
+              0,
+              0,
+              8,
+              45.4,
+              17.2,
+              64,
+              60,
+              765176.8359
+            ]
+          },
+          {
+            "team": 37084,
+            "points": [
+              8,
+              0,
+              0,
+              0,
+              8,
+              39.6,
+              13.6,
+              52,
+              50,
+              702325.5597
+            ]
+          },
+          {
+            "team": 16129,
+            "points": [
+              7,
+              0,
+              0,
+              0,
+              7,
+              44.0,
+              14.4,
+              52,
+              47,
+              664607.8253
+            ]
+          },
+          {
+            "team": 25724,
+            "points": [
+              7,
+              0,
+              0,
+              0,
+              7,
+              44.0,
+              14.2,
+              52,
+              47,
+              682067.3727
+            ]
+          },
+          {
+            "team": 354,
+            "points": [
+              7,
+              0,
+              0,
+              0,
+              7,
+              41.0,
+              27.2,
+              63,
+              47,
+              76035.6177
+            ]
+          },
+          {
+            "team": 37083,
+            "points": [
+              6,
+              0,
+              0,
+              0,
+              6,
+              41.8,
+              12.2,
+              54,
+              51,
+              604242.4461
+            ]
+          },
+          {
+            "team": 24420,
+            "points": [
+              6,
+              0,
+              0,
+              0,
+              6,
+              36.8,
+              9.8,
+              49,
+              49,
+              228507.3907
+            ]
+          },
+          {
+            "team": 23549,
+            "points": [
+              6,
+              0,
+              0,
+              0,
+              6,
+              31.8,
+              10.4,
+              39,
+              38,
+              778797.5874
+            ]
+          },
+          {
+            "team": 38189,
+            "points": [
+              4,
+              0,
+              0,
+              0,
+              4,
+              40.6,
+              9.4,
+              43,
+              43,
+              8368.7831
+            ]
+          },
+          {
+            "team": 26873,
+            "points": [
+              4,
+              0,
+              0,
+              0,
+              4,
+              23.4,
+              3.2,
+              45,
+              22,
+              168093.433
+            ]
+          }
+        ]
       }
     },
     {
@@ -6259,13 +7438,111 @@
         "advancedFrom": "USCHSCHQ1",
         "advancedFromRegion": null,
         "slots": 6,
-        "advancement": null
+        "advancement": [
+          {
+            "team": 4634,
+            "displayTeam": "4634",
+            "slot": 1,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 8630,
+            "displayTeam": "8630",
+            "slot": 3,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 20690,
+            "displayTeam": "20690",
+            "slot": 4,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 20241,
+            "displayTeam": "20241",
+            "slot": 5,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 8094,
+            "displayTeam": "8094",
+            "slot": 6,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 12718,
+            "displayTeam": "12718",
+            "slot": 7,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          }
+        ]
       },
       {
         "advancedFrom": "USCHSMAQ1",
         "advancedFromRegion": null,
         "slots": 6,
-        "advancement": null
+        "advancement": [
+          {
+            "team": 2818,
+            "displayTeam": "2818",
+            "slot": 3,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 30329,
+            "displayTeam": "30329",
+            "slot": 4,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 13353,
+            "displayTeam": "13353",
+            "slot": 5,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 37209,
+            "displayTeam": "37209",
+            "slot": 6,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 26651,
+            "displayTeam": "26651",
+            "slot": 7,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          },
+          {
+            "team": 27255,
+            "displayTeam": "27255",
+            "slot": 8,
+            "criteria": "Points",
+            "declined": false,
+            "status": "FIRST"
+          }
+        ]
       },
       {
         "advancedFrom": "USCHSCHQ2",
@@ -6344,10 +7621,6 @@
   "championshipCode": "USCHSCMP",
   "scoutEvents": {},
   "scoutFailures": [
-    {
-      "event": "CAABCAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "event": "CAABCAN",
       "error": "HTTP Error 429: Too Many Requests"
@@ -7425,10 +8698,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLFLKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USFLFLN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -7445,107 +8714,11 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLGCM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLGCM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLJAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLJAS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USFLLAKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "event": "USFLMEKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNEM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNEM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNEM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNIKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORDE",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORKO1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORM2A",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORM2B",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORM2C",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLPGKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLROM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLROM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLROM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSCM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSFM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSFM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSPN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSWM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSWM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -7853,6 +9026,18 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USIANON",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIASOS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIASUNM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USIASUNM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -7874,6 +9059,10 @@
     },
     {
       "event": "USIAWAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAWINBM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -7926,6 +9115,50 @@
     },
     {
       "event": "USIDMEN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDMEQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDMOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM1H1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM1H2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM2H1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM2H2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCHKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -8637,10 +9870,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMOKSCHKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USMOKSKCEM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -8650,10 +9879,6 @@
     },
     {
       "event": "USMOKSKCEM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCEM4",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -8693,10 +9918,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMOKSKCWM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USMOKSKCWM6",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -8722,130 +9943,6 @@
     },
     {
       "event": "USMOKSSLKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLNM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLNM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLNM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLNM7",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLSM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLSM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLSM6",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLSM7",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSWM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSWM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSWM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSWM6",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMSHAN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMSMEKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMSMEN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMSMOQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMSOXN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMSTUQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMTBIKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMTBUQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMTHEKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMTKAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMTKAN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMTSRKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USNCGRKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USNCGRN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -9377,6 +10474,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USPAEXKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USPAGIN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -9389,7 +10490,15 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USPALAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USPALAQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USPAPHDE1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -9398,6 +10507,10 @@
     },
     {
       "event": "USPAPHKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USPAPIKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -9434,6 +10547,14 @@
     },
     {
       "event": "USTNKNKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTNMUS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEAUKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -9498,6 +10619,86 @@
     },
     {
       "event": "USTXCEGEM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEGEM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEHCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEHCM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEHLM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEHLM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCENSM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCENSM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCESAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCESAN1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEUCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEUCM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEWAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEWAM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEWAM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEWAM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEWAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEXAM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEXAM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEXBM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEXBM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -9961,10 +11162,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWINOSLM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USWINOSLM4",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -9994,14 +11191,6 @@
     },
     {
       "event": "USWYCAN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "UZTAQ1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "ZACTKO",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
@@ -10187,22 +11376,22 @@
       "source": "scout-documented"
     },
     "37705": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "37793": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38226": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38389": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -10377,7 +11566,7 @@
       "source": "scout-documented"
     },
     "37623": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -10387,12 +11576,12 @@
       "source": "scout-documented"
     },
     "38644": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38778": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -10502,7 +11691,7 @@
       "source": "scout-documented"
     },
     "38708": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -10592,7 +11781,7 @@
       "source": "scout-documented"
     },
     "38490": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -10752,7 +11941,7 @@
       "source": "scout-documented"
     },
     "37599": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -10762,7 +11951,7 @@
       "source": "scout-documented"
     },
     "38851": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -10957,7 +12146,7 @@
       "source": "scout-documented"
     },
     "38651": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -11072,12 +12261,12 @@
       "source": "scout-documented"
     },
     "37452": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38161": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -11127,12 +12316,12 @@
       "source": "scout-documented"
     },
     "38033": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38189": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -11172,17 +12361,17 @@
       "source": "scout-documented"
     },
     "37824": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38044": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38529": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -11342,7 +12531,7 @@
       "source": "scout-documented"
     },
     "38147": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -11422,7 +12611,7 @@
       "source": "scout-documented"
     },
     "37491": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -12072,77 +13261,77 @@
       "source": "scout-documented"
     },
     "37730": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "37934": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38257": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38265": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38433": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38487": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38505": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38868": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38901": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "38996": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "39077": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "39439": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "39455": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "39469": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     },
     "39746": {
-      "checked": 1797023229.68687,
+      "checked": 1797119945.125844,
       "avatar": null,
       "source": "scout-documented"
     }
