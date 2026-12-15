@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-15T17:20:42.596241+00:00",
+  "updatedAt": "2026-12-15T19:16:58.311752+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -55355,16 +55355,7 @@
       }
     ]
   },
-  "scoutFailures": [
-    {
-      "event": "BRRJQ",
-      "error": "The read operation timed out"
-    },
-    {
-      "event": "USCANOSJDE1",
-      "error": "The read operation timed out"
-    }
-  ],
+  "scoutFailures": [],
   "teamAvatars": {
     "4634": {
       "checked": 1796794215.356577,
