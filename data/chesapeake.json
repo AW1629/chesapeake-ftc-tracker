@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-16T21:34:28.383738+00:00",
+  "updatedAt": "2026-12-16T22:30:11.381295+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -8887,3617 +8887,292 @@
   },
   "championshipCode": "USCHSCMP",
   "scoutEvents": {
-    "USCHSWAQ2": [
+    "USWVFAN": [
       {
         "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 4991,
-        "isRemote": false,
-        "stats": {
-          "rank": 2,
-          "rp": 3.6,
-          "tb1": 60.2,
-          "tb2": 1.8,
-          "wins": 5,
-          "losses": 0,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 9,
-            "autoLeavePoints": 21,
-            "autoParkPointsIndividual": 20,
-            "autoParkPoints": 35,
-            "autoHivePoints": 20,
-            "dcHivePoints": 176,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 14,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 35,
-            "tips": 9,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 76,
-            "dcPoints": 225,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 40,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 40,
-            "totalPointsNp": 301,
-            "totalPoints": 341
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 1.8,
-            "autoLeavePoints": 4.2,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 7,
-            "autoHivePoints": 4,
-            "dcHivePoints": 35.2,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.8,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 7,
-            "tips": 1.8,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 15.2,
-            "dcPoints": 45,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 60.2,
-            "totalPoints": 68.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 1.8,
-            "autoLeavePoints": 2.03381127460854,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 4.930858144507654,
-            "autoHivePoints": -0.4811781595058578,
-            "dcHivePoints": 22.70435082013736,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.3225555777956193,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 1.6193314206521752,
-            "tips": 1.0955622730595693,
-            "swarmRp": 0.11083644271217172,
-            "pollinator1Rp": -0.010615880136446086,
-            "pollinator2Rp": 0,
-            "autoPoints": 6.483491259610335,
-            "dcPoints": 26.646237818585153,
-            "majorsCommittedPoints": -0.365715791310667,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -0.365715791310667,
-            "majorsByOppPoints": 8.128013040757606,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8.128013040757606,
-            "totalPointsNp": 33.129729078195496,
-            "totalPoints": 41.257742118953104
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 20,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8,
-            "dcPoints": 27,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 35,
-            "totalPoints": 46
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 48,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 5,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 33,
-            "dcPoints": 61,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 40,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 40,
-            "totalPointsNp": 94,
-            "totalPoints": 94
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.4696938456699067,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 8,
-            "dcHivePoints": 10.476640682967036,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.7204650534085255,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 0.7483314773547883,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.368030742904295,
-            "dcPoints": 12.83744522870497,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 16,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 16,
-            "totalPointsNp": 20.951372270092477,
-            "totalPoints": 17.080983578236943
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 10216,
-        "isRemote": false,
-        "stats": {
-          "rank": 21,
-          "rp": 1.4,
-          "tb1": 50.6,
-          "tb2": 1.4,
-          "wins": 1,
-          "losses": 4,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 9,
-            "autoLeavePoints": 18,
-            "autoParkPointsIndividual": 20,
-            "autoParkPoints": 25,
-            "autoHivePoints": 20,
-            "dcHivePoints": 138,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 7,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 45,
-            "tips": 7,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 63,
-            "dcPoints": 190,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 40,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 40,
-            "totalPointsNp": 253,
-            "totalPoints": 293
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 1.8,
-            "autoLeavePoints": 3.6,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 5,
-            "autoHivePoints": 4,
-            "dcHivePoints": 27.6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.4,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 9,
-            "tips": 1.4,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 12.6,
-            "dcPoints": 38,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 50.6,
-            "totalPoints": 58.6
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 1.8,
-            "autoLeavePoints": 1.7358281785484801,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 3.5298640527537506,
-            "autoHivePoints": -0.41978099544102954,
-            "dcHivePoints": 11.333624649418871,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.2999547367156967,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 4.560459954828399,
-            "tips": 0.45762587195658827,
-            "swarmRp": 0.387056785671775,
-            "pollinator1Rp": -0.03998204055458135,
-            "pollinator2Rp": 0,
-            "autoPoints": 4.8459112358612,
-            "dcPoints": 17.19403934096297,
-            "majorsCommittedPoints": 3.876751551970392,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 3.876751551970392,
-            "majorsByOppPoints": 6.038710223201852,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 6.038710223201852,
-            "totalPointsNp": 22.039950576824175,
-            "totalPoints": 28.07866080002603
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 20,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 0,
-            "dcPoints": 30,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 32,
-            "totalPoints": 41
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 44,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 30,
-            "dcPoints": 56,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 86,
-            "totalPoints": 106
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.4696938456699067,
-            "autoLeavePoints": 2.9393876913398134,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 3.1622776601683795,
-            "autoHivePoints": 8,
-            "dcHivePoints": 9.830564581955606,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 2,
-            "tips": 0.8,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.687104830649867,
-            "dcPoints": 9.633275663033837,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 9.797958971132712,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 9.797958971132712,
-            "totalPointsNp": 18.7040102651811,
-            "totalPoints": 24.08817137102773
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 12718,
-        "isRemote": false,
-        "stats": {
-          "rank": 10,
-          "rp": 2.4,
-          "tb1": 56,
-          "tb2": 1.4,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 12,
-            "autoLeavePoints": 21,
-            "autoParkPointsIndividual": 20,
-            "autoParkPoints": 40,
-            "autoHivePoints": 40,
-            "dcHivePoints": 140,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 35,
-            "tips": 7,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 101,
-            "dcPoints": 179,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 40,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 40,
-            "totalPointsNp": 280,
-            "totalPoints": 320
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 4.2,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 8,
-            "autoHivePoints": 8,
-            "dcHivePoints": 28,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 7,
-            "tips": 1.4,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 20.2,
-            "dcPoints": 35.8,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 56,
-            "totalPoints": 64
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 2.121679077331962,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 3.8740598300062663,
-            "autoHivePoints": 1.9284757973107354,
-            "dcHivePoints": 19.31940252856952,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.08209127381272421,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 3.1848961553977464,
-            "tips": 0.7992185983961165,
-            "swarmRp": 0.22258374527303781,
-            "pollinator1Rp": 0.010852064923297744,
-            "pollinator2Rp": 0,
-            "autoPoints": 7.924214704648962,
-            "dcPoints": 22.586389957780003,
-            "majorsCommittedPoints": 4.868439226974679,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4.868439226974679,
-            "majorsByOppPoints": 8.756948531223571,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8.756948531223571,
-            "totalPointsNp": 30.510604662428975,
-            "totalPoints": 39.26755319365253
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 20,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 0,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8,
-            "dcPoints": 25,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 33,
-            "totalPoints": 33
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 34,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 36,
-            "dcPoints": 46,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 75,
-            "totalPoints": 89
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.2000000000000002,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 5.796550698475776,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.7483314773547883,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 4,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.822013364905319,
-            "dcPoints": 7.413501197140255,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 9.797958971132712,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 9.797958971132712,
-            "totalPointsNp": 15.231546211727817,
-            "totalPoints": 18.76166303929372
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 13270,
-        "isRemote": false,
-        "stats": {
-          "rank": 5,
-          "rp": 2.8,
-          "tb1": 63.6,
-          "tb2": 2.2,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 21,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 20,
-            "autoHivePoints": 60,
-            "dcHivePoints": 172,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 5,
-            "dcParkPointsIndividual": 15,
-            "dcParkPoints": 40,
-            "tips": 11,
-            "swarmRp": 4,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 0,
-            "autoPoints": 101,
-            "dcPoints": 217,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 318,
-            "totalPoints": 318
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 4.2,
-            "autoParkPointsIndividual": 1,
-            "autoParkPoints": 4,
-            "autoHivePoints": 12,
-            "dcHivePoints": 34.4,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 8,
-            "tips": 2.2,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0.2,
-            "pollinator2Rp": 0,
-            "autoPoints": 20.2,
-            "dcPoints": 43.4,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 63.6,
-            "totalPoints": 63.6
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 2.845192084578419,
-            "autoParkPointsIndividual": 1,
-            "autoParkPoints": 0.9770333415557719,
-            "autoHivePoints": 6.261629442715174,
-            "dcHivePoints": 24.00389068349133,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": -0.3555978198412547,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 3.7794776418168983,
-            "tips": 1.4229842005790194,
-            "swarmRp": 0.5189860252939495,
-            "pollinator1Rp": 0.20441871360810163,
-            "pollinator2Rp": 0,
-            "autoPoints": 10.083854868849365,
-            "dcPoints": 27.427770505466974,
-            "majorsCommittedPoints": -0.7164648517555942,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -0.7164648517555942,
-            "majorsByOppPoints": -3.4100813568856827,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -3.4100813568856827,
-            "totalPointsNp": 37.51162537431634,
-            "totalPoints": 34.10154401743065
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 8,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 0,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11,
-            "dcPoints": 14,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 25,
-            "totalPoints": 25
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 80,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 5,
-            "swarmRp": 1,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 0,
-            "autoPoints": 28,
-            "dcPoints": 91,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 119,
-            "totalPoints": 119
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 24.992798962901297,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.6324555320336759,
-            "dcParkPointsIndividual": 2.449489742783178,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 1.7204650534085253,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0.4000000000000001,
-            "pollinator2Rp": 0,
-            "autoPoints": 7.730459236035075,
-            "dcPoints": 26.05071975973025,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 31.972488173428104,
-            "totalPoints": 31.972488173428104
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 14315,
-        "isRemote": false,
-        "stats": {
-          "rank": 11,
-          "rp": 2.4,
-          "tb1": 48.2,
-          "tb2": 1.2,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 6,
-            "autoLeavePoints": 15,
-            "autoParkPointsIndividual": 15,
-            "autoParkPoints": 25,
-            "autoHivePoints": 40,
-            "dcHivePoints": 110,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 6,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 45,
-            "tips": 6,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 80,
-            "dcPoints": 161,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 241,
-            "totalPoints": 261
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 5,
-            "autoHivePoints": 8,
-            "dcHivePoints": 22,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.2,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 9,
-            "tips": 1.2,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 16,
-            "dcPoints": 32.2,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 4,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 4,
-            "totalPointsNp": 48.2,
-            "totalPoints": 52.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 1.8069749934017987,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 2.828008769631542,
-            "autoHivePoints": 6.892066472527124,
-            "dcHivePoints": 7.299511548374094,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.7920070224179401,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 5.199970562025607,
-            "tips": 0.56144800341813,
-            "swarmRp": 0.3115690963891702,
-            "pollinator1Rp": 0.0017882957201498057,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.527050235560461,
-            "dcPoints": 13.291489132817645,
-            "majorsCommittedPoints": 0.5454312677080215,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0.5454312677080215,
-            "majorsByOppPoints": 4.79760005677233,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 4.79760005677233,
-            "totalPointsNp": 24.818539368378108,
-            "totalPoints": 29.61613942515043
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 10,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 0,
-            "dcPoints": 17,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 30,
-            "totalPoints": 30
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 30,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 31,
-            "dcPoints": 41,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 64,
-            "totalPoints": 68
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.4696938456699067,
-            "autoLeavePoints": 1.8973665961010275,
-            "autoParkPointsIndividual": 2.449489742783178,
-            "autoParkPoints": 3.1622776601683795,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 7.483314773547883,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.16619037896906,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 2,
-            "tips": 0.4,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.815244390193543,
-            "dcPoints": 8.657944328765344,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 11.178550889985697,
-            "totalPoints": 13.687950905814938
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 14607,
-        "isRemote": false,
-        "stats": {
-          "rank": 12,
-          "rp": 2.2,
-          "tb1": 60.2,
-          "tb2": 1.6,
-          "wins": 2,
-          "losses": 2,
-          "ties": 1,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 18,
-            "autoParkPointsIndividual": 25,
-            "autoParkPoints": 45,
-            "autoHivePoints": 80,
-            "dcHivePoints": 116,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 7,
-            "dcParkPointsIndividual": 15,
-            "dcParkPoints": 35,
-            "tips": 8,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 143,
-            "dcPoints": 158,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 301,
-            "totalPoints": 321
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 0.6,
-            "autoLeavePoints": 3.6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 9,
-            "autoHivePoints": 16,
-            "dcHivePoints": 23.2,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.4,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 7,
-            "tips": 1.6,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 28.6,
-            "dcPoints": 31.6,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 4,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 4,
-            "totalPointsNp": 60.2,
-            "totalPoints": 64.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 0.6,
-            "autoLeavePoints": 0.9773287382083351,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5.636269012151121,
-            "autoHivePoints": 9.72164119773214,
-            "dcHivePoints": 7.94576960963758,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.5673925106532934,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 4.059834129831664,
-            "tips": 0.6385143099171386,
-            "swarmRp": 0.5302512906021253,
-            "pollinator1Rp": 0.03598914067329855,
-            "pollinator2Rp": 0,
-            "autoPoints": 16.3352389480916,
-            "dcPoints": 12.572996250122538,
-            "majorsCommittedPoints": 1.3242244596729973,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 1.3242244596729973,
-            "majorsByOppPoints": 3.5870084616304636,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 3.5870084616304636,
-            "totalPointsNp": 28.90823519821415,
-            "totalPoints": 32.49524365984462
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 8,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 0,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 13,
-            "dcPoints": 20,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 46,
-            "totalPoints": 48
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 42,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 36,
-            "dcPoints": 55,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 91,
-            "totalPoints": 91
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 1.2,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2,
-            "autoHivePoints": 8,
-            "dcHivePoints": 12.936769303036984,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.019803902718557,
-            "dcParkPointsIndividual": 2.449489742783178,
-            "dcParkPoints": 4,
-            "tips": 0.8,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8.212186067059125,
-            "dcPoints": 12.815615474880635,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 16.4851448279959,
-            "totalPoints": 14.905032707109369
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 17219,
-        "isRemote": false,
-        "stats": {
-          "rank": 15,
-          "rp": 2,
-          "tb1": 51,
-          "tb2": 1.2,
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 12,
-            "autoLeavePoints": 18,
-            "autoParkPointsIndividual": 25,
-            "autoParkPoints": 35,
-            "autoHivePoints": 20,
-            "dcHivePoints": 126,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 11,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 45,
-            "tips": 6,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 73,
-            "dcPoints": 182,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 255,
-            "totalPoints": 255
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 3.6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 7,
-            "autoHivePoints": 4,
-            "dcHivePoints": 25.2,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 9,
-            "tips": 1.2,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 14.6,
-            "dcPoints": 36.4,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 51,
-            "totalPoints": 51
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 2.4336185040469664,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 4.837118947225055,
-            "autoHivePoints": 1.856906796124155,
-            "dcHivePoints": 11.234377754024123,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.3973919407089916,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5.873057916019643,
-            "tips": 0.46591229867371636,
-            "swarmRp": 0.6827649243083109,
-            "pollinator1Rp": 0.008055944315696603,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.127644247396177,
-            "dcPoints": 18.504827610752752,
-            "majorsCommittedPoints": 0.4377045345867118,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0.4377045345867118,
-            "majorsByOppPoints": -1.913581854227288,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -1.913581854227288,
-            "totalPointsNp": 27.632471858148925,
-            "totalPoints": 25.71889000392164
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 0,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8,
-            "dcPoints": 12,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 20,
-            "totalPoints": 20
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 42,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 5,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 28,
-            "dcPoints": 57,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 73,
-            "totalPoints": 73
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.2000000000000002,
-            "autoLeavePoints": 1.2000000000000002,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 8,
-            "dcHivePoints": 11.702991070662234,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.6,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 2,
-            "tips": 0.7483314773547883,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 7.364781055808788,
-            "dcPoints": 14.44437606821423,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 18.51485889765299,
-            "totalPoints": 18.51485889765299
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 17394,
-        "isRemote": false,
-        "stats": {
-          "rank": 20,
-          "rp": 1.6,
-          "tb1": 47.6,
-          "tb2": 1,
-          "wins": 1,
-          "losses": 3,
-          "ties": 1,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 27,
-            "autoParkPointsIndividual": 20,
-            "autoParkPoints": 40,
-            "autoHivePoints": 60,
-            "dcHivePoints": 64,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 12,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 35,
-            "tips": 5,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 127,
-            "dcPoints": 111,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 238,
-            "totalPoints": 258
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 5.4,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 8,
-            "autoHivePoints": 12,
-            "dcHivePoints": 12.8,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.4,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 7,
-            "tips": 1,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 25.4,
-            "dcPoints": 22.2,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 4,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 4,
-            "totalPointsNp": 47.6,
-            "totalPoints": 51.6
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3.3263398160149706,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 4.791140389051982,
-            "autoHivePoints": 7.559663846420069,
-            "dcHivePoints": -6.387235239083253,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.99766051995638,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 3.0058585959821484,
-            "tips": 0.012914564949109017,
-            "swarmRp": 0.3849404600700796,
-            "pollinator1Rp": -0.09580152609734954,
-            "pollinator2Rp": 0,
-            "autoPoints": 15.67714405148702,
-            "dcPoints": -1.383716123144724,
-            "majorsCommittedPoints": 0.057397857259266716,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0.057397857259266716,
-            "majorsByOppPoints": 1.7932715910029673,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 1.7932715910029673,
-            "totalPointsNp": 14.2934279283423,
-            "totalPoints": 16.086699519345267
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 0,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 0,
-            "tips": 0,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11,
-            "dcPoints": 7,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 25,
-            "totalPoints": 25
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 26,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 7,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 36,
-            "dcPoints": 37,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 69,
-            "totalPoints": 89
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.2,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 9.682974749528164,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.33238075793812,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 4,
-            "tips": 0.6324555320336759,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.971960689854328,
-            "dcPoints": 11.303096920755832,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 14.961283367412035,
-            "totalPoints": 21.42521878534733
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 17477,
-        "isRemote": false,
-        "stats": {
-          "rank": 14,
-          "rp": 2,
-          "tb1": 52.8,
-          "tb2": 1.6,
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 24,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 15,
-            "autoHivePoints": 60,
-            "dcHivePoints": 116,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 45,
-            "tips": 8,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 99,
-            "dcPoints": 165,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 264,
-            "totalPoints": 264
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 4.8,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 3,
-            "autoHivePoints": 12,
-            "dcHivePoints": 23.2,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 9,
-            "tips": 1.6,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 19.8,
-            "dcPoints": 33,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 52.8,
-            "totalPoints": 52.8
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3.430736062792978,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": -0.7448886466058833,
-            "autoHivePoints": 7.657202717577651,
-            "dcHivePoints": 11.514293470048845,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.16097733981677811,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 4.299996986172394,
-            "tips": 0.8633212510101876,
-            "swarmRp": 0.34152770361181006,
-            "pollinator1Rp": 0.00593160707190676,
-            "pollinator2Rp": 0,
-            "autoPoints": 10.34305013376474,
-            "dcPoints": 15.97526779603801,
-            "majorsCommittedPoints": -0.7344453376219644,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -0.7344453376219644,
-            "majorsByOppPoints": -5.00845096079565,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -5.00845096079565,
-            "totalPointsNp": 26.318317929802763,
-            "totalPoints": 21.30986696900711
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 10,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 6,
-            "dcPoints": 20,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 38,
-            "totalPoints": 38
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 40,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 31,
-            "dcPoints": 45,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 68,
-            "totalPoints": 68
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 9.846826900072937,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.9797958971132713,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 2,
-            "tips": 0.8,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.703607576566563,
-            "dcPoints": 8.049844718999243,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 12.416118556135006,
-            "totalPoints": 12.416118556135006
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 17709,
+        "eventCode": "USWVFAN",
+        "teamNumber": 2818,
         "isRemote": false,
         "stats": {
           "rank": 1,
-          "rp": 3.8,
-          "tb1": 70.2,
-          "tb2": 2.4,
-          "wins": 5,
+          "rp": 5.666666666666667,
+          "tb1": 175,
+          "tb2": 7.5,
+          "wins": 6,
           "losses": 0,
           "ties": 0,
           "dqs": 0,
-          "qualMatchesPlayed": 5,
+          "qualMatchesPlayed": 6,
           "tot": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 12,
-            "autoParkPointsIndividual": 20,
-            "autoParkPoints": 35,
-            "autoHivePoints": 60,
-            "dcHivePoints": 194,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 5,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 45,
-            "tips": 12,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 107,
-            "dcPoints": 244,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 351,
-            "totalPoints": 371
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 0.6,
-            "autoLeavePoints": 2.4,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 7,
-            "autoHivePoints": 12,
-            "dcHivePoints": 38.8,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 9,
-            "tips": 2.4,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 21.4,
-            "dcPoints": 48.8,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 4,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 4,
-            "totalPointsNp": 70.2,
-            "totalPoints": 74.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 0.6,
-            "autoLeavePoints": -0.11358490572751315,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 4.872929501999034,
-            "autoHivePoints": 7.507265548779366,
-            "dcHivePoints": 20.77936990894192,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.7965945429593602,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 4.300137589692424,
-            "tips": 1.4494911232944268,
-            "swarmRp": 0.30257427423778,
-            "pollinator1Rp": -0.03953254208548564,
-            "pollinator2Rp": 0,
-            "autoPoints": 12.266610145050882,
-            "dcPoints": 25.87610204159371,
-            "majorsCommittedPoints": -0.28209707771401393,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -0.28209707771401393,
-            "majorsByOppPoints": 5.2645157478919655,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 5.2645157478919655,
-            "totalPointsNp": 38.1427121866446,
-            "totalPoints": 43.40722793453656
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 24,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 2,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 10,
-            "dcPoints": 35,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 63,
-            "totalPoints": 63
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 44,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 30,
-            "dcPoints": 56,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 86,
-            "totalPoints": 106
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.2000000000000002,
-            "autoLeavePoints": 2.2449944320643644,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 4,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 7.547184905645283,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8944271909999159,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 2,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 7.472616676907761,
-            "dcPoints": 7.884161337770809,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 8.304215796810679,
-            "totalPoints": 16.104657711357916
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 18230,
-        "isRemote": false,
-        "stats": {
-          "rank": 7,
-          "rp": 2.6,
-          "tb1": 60,
-          "tb2": 1.6,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 27,
+            "autoLeavePointsIndividual": 18,
+            "autoLeavePoints": 33,
             "autoParkPointsIndividual": 15,
-            "autoParkPoints": 35,
-            "autoHivePoints": 20,
-            "dcHivePoints": 174,
+            "autoParkPoints": 40,
+            "autoHivePoints": 200,
+            "dcHivePoints": 714,
             "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 40,
-            "tips": 8,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 82,
-            "dcPoints": 218,
-            "majorsCommittedPoints": 80,
+            "dcGardenPoints": 8,
+            "dcParkPointsIndividual": 30,
+            "dcParkPoints": 55,
+            "tips": 45,
+            "swarmRp": 6,
+            "pollinator1Rp": 6,
+            "pollinator2Rp": 4,
+            "autoPoints": 273,
+            "dcPoints": 777,
+            "majorsCommittedPoints": 0,
             "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 80,
-            "majorsByOppPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 20,
             "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 300,
-            "totalPoints": 300
+            "penaltyPointsByOpp": 20,
+            "totalPointsNp": 1050,
+            "totalPoints": 1070
           },
           "avg": {
             "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 5.4,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 7,
-            "autoHivePoints": 4,
-            "dcHivePoints": 34.8,
+            "autoLeavePoints": 5.5,
+            "autoParkPointsIndividual": 2.5,
+            "autoParkPoints": 6.666666666666667,
+            "autoHivePoints": 33.333333333333336,
+            "dcHivePoints": 119,
             "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 8,
-            "tips": 1.6,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 16.4,
-            "dcPoints": 43.6,
-            "majorsCommittedPoints": 16,
+            "dcGardenPoints": 1.3333333333333333,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 9.166666666666666,
+            "tips": 7.5,
+            "swarmRp": 1,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 0.6666666666666666,
+            "autoPoints": 45.5,
+            "dcPoints": 129.5,
+            "majorsCommittedPoints": 0,
             "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 16,
-            "majorsByOppPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 3.3333333333333335,
             "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 60,
-            "totalPoints": 60
+            "penaltyPointsByOpp": 3.3333333333333335,
+            "totalPointsNp": 175,
+            "totalPoints": 178.33333333333334
           },
           "opr": {
             "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 2.2389123288394552,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 2.713982304499926,
-            "autoHivePoints": -3.3207615124770737,
-            "dcHivePoints": 20.785786402416075,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": -0.0025990731550103036,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 3.9337475582141797,
-            "tips": 0.644711302603217,
-            "swarmRp": 0.30864601174134704,
-            "pollinator1Rp": 0.02481147380123789,
-            "pollinator2Rp": 0,
-            "autoPoints": 1.632133120862307,
-            "dcPoints": 24.716934887475247,
-            "majorsCommittedPoints": 15.58978992236648,
+            "autoLeavePoints": 3.5000000000000044,
+            "autoParkPointsIndividual": 2.5,
+            "autoParkPoints": 3.750000000000005,
+            "autoHivePoints": 25.00000000000002,
+            "dcHivePoints": 87.00000000000009,
+            "dcFlowerPoints": -0.3749999999999997,
+            "dcGardenPoints": 0.4583333333333343,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 5.20833333333334,
+            "tips": 5.625000000000005,
+            "swarmRp": 0.6666666666666674,
+            "pollinator1Rp": 0.7500000000000008,
+            "pollinator2Rp": 0.5833333333333339,
+            "autoPoints": 32.250000000000036,
+            "dcPoints": 92.29166666666676,
+            "majorsCommittedPoints": -5.236256547818314e-16,
             "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 15.58978992236648,
-            "majorsByOppPoints": 1.0632950377547286,
+            "penaltyPointsCommitted": -5.236256547818314e-16,
+            "majorsByOppPoints": 3.3333333333333353,
             "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 1.0632950377547286,
-            "totalPointsNp": 26.34906800833754,
-            "totalPoints": 27.412363046092274
+            "penaltyPointsByOpp": 3.3333333333333353,
+            "totalPointsNp": 124.5416666666668,
+            "totalPoints": 127.87500000000016
           },
           "min": {
             "autoLeavePointsIndividual": 3,
             "autoLeavePoints": 3,
             "autoParkPointsIndividual": 0,
             "autoParkPoints": 5,
+            "autoHivePoints": 20,
+            "dcHivePoints": 60,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 0,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 5,
+            "tips": 5,
+            "swarmRp": 1,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 0,
+            "autoPoints": 31,
+            "dcPoints": 73,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 0,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 0,
+            "totalPointsNp": 124,
+            "totalPoints": 124
+          },
+          "max": {
+            "autoLeavePointsIndividual": 3,
+            "autoLeavePoints": 6,
+            "autoParkPointsIndividual": 5,
+            "autoParkPoints": 10,
+            "autoHivePoints": 40,
+            "dcHivePoints": 162,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 3,
+            "dcParkPointsIndividual": 5,
+            "dcParkPoints": 10,
+            "tips": 10,
+            "swarmRp": 1,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 1,
+            "autoPoints": 56,
+            "dcPoints": 173,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 20,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 20,
+            "totalPointsNp": 224,
+            "totalPoints": 244
+          },
+          "dev": {
+            "autoLeavePointsIndividual": 0,
+            "autoLeavePoints": 1.118033988749895,
+            "autoParkPointsIndividual": 2.5,
+            "autoParkPoints": 2.357022603955158,
+            "autoHivePoints": 9.428090415820632,
+            "dcHivePoints": 34.19064199455752,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 0.9428090415820634,
+            "dcParkPointsIndividual": 0,
+            "dcParkPoints": 1.863389981249825,
+            "tips": 1.707825127659933,
+            "swarmRp": 0,
+            "pollinator1Rp": 0,
+            "pollinator2Rp": 0.4714045207910317,
+            "autoPoints": 9.72539630726344,
+            "dcPoints": 32.82656444609051,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 7.4535599249993,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 7.4535599249993,
+            "totalPointsNp": 34.30257521916783,
+            "totalPoints": 39.48276698622943
+          }
+        },
+        "createdAt": "2026-12-06T05:03:05.559Z",
+        "updatedAt": "2026-12-06T19:44:12.848Z"
+      },
+      {
+        "season": 2026,
+        "eventCode": "USWVFAN",
+        "teamNumber": 20194,
+        "isRemote": false,
+        "stats": {
+          "rank": 3,
+          "rp": 3.6666666666666665,
+          "tb1": 120.33333333333333,
+          "tb2": 5,
+          "wins": 4,
+          "losses": 2,
+          "ties": 0,
+          "dqs": 0,
+          "qualMatchesPlayed": 6,
+          "tot": {
+            "autoLeavePointsIndividual": 15,
+            "autoLeavePoints": 30,
+            "autoParkPointsIndividual": 5,
+            "autoParkPoints": 25,
+            "autoHivePoints": 140,
+            "dcHivePoints": 468,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 9,
+            "dcParkPointsIndividual": 25,
+            "dcParkPoints": 50,
+            "tips": 30,
+            "swarmRp": 4,
+            "pollinator1Rp": 5,
+            "pollinator2Rp": 1,
+            "autoPoints": 195,
+            "dcPoints": 527,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 20,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 20,
+            "totalPointsNp": 722,
+            "totalPoints": 742
+          },
+          "avg": {
+            "autoLeavePointsIndividual": 2.5,
+            "autoLeavePoints": 5,
+            "autoParkPointsIndividual": 0.8333333333333334,
+            "autoParkPoints": 4.166666666666667,
+            "autoHivePoints": 23.333333333333332,
+            "dcHivePoints": 78,
+            "dcFlowerPoints": 0,
+            "dcGardenPoints": 1.5,
+            "dcParkPointsIndividual": 4.166666666666667,
+            "dcParkPoints": 8.333333333333334,
+            "tips": 5,
+            "swarmRp": 0.6666666666666666,
+            "pollinator1Rp": 0.8333333333333334,
+            "pollinator2Rp": 0.16666666666666666,
+            "autoPoints": 32.5,
+            "dcPoints": 87.83333333333333,
+            "majorsCommittedPoints": 0,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": 0,
+            "majorsByOppPoints": 3.3333333333333335,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 3.3333333333333335,
+            "totalPointsNp": 120.33333333333333,
+            "totalPoints": 123.66666666666667
+          },
+          "opr": {
+            "autoLeavePointsIndividual": 2.5,
+            "autoLeavePoints": 2.9999999999999996,
+            "autoParkPointsIndividual": 0.8333333333333334,
+            "autoParkPoints": 1.0416666666666634,
+            "autoHivePoints": 10.83333333333333,
+            "dcHivePoints": 40.74999999999997,
+            "dcFlowerPoints": -8.118505867571457e-16,
+            "dcGardenPoints": 0.7916666666666656,
+            "dcParkPointsIndividual": 4.166666666666667,
+            "dcParkPoints": 4.374999999999997,
+            "tips": 2.6249999999999982,
+            "swarmRp": 0.2916666666666664,
+            "pollinator1Rp": 0.4999999999999999,
+            "pollinator2Rp": -1.3530843112619095e-16,
+            "autoPoints": 14.874999999999993,
+            "dcPoints": 45.91666666666663,
+            "majorsCommittedPoints": -0.8333333333333331,
+            "minorsCommittedPoints": 0,
+            "penaltyPointsCommitted": -0.8333333333333331,
+            "majorsByOppPoints": 3.333333333333335,
+            "minorsByOppPoints": 0,
+            "penaltyPointsByOpp": 3.333333333333335,
+            "totalPointsNp": 60.79166666666663,
+            "totalPoints": 64.12499999999997
+          },
+          "min": {
+            "autoLeavePointsIndividual": 0,
+            "autoLeavePoints": 3,
+            "autoParkPointsIndividual": 0,
+            "autoParkPoints": 0,
             "autoHivePoints": 0,
             "dcHivePoints": 26,
             "dcFlowerPoints": 0,
             "dcGardenPoints": 0,
             "dcParkPointsIndividual": 0,
-            "dcParkPoints": 0,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11,
-            "dcPoints": 32,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 52,
-            "totalPoints": 52
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 48,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 31,
-            "dcPoints": 58,
-            "majorsCommittedPoints": 40,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 40,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 69,
-            "totalPoints": 69
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.2,
-            "autoParkPointsIndividual": 2.449489742783178,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 8,
-            "dcHivePoints": 8.059776671843954,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.7483314773547883,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 4,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0.4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 7.525955088890712,
-            "dcPoints": 9.308061022576076,
-            "majorsCommittedPoints": 14.966629547095765,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 14.966629547095765,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 6.511528238439882,
-            "totalPoints": 6.511528238439882
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 20123,
-        "isRemote": false,
-        "stats": {
-          "rank": 16,
-          "rp": 1.8,
-          "tb1": 71.4,
-          "tb2": 2.4,
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 24,
-            "autoParkPointsIndividual": 25,
-            "autoParkPoints": 35,
-            "autoHivePoints": 40,
-            "dcHivePoints": 216,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 12,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 30,
-            "tips": 12,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 99,
-            "dcPoints": 258,
-            "majorsCommittedPoints": 40,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 40,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 357,
-            "totalPoints": 357
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 4.8,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 7,
-            "autoHivePoints": 8,
-            "dcHivePoints": 43.2,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.4,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 6,
-            "tips": 2.4,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 19.8,
-            "dcPoints": 51.6,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 71.4,
-            "totalPoints": 71.4
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3.409379426853883,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 4.282298397718029,
-            "autoHivePoints": 6.597577417216981,
-            "dcHivePoints": 28.760765646692477,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.5596334318113005,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 1.7124566891734692,
-            "tips": 1.8110664554075877,
-            "swarmRp": 0.20219957809768746,
-            "pollinator1Rp": -0.05229532325419065,
-            "pollinator2Rp": 0,
-            "autoPoints": 14.289255241788894,
-            "dcPoints": 32.03285576767725,
-            "majorsCommittedPoints": 5.649321656251158,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 5.649321656251158,
-            "majorsByOppPoints": -0.25511302185286033,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -0.25511302185286033,
-            "totalPointsNp": 46.322111009466134,
-            "totalPoints": 46.06699798761327
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 30,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 0,
-            "tips": 2,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8,
-            "dcPoints": 32,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 56,
-            "totalPoints": 56
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 60,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 36,
-            "dcPoints": 73,
-            "majorsCommittedPoints": 40,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 40,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 91,
-            "totalPoints": 91
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 9.682974749528164,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 3.7416573867739413,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.408768557561329,
-            "dcPoints": 13.184839779079608,
-            "majorsCommittedPoints": 16,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 16,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 13.573503600765722,
-            "totalPoints": 13.573503600765722
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 20337,
-        "isRemote": false,
-        "stats": {
-          "rank": 18,
-          "rp": 1.8,
-          "tb1": 42.6,
-          "tb2": 1,
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 6,
-            "autoLeavePoints": 18,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 15,
-            "autoHivePoints": 20,
-            "dcHivePoints": 110,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 10,
-            "dcParkPointsIndividual": 15,
-            "dcParkPoints": 40,
-            "tips": 5,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 53,
-            "dcPoints": 160,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 213,
-            "totalPoints": 213
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 3.6,
-            "autoParkPointsIndividual": 1,
-            "autoParkPoints": 3,
-            "autoHivePoints": 4,
-            "dcHivePoints": 22,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 8,
-            "tips": 1,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 10.6,
-            "dcPoints": 32,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 42.6,
-            "totalPoints": 42.6
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 1.8837498159626975,
-            "autoParkPointsIndividual": 1,
-            "autoParkPoints": 1.2765880582669522,
-            "autoHivePoints": -0.878238461698513,
-            "dcHivePoints": 6.431270276377839,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.083052451701464,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 4.490554856490763,
-            "tips": -0.05069003293530725,
-            "swarmRp": 0.43304543752316843,
-            "pollinator1Rp": 0.02011028996606672,
-            "pollinator2Rp": 0,
-            "autoPoints": 2.2820994125311387,
-            "dcPoints": 12.00487758457006,
-            "majorsCommittedPoints": -2.0441158769877648,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -2.0441158769877648,
-            "majorsByOppPoints": -4.322474140538265,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -4.322474140538265,
-            "totalPointsNp": 14.286976997101206,
-            "totalPoints": 9.964502856562941
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 0,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 0,
-            "dcPoints": 16,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 21,
-            "totalPoints": 21
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 40,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 28,
-            "dcPoints": 48,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 68,
-            "totalPoints": 68
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.4696938456699067,
-            "autoLeavePoints": 2.244994432064365,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 8,
-            "dcHivePoints": 13.0843417870369,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.6733200530681511,
-            "dcParkPointsIndividual": 2.449489742783178,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 0.8944271909999159,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.414881836751855,
-            "dcPoints": 11.882760622010357,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 18.586016248782308,
-            "totalPoints": 18.586016248782308
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 21828,
-        "isRemote": false,
-        "stats": {
-          "rank": 19,
-          "rp": 1.8,
-          "tb1": 37.4,
-          "tb2": 1,
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 6,
-            "autoLeavePoints": 18,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 88,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 6,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 45,
-            "tips": 5,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 48,
-            "dcPoints": 139,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 60,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 60,
-            "totalPointsNp": 187,
-            "totalPoints": 247
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 3.6,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2,
-            "autoHivePoints": 4,
-            "dcHivePoints": 17.6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.2,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 9,
-            "tips": 1,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.6,
-            "dcPoints": 27.8,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 12,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 12,
-            "totalPointsNp": 37.4,
-            "totalPoints": 49.4
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 1.618130548424556,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": -0.7216933155993028,
-            "autoHivePoints": 1.2946241332507713,
-            "dcHivePoints": 2.5905070476864847,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.15415700252681414,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 5.506407171548063,
-            "tips": 0.2626546112515292,
-            "swarmRp": 0.3060083141088624,
-            "pollinator1Rp": 0.014637709932642344,
-            "pollinator2Rp": 0,
-            "autoPoints": 2.191061366076023,
-            "dcPoints": 8.251071221761352,
-            "majorsCommittedPoints": 3.1458722310356193,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 3.1458722310356193,
-            "majorsByOppPoints": 11.677180057020966,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 11.677180057020966,
-            "totalPointsNp": 10.442132587837383,
-            "totalPoints": 22.119312644858343
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 0,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 0,
-            "dcPoints": 16,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 22,
-            "totalPoints": 22
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 22,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 28,
-            "dcPoints": 32,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 40,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 40,
-            "totalPointsNp": 60,
-            "totalPoints": 75
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.469693845669907,
-            "autoLeavePoints": 2.2449944320643644,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 8,
-            "dcHivePoints": 5.851495535331117,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.9797958971132713,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 2,
-            "tips": 0.6324555320336759,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.58331884056875,
-            "dcPoints": 6.209669878504009,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 16,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 16,
-            "totalPointsNp": 12.515590277729613,
-            "totalPoints": 18.194504664870657
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 23362,
-        "isRemote": false,
-        "stats": {
-          "rank": 3,
-          "rp": 3.4,
-          "tb1": 72.2,
-          "tb2": 2.2,
-          "wins": 4,
-          "losses": 0,
-          "ties": 1,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 21,
-            "autoParkPointsIndividual": 15,
-            "autoParkPoints": 35,
-            "autoHivePoints": 60,
-            "dcHivePoints": 190,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 5,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 50,
-            "tips": 11,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 116,
-            "dcPoints": 245,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 361,
-            "totalPoints": 361
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 4.2,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 7,
-            "autoHivePoints": 12,
-            "dcHivePoints": 38,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2.2,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 23.2,
-            "dcPoints": 49,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 72.2,
-            "totalPoints": 72.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3.015782885528521,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 3.906044887419566,
-            "autoHivePoints": 9.586437956369187,
-            "dcHivePoints": 20.807526009594334,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.16759777755216998,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 6.5476966320919665,
-            "tips": 1.295193605900178,
-            "swarmRp": 0.6439383598448396,
-            "pollinator1Rp": 0.012839716056260114,
-            "pollinator2Rp": 0,
-            "autoPoints": 16.508265729317273,
-            "dcPoints": 27.522820419238453,
-            "majorsCommittedPoints": -0.2187332502267217,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -0.2187332502267217,
-            "majorsByOppPoints": -5.2260420417394675,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -5.2260420417394675,
-            "totalPointsNp": 44.03108614855575,
-            "totalPoints": 38.805044106816275
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 20,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11,
-            "dcPoints": 30,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 53,
-            "totalPoints": 53
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 48,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 33,
-            "dcPoints": 61,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 94,
-            "totalPoints": 94
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 2.449489742783178,
-            "autoParkPoints": 4,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 10.73312629199899,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.2649110640673518,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 0,
-            "tips": 0.39999999999999997,
-            "swarmRp": 0.4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8.863407922464136,
-            "dcPoints": 11.489125293076057,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 13.16662447250623,
-            "totalPoints": 13.16662447250623
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 24220,
-        "isRemote": false,
-        "stats": {
-          "rank": 9,
-          "rp": 2.4,
-          "tb1": 60.4,
-          "tb2": 2,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 18,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 20,
-            "autoHivePoints": 60,
-            "dcHivePoints": 160,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 40,
-            "tips": 10,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 98,
-            "dcPoints": 204,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 302,
-            "totalPoints": 302
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3.6,
-            "autoParkPointsIndividual": 1,
-            "autoParkPoints": 4,
-            "autoHivePoints": 12,
-            "dcHivePoints": 32,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 8,
-            "tips": 2,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 19.6,
-            "dcPoints": 40.8,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 60.4,
-            "totalPoints": 60.4
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 1.8796618729945878,
-            "autoParkPointsIndividual": 1,
-            "autoParkPoints": 1.0476507001495345,
-            "autoHivePoints": 10.546160373483755,
-            "dcHivePoints": 21.414564811630818,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": -0.41497706146752095,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 4.48562632058878,
-            "tips": 1.5491181518120591,
-            "swarmRp": 0.38006075065396566,
-            "pollinator1Rp": -0.002564259588435408,
-            "pollinator2Rp": 0,
-            "autoPoints": 13.473472946627878,
-            "dcPoints": 25.485214070752093,
-            "majorsCommittedPoints": 0.5078513181454976,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0.5078513181454976,
-            "majorsByOppPoints": -0.8551472243039241,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -0.8551472243039241,
-            "totalPointsNp": 38.95868701737996,
-            "totalPoints": 38.10353979307604
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 20,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 2,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 3,
-            "dcPoints": 33,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 52,
-            "totalPoints": 52
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 44,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 31,
-            "dcPoints": 49,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 68,
-            "totalPoints": 68
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.2000000000000002,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 8.854377448471462,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.1661903789690604,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 0,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.672189169131899,
-            "dcPoints": 5.670978751503131,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 6.590902821313632,
-            "totalPoints": 6.590902821313632
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 24521,
-        "isRemote": false,
-        "stats": {
-          "rank": 23,
-          "rp": 1.2,
-          "tb1": 44.6,
-          "tb2": 1.4,
-          "wins": 1,
-          "losses": 3,
-          "ties": 1,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 12,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 10,
-            "autoHivePoints": 60,
-            "dcHivePoints": 90,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 6,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 45,
-            "tips": 7,
-            "swarmRp": 2,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 82,
-            "dcPoints": 141,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 223,
-            "totalPoints": 223
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 2.4,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2,
-            "autoHivePoints": 12,
-            "dcHivePoints": 18,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 9,
-            "tips": 1.4,
-            "swarmRp": 0.4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 16.4,
-            "dcPoints": 28.2,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 44.6,
-            "totalPoints": 44.6
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": -0.3597322026949994,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": -0.9220542181106244,
-            "autoHivePoints": 6.434008544047003,
-            "dcHivePoints": 2.37346029196402,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.9633687908264813,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 4.223404115583772,
-            "tips": 0.5350486731458108,
-            "swarmRp": -0.16433227318852364,
-            "pollinator1Rp": -0.049713696783903784,
-            "pollinator2Rp": 0,
-            "autoPoints": 5.152222123241378,
-            "dcPoints": 7.560233198374277,
-            "majorsCommittedPoints": 1.283249970817219,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 1.283249970817219,
-            "majorsByOppPoints": 2.9174378510695314,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 2.9174378510695314,
-            "totalPointsNp": 12.712455321615645,
-            "totalPoints": 15.629893172685184
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 2,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 0,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 0,
-            "dcPoints": 12,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 21,
-            "totalPoints": 21
-          },
-          "max": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 40,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 3,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 28,
-            "dcPoints": 47,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 70,
-            "totalPoints": 70
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.2,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 13.023056476879765,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.1661903789690602,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 2,
-            "tips": 1.019803902718557,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 10.594338110519223,
-            "dcPoints": 11.651609330903607,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 16.280049139974977,
-            "totalPoints": 16.280049139974977
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 27164,
-        "isRemote": false,
-        "stats": {
-          "rank": 17,
-          "rp": 1.8,
-          "tb1": 64.2,
-          "tb2": 2,
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 6,
-            "autoLeavePoints": 12,
-            "autoParkPointsIndividual": 25,
-            "autoParkPoints": 35,
-            "autoHivePoints": 60,
-            "dcHivePoints": 174,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 5,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 35,
-            "tips": 10,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 107,
-            "dcPoints": 214,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 321,
-            "totalPoints": 321
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 2.4,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 7,
-            "autoHivePoints": 12,
-            "dcHivePoints": 34.8,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 7,
-            "tips": 2,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 21.4,
-            "dcPoints": 42.8,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 64.2,
-            "totalPoints": 64.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 0.8252219259645832,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 4.616044969074062,
-            "autoHivePoints": 7.648874232814001,
-            "dcHivePoints": 23.063925545584883,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.36267488133637105,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 2.497620924116043,
-            "tips": 1.3209075806513308,
-            "swarmRp": 0.19749205993676738,
-            "pollinator1Rp": -0.048632526010157655,
-            "pollinator2Rp": 0,
-            "autoPoints": 13.090141127852647,
-            "dcPoints": 25.924221351037303,
-            "majorsCommittedPoints": 3.538164298771954,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 3.538164298771954,
-            "majorsByOppPoints": -3.2216984477303017,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -3.2216984477303017,
-            "totalPointsNp": 39.01436247888995,
-            "totalPoints": 35.79266403115966
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 22,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 2,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 5,
-            "dcPoints": 30,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 58,
-            "totalPoints": 58
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 52,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 33,
-            "dcPoints": 57,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 75,
-            "totalPoints": 75
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.4696938456699067,
-            "autoLeavePoints": 1.2000000000000002,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 11.565465835840769,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.5491933384829668,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 0,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 12.338557452149745,
-            "dcPoints": 10.833282051160673,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 5.912698199637792,
-            "totalPoints": 5.912698199637792
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 30736,
-        "isRemote": false,
-        "stats": {
-          "rank": 8,
-          "rp": 2.6,
-          "tb1": 59,
-          "tb2": 1.6,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 24,
-            "autoParkPointsIndividual": 20,
-            "autoParkPoints": 30,
-            "autoHivePoints": 60,
-            "dcHivePoints": 140,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 15,
-            "dcParkPoints": 40,
-            "tips": 8,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 114,
-            "dcPoints": 181,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 295,
-            "totalPoints": 295
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 4.8,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 6,
-            "autoHivePoints": 12,
-            "dcHivePoints": 28,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.2,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 8,
-            "tips": 1.6,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 22.8,
-            "dcPoints": 36.2,
-            "majorsCommittedPoints": 4,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 4,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 59,
-            "totalPoints": 59
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3.4253191008240984,
-            "autoParkPointsIndividual": 4,
-            "autoParkPoints": 3.043530821586031,
-            "autoHivePoints": 9.249891814588652,
-            "dcHivePoints": 11.110750136645342,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": -0.0889108716057194,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 3.9920740684440443,
-            "tips": 0.7821610321976691,
-            "swarmRp": 0.4592207259602542,
-            "pollinator1Rp": 0.011970067614497834,
-            "pollinator2Rp": 0,
-            "autoPoints": 15.718741736998783,
-            "dcPoints": 15.013913333483666,
-            "majorsCommittedPoints": 0.9555886017390778,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0.9555886017390778,
-            "majorsByOppPoints": -0.10343203041721757,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -0.10343203041721757,
-            "totalPointsNp": 30.732655070482444,
-            "totalPoints": 30.629223040065224
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 2,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
             "dcParkPoints": 5,
             "tips": 1,
             "swarmRp": 0,
             "pollinator1Rp": 0,
             "pollinator2Rp": 0,
             "autoPoints": 8,
-            "dcPoints": 12,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 40,
-            "totalPoints": 40
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 52,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 36,
-            "dcPoints": 57,
-            "majorsCommittedPoints": 20,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 20,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 73,
-            "totalPoints": 73
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 16.049922118191105,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.4000000000000001,
-            "dcParkPointsIndividual": 2.449489742783178,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0.4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.196428001822724,
-            "dcPoints": 15.011995203836165,
-            "majorsCommittedPoints": 8,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 8,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 11.64474130240771,
-            "totalPoints": 11.64474130240771
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 32034,
-        "isRemote": false,
-        "stats": {
-          "rank": 4,
-          "rp": 2.8,
-          "tb1": 73.2,
-          "tb2": 2.4,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 12,
-            "autoLeavePoints": 21,
-            "autoParkPointsIndividual": 10,
-            "autoParkPoints": 30,
-            "autoHivePoints": 60,
-            "dcHivePoints": 202,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 13,
-            "dcParkPointsIndividual": 20,
-            "dcParkPoints": 40,
-            "tips": 12,
-            "swarmRp": 4,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 0,
-            "autoPoints": 111,
-            "dcPoints": 255,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 366,
-            "totalPoints": 366
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 4.2,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 6,
-            "autoHivePoints": 12,
-            "dcHivePoints": 40.4,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.6,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 8,
-            "tips": 2.4,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0.2,
-            "pollinator2Rp": 0,
-            "autoPoints": 22.2,
-            "dcPoints": 51,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 73.2,
-            "totalPoints": 73.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 2.1851886909670046,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 2.8429535665270764,
-            "autoHivePoints": 7.610695842618825,
-            "dcHivePoints": 23.88132697130208,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.720410508748358,
-            "dcParkPointsIndividual": 4,
-            "dcParkPoints": 5.012751534828851,
-            "tips": 1.429998763758984,
-            "swarmRp": 0.4948306267391479,
-            "pollinator1Rp": 0.20293623748081163,
-            "pollinator2Rp": 0,
-            "autoPoints": 12.6388381001129,
-            "dcPoints": 30.614489014879297,
-            "majorsCommittedPoints": -1.352978043554827,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -1.352978043554827,
-            "majorsByOppPoints": 1.0364713712621323,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 1.0364713712621323,
-            "totalPointsNp": 43.253327114992196,
-            "totalPoints": 44.28979848625433
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 0,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 0,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8,
-            "dcPoints": 7,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 38,
-            "totalPoints": 38
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 80,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 7,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 5,
-            "swarmRp": 1,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 0,
-            "autoPoints": 33,
-            "dcPoints": 91,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 119,
-            "totalPoints": 119
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.2000000000000002,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 2.449489742783178,
-            "autoParkPoints": 2,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 27.434285119171594,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2.4166091947189146,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 4,
-            "tips": 1.4966629547095764,
-            "swarmRp": 0.4000000000000001,
-            "pollinator1Rp": 0.4000000000000001,
-            "pollinator2Rp": 0,
-            "autoPoints": 10.533755265810953,
-            "dcPoints": 28.92058090702882,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 28.265880492211807,
-            "totalPoints": 28.265880492211807
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 32035,
-        "isRemote": false,
-        "stats": {
-          "rank": 6,
-          "rp": 2.8,
-          "tb1": 58.2,
-          "tb2": 1.6,
-          "wins": 3,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 12,
-            "autoLeavePoints": 24,
-            "autoParkPointsIndividual": 25,
-            "autoParkPoints": 35,
-            "autoHivePoints": 40,
-            "dcHivePoints": 144,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 45,
-            "tips": 8,
-            "swarmRp": 5,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 99,
-            "dcPoints": 192,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 291,
-            "totalPoints": 291
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 4.8,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 7,
-            "autoHivePoints": 8,
-            "dcHivePoints": 28.8,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.6,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 9,
-            "tips": 1.6,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 19.8,
-            "dcPoints": 38.4,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 58.2,
-            "totalPoints": 58.2
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 2.4,
-            "autoLeavePoints": 2.6286171265813127,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5.407073981724868,
-            "autoHivePoints": 3.610236527790636,
-            "dcHivePoints": 15.779261434071344,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.37701450806095266,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5.0731762232375965,
-            "tips": 0.8751078285294063,
-            "swarmRp": 0.7664708173204176,
-            "pollinator1Rp": -0.0007703033254069895,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.645927636096813,
-            "dcPoints": 21.22945216536989,
-            "majorsCommittedPoints": -4.392524476855094,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -4.392524476855094,
-            "majorsByOppPoints": -1.5251596857669887,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -1.5251596857669887,
-            "totalPointsNp": 32.87537980146671,
-            "totalPoints": 31.350220115699717
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 20,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8,
-            "dcPoints": 29,
+            "dcPoints": 31,
             "majorsCommittedPoints": 0,
             "minorsCommittedPoints": 0,
             "penaltyPointsCommitted": 0,
@@ -12512,585 +9187,64 @@
             "autoLeavePoints": 6,
             "autoParkPointsIndividual": 5,
             "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 40,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 36,
-            "dcPoints": 50,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 67,
-            "totalPoints": 67
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.2,
-            "autoLeavePoints": 1.469693845669907,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2.449489742783178,
-            "autoHivePoints": 9.797958971132712,
-            "dcHivePoints": 7.222188034107115,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.7999999999999999,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 2,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 11.408768557561329,
-            "dcPoints": 8.260750571225353,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 10.166612021711067,
-            "totalPoints": 10.166612021711067
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 34187,
-        "isRemote": false,
-        "stats": {
-          "rank": 24,
-          "rp": 0,
-          "tb1": 37.8,
-          "tb2": 1,
-          "wins": 0,
-          "losses": 5,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 12,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 20,
-            "autoHivePoints": 20,
-            "dcHivePoints": 108,
+            "autoHivePoints": 40,
+            "dcHivePoints": 162,
             "dcFlowerPoints": 0,
             "dcGardenPoints": 4,
             "dcParkPointsIndividual": 5,
-            "dcParkPoints": 25,
-            "tips": 5,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 52,
-            "dcPoints": 137,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 189,
-            "totalPoints": 189
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 2.4,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 4,
-            "autoHivePoints": 4,
-            "dcHivePoints": 21.6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8,
-            "dcParkPointsIndividual": 1,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 10.4,
-            "dcPoints": 27.4,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 37.8,
-            "totalPoints": 37.8
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0.443536047007094,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0.889172579621185,
-            "autoHivePoints": -0.12035851486561944,
-            "dcHivePoints": 5.25766554293284,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.4798783147136111,
-            "dcParkPointsIndividual": 1,
-            "dcParkPoints": 0.3889536418679868,
-            "tips": 0.1821766987236139,
-            "swarmRp": -0.4385196542026438,
-            "pollinator1Rp": -0.00651735192329005,
-            "pollinator2Rp": 0,
-            "autoPoints": 1.2123501117626594,
-            "dcPoints": 6.126497499514438,
-            "majorsCommittedPoints": -1.1125607247237954,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -1.1125607247237954,
-            "majorsByOppPoints": -2.41382098124476,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -2.41382098124476,
-            "totalPointsNp": 7.3388476112770995,
-            "totalPoints": 4.925026630032342
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 0,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 3,
-            "dcPoints": 12,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 20,
-            "totalPoints": 20
-          },
-          "max": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 44,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 2,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 28,
-            "dcPoints": 49,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 52,
-            "totalPoints": 52
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.2000000000000002,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 2,
-            "autoHivePoints": 8,
-            "dcHivePoints": 13.588230201170424,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.7483314773547883,
-            "dcParkPointsIndividual": 2,
-            "dcParkPoints": 0,
-            "tips": 0.6324555320336759,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.00222194794152,
-            "dcPoints": 13.124023773218335,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 10.906878563548783,
-            "totalPoints": 10.906878563548783
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 37491,
-        "isRemote": false,
-        "stats": {
-          "rank": 13,
-          "rp": 2,
-          "tb1": 55,
-          "tb2": 1.4,
-          "wins": 2,
-          "losses": 3,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 9,
-            "autoLeavePoints": 15,
-            "autoParkPointsIndividual": 15,
-            "autoParkPoints": 30,
-            "autoHivePoints": 20,
-            "dcHivePoints": 168,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 40,
-            "tips": 7,
-            "swarmRp": 4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 65,
-            "dcPoints": 210,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 275,
-            "totalPoints": 295
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 1.8,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 6,
-            "autoHivePoints": 4,
-            "dcHivePoints": 33.6,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.4,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 8,
-            "tips": 1.4,
-            "swarmRp": 0.8,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 13,
-            "dcPoints": 42,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 4,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 4,
-            "totalPointsNp": 55,
-            "totalPoints": 59
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 1.8,
-            "autoLeavePoints": 1.5403853171892234,
-            "autoParkPointsIndividual": 3,
-            "autoParkPoints": 2.967298854881714,
-            "autoHivePoints": -0.6218168651176676,
-            "dcHivePoints": 22.443815642737484,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": -0.2559047490401705,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 4.311680836628332,
-            "tips": 0.7134194540819202,
-            "swarmRp": 0.595619754388735,
-            "pollinator1Rp": 0.014454714245741837,
-            "pollinator2Rp": 0,
-            "autoPoints": 3.8858673069532697,
-            "dcPoints": 26.499591730325644,
-            "majorsCommittedPoints": -0.796622723795922,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -0.796622723795922,
-            "majorsByOppPoints": 1.2832853967591775,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 1.2832853967591775,
-            "totalPointsNp": 30.385459037278917,
-            "totalPoints": 31.668744434038086
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 28,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 5,
-            "dcPoints": 34,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 39,
-            "totalPoints": 39
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 20,
-            "dcHivePoints": 44,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1,
-            "dcParkPointsIndividual": 5,
             "dcParkPoints": 10,
-            "tips": 2,
+            "tips": 10,
             "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 31,
-            "dcPoints": 54,
+            "pollinator1Rp": 1,
+            "pollinator2Rp": 1,
+            "autoPoints": 56,
+            "dcPoints": 173,
             "majorsCommittedPoints": 0,
             "minorsCommittedPoints": 0,
             "penaltyPointsCommitted": 0,
             "majorsByOppPoints": 20,
             "minorsByOppPoints": 0,
             "penaltyPointsByOpp": 20,
-            "totalPointsNp": 73,
-            "totalPoints": 73
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.469693845669907,
-            "autoLeavePoints": 2.6832815729997477,
-            "autoParkPointsIndividual": 2.449489742783178,
-            "autoParkPoints": 2,
-            "autoHivePoints": 8,
-            "dcHivePoints": 5.571355310873647,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.48989794855663565,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0.4,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 9.23038460737146,
-            "dcPoints": 6.572670690061994,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 8,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 8,
-            "totalPointsNp": 12.049896265113654,
-            "totalPoints": 12.37739875741264
-          }
-        },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USCHSWAQ2",
-        "teamNumber": 37823,
-        "isRemote": false,
-        "stats": {
-          "rank": 22,
-          "rp": 1.2,
-          "tb1": 48.8,
-          "tb2": 1.4,
-          "wins": 1,
-          "losses": 4,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 5,
-          "tot": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 9,
-            "autoParkPointsIndividual": 10,
-            "autoParkPoints": 25,
-            "autoHivePoints": 0,
-            "dcHivePoints": 160,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 10,
-            "dcParkPointsIndividual": 15,
-            "dcParkPoints": 40,
-            "tips": 7,
-            "swarmRp": 3,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 34,
-            "dcPoints": 210,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 244,
+            "totalPointsNp": 224,
             "totalPoints": 244
           },
-          "avg": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.8,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 5,
-            "autoHivePoints": 0,
-            "dcHivePoints": 32,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 2,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 8,
-            "tips": 1.4,
-            "swarmRp": 0.6,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 6.8,
-            "dcPoints": 42,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 48.8,
-            "totalPoints": 48.8
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": -0.33207670824683977,
-            "autoParkPointsIndividual": 2,
-            "autoParkPoints": 1.1187150699648605,
-            "autoHivePoints": -6.121224152260205,
-            "dcHivePoints": 13.152018506804545,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.8335764429954089,
-            "dcParkPointsIndividual": 3,
-            "dcParkPoints": 3.940828474767297,
-            "tips": 0.2821333796180534,
-            "swarmRp": 0.22222874290578465,
-            "pollinator1Rp": -0.022370525650462016,
-            "pollinator2Rp": 0,
-            "autoPoints": -5.334585790542184,
-            "dcPoints": 17.926423424567247,
-            "majorsCommittedPoints": -1.7635287427525936,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -1.7635287427525936,
-            "majorsByOppPoints": -0.08873562084479789,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": -0.08873562084479789,
-            "totalPointsNp": 12.591837634025055,
-            "totalPoints": 12.503102013180257
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 0,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 20,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 0,
-            "dcPoints": 30,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 30,
-            "totalPoints": 30
-          },
-          "max": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 0,
-            "dcHivePoints": 44,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 2,
-            "swarmRp": 1,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 13,
-            "dcPoints": 53,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 63,
-            "totalPoints": 63
-          },
           "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.4696938456699067,
-            "autoParkPointsIndividual": 2.449489742783178,
-            "autoParkPoints": 3.1622776601683795,
-            "autoHivePoints": 0,
-            "dcHivePoints": 10.353743284435827,
+            "autoLeavePointsIndividual": 1.118033988749895,
+            "autoLeavePoints": 1.4142135623730951,
+            "autoParkPointsIndividual": 1.8633899812498247,
+            "autoParkPoints": 3.435921354681384,
+            "autoHivePoints": 13.743685418725535,
+            "dcHivePoints": 41.66533331199932,
             "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.4142135623730951,
-            "dcParkPointsIndividual": 2.449489742783178,
-            "dcParkPoints": 2.449489742783178,
-            "tips": 0.4898979485566356,
-            "swarmRp": 0.48989794855663565,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 4.261455150532504,
-            "dcPoints": 8.694826047713663,
+            "dcGardenPoints": 1.5,
+            "dcParkPointsIndividual": 1.8633899812498245,
+            "dcParkPoints": 2.357022603955158,
+            "tips": 2.6457513110645907,
+            "swarmRp": 0.4714045207910317,
+            "pollinator1Rp": 0.372677996249965,
+            "pollinator2Rp": 0.372677996249965,
+            "autoPoints": 16.479785597310826,
+            "dcPoints": 42.74504519694521,
             "majorsCommittedPoints": 0,
             "minorsCommittedPoints": 0,
             "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
+            "majorsByOppPoints": 7.4535599249993,
             "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 11.617228585166085,
-            "totalPoints": 11.617228585166085
+            "penaltyPointsByOpp": 7.4535599249993,
+            "totalPointsNp": 54.631085981843306,
+            "totalPoints": 61.08373124017738
           }
         },
-        "createdAt": "2026-10-14T15:44:55.659Z",
-        "updatedAt": "2026-12-06T19:53:22.938Z"
+        "createdAt": "2026-12-06T05:03:05.559Z",
+        "updatedAt": "2026-12-06T19:44:12.848Z"
       }
     ]
   },
   "scoutFailures": [
+    {
+      "event": "CAABEKM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
     {
       "event": "CAABEKM2",
       "error": "HTTP Error 429: Too Many Requests"
@@ -13140,6 +9294,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "CABCVIN2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "CABCVIQ1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13149,6 +9307,10 @@
     },
     {
       "event": "CAONBOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAONKAQ",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13193,6 +9355,10 @@
     },
     {
       "event": "CNHAQ2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CNSHQ1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13252,6 +9418,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "GBEDN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "GBLOKO1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13260,7 +9430,15 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "GBLON1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "GBLON2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "GBMAN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13336,6 +9514,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "KZALN1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "KZALQ2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13349,6 +9531,10 @@
     },
     {
       "event": "KZASN2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "KZASQ1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13380,8 +9566,160 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "MXBJKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "MXCHKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "MXCOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "MXCUQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "MXGUKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "MXGUQ",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "MXMOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "MXTLQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "NLBRN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "NLHEKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "NLRON",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "NLTHQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "NLVEQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "PYSLQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROB1M2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROB1M3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROB2M1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROBUKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROGAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROMDM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROPLM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROPLM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROPLM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROPNM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "THBTN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "THCMP",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "TREYQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "TREYQ2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "TRSIKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "UAKYKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "UAKYN1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "UAKYN2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USAKAKM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USAKAKM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USAKAKM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USAKANKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USAKFAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USAKFAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USAKJUKO",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "event": "USAKJUN1",
@@ -13409,6 +9747,10 @@
     },
     {
       "event": "USALORQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USARBEKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13560,6 +9902,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCALALCS3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCALALCS4",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13588,6 +9934,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCALAMVS6",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCALAMVS7",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13605,6 +9955,10 @@
     },
     {
       "event": "USCALAOJS1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALAOJS2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13633,6 +9987,10 @@
     },
     {
       "event": "USCALSLAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALSWHN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13684,6 +10042,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCANONEM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCANOPIKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13716,6 +10078,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCANOSJDE2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCANOSJDE3",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13741,6 +10107,10 @@
     },
     {
       "event": "USCANOSJQ4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOSJS",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13864,6 +10234,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCHSWAQ2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCHSWDQ",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13888,6 +10262,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCOLIKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCOMOS",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13901,6 +10279,10 @@
     },
     {
       "event": "USCTMIKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCTSTN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13932,6 +10314,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USFLACM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USFLBRN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -13949,6 +10335,10 @@
     },
     {
       "event": "USFLFMN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USFLFNM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -13980,19 +10370,7 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLNEM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNEM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORDE",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORKO1",
+      "event": "USFLNEM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14008,15 +10386,7 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLORM2C",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLPGKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLROM1",
+      "event": "USFLROM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14029,46 +10399,6 @@
     },
     {
       "event": "USFLSFM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSFM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSWM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSWM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLTAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLTAKO2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLWPKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGAATLLT",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGAATLM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGAATLM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGACOKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14105,6 +10435,10 @@
     },
     {
       "event": "USGADOKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAGAKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14160,6 +10494,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USGAPDM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USGAPDM5",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14180,7 +10518,31 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USGAWRKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USHICMP",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USHIHON",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USHIKAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USHIUSHILT",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USHIUSHIM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USHIUSHIM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14192,6 +10554,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USHIUSHIM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USHIUSHIM6",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14200,7 +10566,103 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USIACFN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USIACLKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIACON",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIACONEM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIACONEM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIACONEM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIACONEM6",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIACRKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIADAIM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIADAIM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIADAIM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIADUKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAHUKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAIRISM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAIRISM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAIRISM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAIRISM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAIRISM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIALAVM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIALAVM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIALAVM6",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIALAVM7",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIALAVM8",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIALAVM9",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAMILKM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14260,6 +10722,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USIAWINBM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USIAWINBM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14312,7 +10778,19 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USIDMEQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDMOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USILCCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM1H1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14448,6 +10926,14 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USINWEQ2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USINWLKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USKYBGKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14476,6 +10962,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USKYGEKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USKYHADE",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14485,6 +10975,10 @@
     },
     {
       "event": "USKYMUN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USKYNIN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14501,6 +10995,10 @@
     },
     {
       "event": "USMAAYN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMABEN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14557,6 +11055,10 @@
     },
     {
       "event": "USMIAAQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMIBCKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14620,6 +11122,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMICPM7",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMICPM8",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14633,6 +11139,10 @@
     },
     {
       "event": "USMIDEQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMIFLKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14672,6 +11182,14 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMIHOQ2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMIKEQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMILOKO1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14689,6 +11207,10 @@
     },
     {
       "event": "USMIMDM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMIMDM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14720,6 +11242,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMIMIQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMIMIQ2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14741,6 +11267,10 @@
     },
     {
       "event": "USMINWCMPWF",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMIOCLT",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14785,6 +11315,10 @@
     },
     {
       "event": "USMISCLT",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMISCM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14844,11 +11378,23 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMIUTLT",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMIUTM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "event": "USMIUTM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMIUTM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMIUTM4",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -14936,6 +11482,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMNEADE1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMNMAN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -14996,19 +11546,7 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMOKSCHKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USMOKSKCEM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCEM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCEM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15017,86 +11555,6 @@
     },
     {
       "event": "USMOKSKCKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCMM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCMM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCMM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCMM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCMM6",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCWM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCWM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCWM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCWM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCWM6",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSKCWM7",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSPCKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSROKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSCKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSEM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSLKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMOKSSTLMM5",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15152,6 +11610,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMSHAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMSMEKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -15164,7 +11626,15 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMSOXN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMSTUQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMTBIKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15172,7 +11642,19 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMTHEKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMTKAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMTKAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMTSRKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15193,6 +11675,10 @@
     },
     {
       "event": "USNDFAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNEGEN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15224,11 +11710,143 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USNHNAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USNHWIN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USNJBRDE",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJCENM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJCENM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJCENM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJCENM7",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJGLN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJHIKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJHPN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJLIKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNEM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNEM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNEM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNEM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNEM6",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNOM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNOM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNOM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJNOM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJRAN2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJSOM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJSOM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJSOM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJSOM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJSON",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNMALKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNMALKO2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNMALQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNVLVDE1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNVLVDE2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNVLVKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNVLVS",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USNVNNM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNVNNM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15244,11 +11862,19 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USNVSNM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USNVSNM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "event": "USNVSNM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNVSNM4",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15260,7 +11886,19 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USNYEXCOKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USNYEXCRKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNYEXHJQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNYEXPEKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15273,6 +11911,10 @@
     },
     {
       "event": "USNYEXUTKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNYNYBRQ1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15316,6 +11958,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USOHCOHM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USOHCOHM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -15344,6 +11990,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USOHNEKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USOHNEOHM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -15361,6 +12011,10 @@
     },
     {
       "event": "USOHPOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USOHSON",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15512,6 +12166,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USORSFM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USORSFM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -15580,6 +12238,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USPAPHKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USPAPIKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -15589,6 +12251,10 @@
     },
     {
       "event": "USPAYOQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USRINKS",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15620,11 +12286,19 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXCEAUKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXCEAUN1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "event": "USTXCEBCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEBCM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15640,6 +12314,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXCECAM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXCECCKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -15649,6 +12327,10 @@
     },
     {
       "event": "USTXCEGCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEGCM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15668,7 +12350,15 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXCEGEM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXCEGEM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEHCM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15717,10 +12407,6 @@
     },
     {
       "event": "USTXCEWAM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXCEWAM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15820,6 +12506,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXHOPAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXHOSLN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -15848,11 +12538,19 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXNOMTQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXNONIM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "event": "USTXNONIM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXNONUAMM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15892,7 +12590,15 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXSOMIQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXWPAMM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXWPAMM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -15941,6 +12647,10 @@
     },
     {
       "event": "USTXWPMDM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXWPMDM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -16020,6 +12730,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USWAHALT",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USWAHOM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -16032,11 +12746,11 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWALAM1",
+      "event": "USWALAKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWALAM2",
+      "event": "USWALAM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -16048,7 +12762,23 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USWALOM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWAMAM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWAMAM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USWANOM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWANOM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -16056,79 +12786,43 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWIGBQ",
+      "event": "USWATUM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWILCKO",
+      "event": "USWATUM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWIMAKO",
+      "event": "USWAWALT",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWIMAKO2",
+      "event": "USWAWOKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWIMIKO",
+      "event": "USWAWULT",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWIMKECM1",
+      "event": "USWIBEKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWIMKECM3",
+      "event": "USWICLN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWINBQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWINOSLM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWINOSLM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWINOSLM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWINOSLM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWINOSLM5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWISHKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWISHQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWVFAN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWVMOKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWYCAN",
+      "event": "USWICLN2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "event": "UZTAQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ZACTKO",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
