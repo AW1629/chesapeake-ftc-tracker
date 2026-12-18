@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-18T20:29:48.455488+00:00",
+  "updatedAt": "2026-12-18T21:29:41.065969+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -8886,369 +8886,8 @@
     ]
   },
   "championshipCode": "USCHSCMP",
-  "scoutEvents": {
-    "USWVFAN": [
-      {
-        "season": 2026,
-        "eventCode": "USWVFAN",
-        "teamNumber": 2818,
-        "isRemote": false,
-        "stats": {
-          "rank": 1,
-          "rp": 5.666666666666667,
-          "tb1": 175,
-          "tb2": 7.5,
-          "wins": 6,
-          "losses": 0,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 6,
-          "tot": {
-            "autoLeavePointsIndividual": 18,
-            "autoLeavePoints": 33,
-            "autoParkPointsIndividual": 15,
-            "autoParkPoints": 40,
-            "autoHivePoints": 200,
-            "dcHivePoints": 714,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 8,
-            "dcParkPointsIndividual": 30,
-            "dcParkPoints": 55,
-            "tips": 45,
-            "swarmRp": 6,
-            "pollinator1Rp": 6,
-            "pollinator2Rp": 4,
-            "autoPoints": 273,
-            "dcPoints": 777,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 1050,
-            "totalPoints": 1070
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 5.5,
-            "autoParkPointsIndividual": 2.5,
-            "autoParkPoints": 6.666666666666667,
-            "autoHivePoints": 33.333333333333336,
-            "dcHivePoints": 119,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.3333333333333333,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 9.166666666666666,
-            "tips": 7.5,
-            "swarmRp": 1,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 0.6666666666666666,
-            "autoPoints": 45.5,
-            "dcPoints": 129.5,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 3.3333333333333335,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 3.3333333333333335,
-            "totalPointsNp": 175,
-            "totalPoints": 178.33333333333334
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3.5000000000000044,
-            "autoParkPointsIndividual": 2.5,
-            "autoParkPoints": 3.750000000000005,
-            "autoHivePoints": 25.00000000000002,
-            "dcHivePoints": 87.00000000000009,
-            "dcFlowerPoints": -0.3749999999999997,
-            "dcGardenPoints": 0.4583333333333343,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5.20833333333334,
-            "tips": 5.625000000000005,
-            "swarmRp": 0.6666666666666674,
-            "pollinator1Rp": 0.7500000000000008,
-            "pollinator2Rp": 0.5833333333333339,
-            "autoPoints": 32.250000000000036,
-            "dcPoints": 92.29166666666676,
-            "majorsCommittedPoints": -5.236256547818314e-16,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -5.236256547818314e-16,
-            "majorsByOppPoints": 3.3333333333333353,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 3.3333333333333353,
-            "totalPointsNp": 124.5416666666668,
-            "totalPoints": 127.87500000000016
-          },
-          "min": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 5,
-            "autoHivePoints": 20,
-            "dcHivePoints": 60,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 5,
-            "tips": 5,
-            "swarmRp": 1,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 0,
-            "autoPoints": 31,
-            "dcPoints": 73,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 124,
-            "totalPoints": 124
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 40,
-            "dcHivePoints": 162,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 3,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 10,
-            "swarmRp": 1,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 1,
-            "autoPoints": 56,
-            "dcPoints": 173,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 224,
-            "totalPoints": 244
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 1.118033988749895,
-            "autoParkPointsIndividual": 2.5,
-            "autoParkPoints": 2.357022603955158,
-            "autoHivePoints": 9.428090415820632,
-            "dcHivePoints": 34.19064199455752,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0.9428090415820634,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 1.863389981249825,
-            "tips": 1.707825127659933,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0.4714045207910317,
-            "autoPoints": 9.72539630726344,
-            "dcPoints": 32.82656444609051,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 7.4535599249993,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 7.4535599249993,
-            "totalPointsNp": 34.30257521916783,
-            "totalPoints": 39.48276698622943
-          }
-        },
-        "createdAt": "2026-12-06T05:03:05.559Z",
-        "updatedAt": "2026-12-06T19:44:12.848Z"
-      },
-      {
-        "season": 2026,
-        "eventCode": "USWVFAN",
-        "teamNumber": 20194,
-        "isRemote": false,
-        "stats": {
-          "rank": 3,
-          "rp": 3.6666666666666665,
-          "tb1": 120.33333333333333,
-          "tb2": 5,
-          "wins": 4,
-          "losses": 2,
-          "ties": 0,
-          "dqs": 0,
-          "qualMatchesPlayed": 6,
-          "tot": {
-            "autoLeavePointsIndividual": 15,
-            "autoLeavePoints": 30,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 25,
-            "autoHivePoints": 140,
-            "dcHivePoints": 468,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 9,
-            "dcParkPointsIndividual": 25,
-            "dcParkPoints": 50,
-            "tips": 30,
-            "swarmRp": 4,
-            "pollinator1Rp": 5,
-            "pollinator2Rp": 1,
-            "autoPoints": 195,
-            "dcPoints": 527,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 722,
-            "totalPoints": 742
-          },
-          "avg": {
-            "autoLeavePointsIndividual": 2.5,
-            "autoLeavePoints": 5,
-            "autoParkPointsIndividual": 0.8333333333333334,
-            "autoParkPoints": 4.166666666666667,
-            "autoHivePoints": 23.333333333333332,
-            "dcHivePoints": 78,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.5,
-            "dcParkPointsIndividual": 4.166666666666667,
-            "dcParkPoints": 8.333333333333334,
-            "tips": 5,
-            "swarmRp": 0.6666666666666666,
-            "pollinator1Rp": 0.8333333333333334,
-            "pollinator2Rp": 0.16666666666666666,
-            "autoPoints": 32.5,
-            "dcPoints": 87.83333333333333,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 3.3333333333333335,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 3.3333333333333335,
-            "totalPointsNp": 120.33333333333333,
-            "totalPoints": 123.66666666666667
-          },
-          "opr": {
-            "autoLeavePointsIndividual": 2.5,
-            "autoLeavePoints": 2.9999999999999996,
-            "autoParkPointsIndividual": 0.8333333333333334,
-            "autoParkPoints": 1.0416666666666634,
-            "autoHivePoints": 10.83333333333333,
-            "dcHivePoints": 40.74999999999997,
-            "dcFlowerPoints": -8.118505867571457e-16,
-            "dcGardenPoints": 0.7916666666666656,
-            "dcParkPointsIndividual": 4.166666666666667,
-            "dcParkPoints": 4.374999999999997,
-            "tips": 2.6249999999999982,
-            "swarmRp": 0.2916666666666664,
-            "pollinator1Rp": 0.4999999999999999,
-            "pollinator2Rp": -1.3530843112619095e-16,
-            "autoPoints": 14.874999999999993,
-            "dcPoints": 45.91666666666663,
-            "majorsCommittedPoints": -0.8333333333333331,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": -0.8333333333333331,
-            "majorsByOppPoints": 3.333333333333335,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 3.333333333333335,
-            "totalPointsNp": 60.79166666666663,
-            "totalPoints": 64.12499999999997
-          },
-          "min": {
-            "autoLeavePointsIndividual": 0,
-            "autoLeavePoints": 3,
-            "autoParkPointsIndividual": 0,
-            "autoParkPoints": 0,
-            "autoHivePoints": 0,
-            "dcHivePoints": 26,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 0,
-            "dcParkPointsIndividual": 0,
-            "dcParkPoints": 5,
-            "tips": 1,
-            "swarmRp": 0,
-            "pollinator1Rp": 0,
-            "pollinator2Rp": 0,
-            "autoPoints": 8,
-            "dcPoints": 31,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 0,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 0,
-            "totalPointsNp": 39,
-            "totalPoints": 39
-          },
-          "max": {
-            "autoLeavePointsIndividual": 3,
-            "autoLeavePoints": 6,
-            "autoParkPointsIndividual": 5,
-            "autoParkPoints": 10,
-            "autoHivePoints": 40,
-            "dcHivePoints": 162,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 4,
-            "dcParkPointsIndividual": 5,
-            "dcParkPoints": 10,
-            "tips": 10,
-            "swarmRp": 1,
-            "pollinator1Rp": 1,
-            "pollinator2Rp": 1,
-            "autoPoints": 56,
-            "dcPoints": 173,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 20,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 20,
-            "totalPointsNp": 224,
-            "totalPoints": 244
-          },
-          "dev": {
-            "autoLeavePointsIndividual": 1.118033988749895,
-            "autoLeavePoints": 1.4142135623730951,
-            "autoParkPointsIndividual": 1.8633899812498247,
-            "autoParkPoints": 3.435921354681384,
-            "autoHivePoints": 13.743685418725535,
-            "dcHivePoints": 41.66533331199932,
-            "dcFlowerPoints": 0,
-            "dcGardenPoints": 1.5,
-            "dcParkPointsIndividual": 1.8633899812498245,
-            "dcParkPoints": 2.357022603955158,
-            "tips": 2.6457513110645907,
-            "swarmRp": 0.4714045207910317,
-            "pollinator1Rp": 0.372677996249965,
-            "pollinator2Rp": 0.372677996249965,
-            "autoPoints": 16.479785597310826,
-            "dcPoints": 42.74504519694521,
-            "majorsCommittedPoints": 0,
-            "minorsCommittedPoints": 0,
-            "penaltyPointsCommitted": 0,
-            "majorsByOppPoints": 7.4535599249993,
-            "minorsByOppPoints": 0,
-            "penaltyPointsByOpp": 7.4535599249993,
-            "totalPointsNp": 54.631085981843306,
-            "totalPoints": 61.08373124017738
-          }
-        },
-        "createdAt": "2026-12-06T05:03:05.559Z",
-        "updatedAt": "2026-12-06T19:44:12.848Z"
-      }
-    ]
-  },
+  "scoutEvents": {},
   "scoutFailures": [
-    {
-      "event": "CAABEDKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "CAABEKM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
     {
       "event": "CAABEKM2",
       "error": "HTTP Error 429: Too Many Requests"
@@ -10298,14 +9937,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USCTWOQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USDECLS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USDEWIKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10334,63 +9965,23 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLDBKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USFLFLKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLFLN",
+      "event": "USFLSPN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLFMN",
+      "event": "USFLSWM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLFNM1",
+      "event": "USFLSWM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLFNM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLGCM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLGCM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLJAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLJAS",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNEM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNEM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNIKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORM2B",
+      "event": "USFLTAKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -11502,10 +11093,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMNEADE1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USMNMAN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -11515,14 +11102,6 @@
     },
     {
       "event": "USMNMGQ2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMNMLM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMNMLM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -11554,23 +11133,23 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMNSAQ2",
+      "event": "USMOKSSTLMM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMOKSCAKO",
+      "event": "USMOKSSTLMM4",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMOKSCGKO",
+      "event": "USMOKSSTLMM5",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMOKSKCEM1",
+      "event": "USMOKSSTLNM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USMOKSKCKO",
+      "event": "USMOKSSTLNM10",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12694,14 +12273,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USVTHIQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USVTMAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USWAAGM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -12722,10 +12293,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USWABON1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USWACULT",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -12739,134 +12306,6 @@
     },
     {
       "event": "USWAGIM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAHALT",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAHOM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAHOM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAKEKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWALAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWALAM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWALAM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWALLKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWALOM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWALOM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAMAM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAMAM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWANOM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWANOM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAPALT1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWARIM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWARIM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWASAM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWASAM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWASPM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWASPM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWATUM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWATUM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAWALT",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAWOKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWAWULT",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWIASKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWIBEKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWICLN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWICLN2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWIGBQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USWILCKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12890,7 +12329,15 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USWIMKECM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USWINBQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWINOSLLT",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12898,7 +12345,27 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USWINOSLM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USWINOSLM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWINOSLM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWINOSLM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWINOSLM6",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWISHKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12906,7 +12373,23 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USWVFAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWVMOKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USWYCAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "UZTAQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ZACTKO",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
