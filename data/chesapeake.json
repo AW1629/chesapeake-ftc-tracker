@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-21T07:12:22.597192+00:00",
+  "updatedAt": "2026-12-21T08:54:32.051602+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -8889,6 +8889,26 @@
   "scoutEvents": {},
   "scoutFailures": [
     {
+      "event": "CAABBVM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAABCAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAABCAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAABCYM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAABCYM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "CAABEDKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10377,6 +10397,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USGATM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USGATM4",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10405,79 +10429,27 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USHIUSHIM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USHIUSHIM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USHIUSHIM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USHIUSHIM5",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USHIUSHIM6",
+      "event": "USIAMILKM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USIABEKO",
+      "event": "USIAMILKM4",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USIACFN",
+      "event": "USIAMILKM5",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USIACLKO",
+      "event": "USIAMILKM6",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USIACON",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIACONEM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIACONEM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIACONEM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIACONEM5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIACONEM6",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIACRKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIADAIM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIADAIM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIAIRISM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USIAIRISM3",
+      "event": "USIANOKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12345,7 +12317,23 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXCESAN1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEUCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEUCM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXCEWAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEWAM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12361,95 +12349,55 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXHOSLN",
+      "event": "USTXCEXAM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNOALKO",
+      "event": "USTXCEXAM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNODTQ1",
+      "event": "USTXCEXBM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNOFMKO",
+      "event": "USTXHOHOKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNOFMN1",
+      "event": "USTXHOJM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNOFMN2",
+      "event": "USTXHOJM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNOMCKO",
+      "event": "USTXHOJPM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNOMTQ1",
+      "event": "USTXHOKJM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNONIM1",
+      "event": "USTXHOKJM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNONIM3",
+      "event": "USTXHOKM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNONUAMM1",
+      "event": "USTXHOKM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNONUAMM2",
+      "event": "USTXHOLM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USTXNONUPMM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXNONUPMM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXNOPTN1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXNOPTQ1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXNOPTQ2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXNOWTQ1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXSOEDQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXSOHAQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXSOMIQ1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXWPAMM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USTXWPAMM2",
+      "event": "USTXHOLM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12991,22 +12939,22 @@
       "source": "scout-documented"
     },
     "37705": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "37793": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38226": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38389": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13181,7 +13129,7 @@
       "source": "scout-documented"
     },
     "37623": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13191,12 +13139,12 @@
       "source": "scout-documented"
     },
     "38644": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38778": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13306,7 +13254,7 @@
       "source": "scout-documented"
     },
     "38708": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13396,7 +13344,7 @@
       "source": "scout-documented"
     },
     "38490": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13556,7 +13504,7 @@
       "source": "scout-documented"
     },
     "37599": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13566,7 +13514,7 @@
       "source": "scout-documented"
     },
     "38851": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13761,7 +13709,7 @@
       "source": "scout-documented"
     },
     "38651": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13876,12 +13824,12 @@
       "source": "scout-documented"
     },
     "37452": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38161": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13931,12 +13879,12 @@
       "source": "scout-documented"
     },
     "38033": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38189": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -13976,17 +13924,17 @@
       "source": "scout-documented"
     },
     "37824": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38044": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38529": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -14146,7 +14094,7 @@
       "source": "scout-documented"
     },
     "38147": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -14226,7 +14174,7 @@
       "source": "scout-documented"
     },
     "37491": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -14876,77 +14824,77 @@
       "source": "scout-documented"
     },
     "37730": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "37934": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38257": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38265": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38433": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38487": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38505": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38868": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38901": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "38996": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "39077": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "39439": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "39455": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "39469": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     },
     "39746": {
-      "checked": 1797752816.546197,
+      "checked": 1797843324.137418,
       "avatar": null,
       "source": "scout-documented"
     }
