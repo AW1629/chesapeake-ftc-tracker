@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-29T11:42:18.327901+00:00",
+  "updatedAt": "2026-12-29T12:49:54.751739+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -8889,6 +8889,22 @@
   "scoutEvents": {},
   "scoutFailures": [
     {
+      "event": "CAABBVM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAABCAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAABCAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "CAABCYM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "CAABCYM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -9289,6 +9305,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "MXCHKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "MXCHQ",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -9398,6 +9418,10 @@
     },
     {
       "event": "ROMDM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "ROMDM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -9761,6 +9785,94 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCALAOJS3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALARES",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALASOS1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALASOS2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALASOS3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALAWHS1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALAWHS2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALSLAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCALSWHN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOATQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOBEQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOCLKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOCVM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOCVM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANODUKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOEBHM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOEBHM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOEBM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOEBM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOFRQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOLOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANONEM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCANONEM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -9818,6 +9930,10 @@
     },
     {
       "event": "USCANOSJQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USCANOSJQ3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -9929,6 +10045,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USCHSMOKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USCHSPOQ1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10037,6 +10157,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USFLBRN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USFLDBKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10050,6 +10174,10 @@
     },
     {
       "event": "USFLFMN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USFLFNM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -10089,23 +10217,7 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLNEM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLNIKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORDE",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USFLORKO1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLORM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -10113,31 +10225,11 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLORM2B",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USFLORM2C",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USFLPGKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLROM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USFLROM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLROM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSCM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -10146,82 +10238,6 @@
     },
     {
       "event": "USFLSFM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSFM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSPN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSWM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLSWM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLTAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLTAKO2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USFLWPKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGAATLLT",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGAATLM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGAATLM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGAATLM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGACOKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGACOLM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGACOLM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGACOLM4",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGADM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGADM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGADM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USGADOKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -10338,6 +10354,10 @@
     },
     {
       "event": "USHIUSHIM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USHIUSHIM5",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -10549,6 +10569,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USIAZINM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USIAZINM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10561,7 +10585,91 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USIAZINM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USIAZINM6",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAZINM7",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIAZINM8",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDKIKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDMEKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDMEN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDMEQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USIDMOQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM1H1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM1H2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM2H1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCCM2H2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCHKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM6",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM7",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USILCIM8",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -10730,6 +10838,10 @@
     },
     {
       "event": "USMAAYN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USMABEN",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -11121,6 +11233,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USMIUTM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USMIUTM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -11509,18 +11625,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNCGRN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USNDBIKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USNDFAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USNEGEN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -11533,11 +11637,55 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USNEOMN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNEOMN2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USNHBEQ",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNHWIN",
+      "event": "USNHMAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNHNAN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJBRDE",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJCENM7",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJGLN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJHIKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNJHPN",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNMALKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNMALKO2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USNMALQ",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12169,6 +12317,14 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXCEXBM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXCEXBM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXHOCOKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -12234,6 +12390,10 @@
     },
     {
       "event": "USTXHONAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXHONAM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12325,6 +12485,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USTXSOMIQ1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USTXWPAMM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -12338,6 +12502,10 @@
     },
     {
       "event": "USTXWPEPKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USTXWPEPM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12469,6 +12637,18 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USWAHOM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWAHOM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWAKEKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USWALAKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -12481,7 +12661,51 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USWALLKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USWALOM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWALOM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWAMAM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWAMAM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWANOM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWANOM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWAPALT1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWARIM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWARIM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWASAM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USWASAM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
