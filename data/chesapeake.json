@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "region": "USCHS",
-  "updatedAt": "2026-12-30T13:55:10.185484+00:00",
+  "updatedAt": "2026-12-30T14:47:19.441746+00:00",
   "events": [
     {
       "code": "USCHSABKO",
@@ -9309,6 +9309,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "MXCHQ",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "MXCOQ",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -9769,138 +9773,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USCALAOJKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALAOJS1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALAOJS2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALAOJS3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALARES",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALASOS1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALASOS2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALASOS3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALAWHS1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALAWHS2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALSLAN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCALSWHN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOATQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOBEQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOCLKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOCVM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOCVM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANODUKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOEBHM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOEBHM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOEBM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOEBM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOFRQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOLOQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANONEM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANONEM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOPIKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOPNM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOPNM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANORCKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOROKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOSBM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USCANOSBM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USCANOSJDE1",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10273,6 +10145,10 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USFLSFM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USFLSPN",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -10285,11 +10161,139 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USFLTAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USFLTAKO2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USFLWPKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAATLLT",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAATLM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USGAATLM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "event": "USGAATLM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGACOKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "event": "USGACOLM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGACOLM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGACOLM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGACOLM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGACOLM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGADM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGADM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGADM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGADOKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAGAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAMACM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAMACM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAMACM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAMAKO",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAMWM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAMWM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAMWM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGANM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGANM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGANM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAPDM1",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAPDM2",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAPDM3",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAPDM4",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGAPDM5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "event": "USGATM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -10802,98 +10806,6 @@
     },
     {
       "event": "USKYMUN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USKYNIN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USLAALQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USLABRN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USLAHAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMAAYN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMABEN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMABON",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMABRN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMACHKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMADEN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMAGRN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMANAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMANBN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMANEN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMASHKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMASHQ1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMASPQ1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMAWEN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMAWEN2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMIAAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMIAAQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMIBCKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USMIBCQ",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -11829,10 +11741,6 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNYEXBUKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "event": "USNYEXCOKO",
       "error": "HTTP Error 429: Too Many Requests"
     },
@@ -11865,95 +11773,43 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNYLIBEQ2",
+      "event": "USOKOKCRM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNYNYBRQ1",
+      "event": "USOKOKCRM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNYNYBRQ4",
+      "event": "USOKOKCRM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNYNYBRQ5",
+      "event": "USOKOKDVM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNYNYBRQ6",
+      "event": "USOKOKDVM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USNYNYNYKO",
+      "event": "USOKOKDVM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USOHARKO",
+      "event": "USOKOKHFM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USOHCEN1",
+      "event": "USOKOKHFM2",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USOHCEN2",
+      "event": "USOKOKHFM3",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "event": "USOHCEN3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCEQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCLN",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCLQ",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCOHLT",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCOHM1",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCOHM2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCOHM3",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHCON",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHDAKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHKIKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHLOKO",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHLOKO2",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "event": "USOHLON",
+      "event": "USOKOKHGM1",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -12954,13 +12810,13 @@
       "source": "scout-documented"
     },
     "27163": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27163_5b54a9ee-b80f-41d3-b502-5754467e52d7.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27163_5b54a9ee-b80f-41d3-b502-5754467e52d7",
       "source": "scout-documented"
     },
     "27194": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27194_aaab79ee-5cbb-4dda-8f10-75b7c824924a.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27194_aaab79ee-5cbb-4dda-8f10-75b7c824924a",
       "source": "scout-documented"
     },
     "27662": {
@@ -12969,8 +12825,8 @@
       "source": "scout-documented"
     },
     "30614": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/30614_cac08c49-2e33-4b1d-a72f-e9d2e941d1b2.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/30614_cac08c49-2e33-4b1d-a72f-e9d2e941d1b2",
       "source": "scout-documented"
     },
     "31084": {
@@ -12984,18 +12840,18 @@
       "source": "scout-documented"
     },
     "31864": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31864_d6743953-73d4-4a61-bc43-d66018e3b2b6.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31864_d6743953-73d4-4a61-bc43-d66018e3b2b6",
       "source": "scout-documented"
     },
     "35790": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/35790_7ba95a83-bda9-4dca-bcb1-6e44b4baa2be.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/35790_7ba95a83-bda9-4dca-bcb1-6e44b4baa2be",
       "source": "scout-documented"
     },
     "35826": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/35826_5d70d2ea-1b94-436f-9627-886443d75a50.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/35826_5d70d2ea-1b94-436f-9627-886443d75a50",
       "source": "scout-documented"
     },
     "36150": {
@@ -13004,8 +12860,8 @@
       "source": "scout-documented"
     },
     "36737": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/36737_340e4a56-0962-4f37-bb4e-9bfce7f88d58.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/36737_340e4a56-0962-4f37-bb4e-9bfce7f88d58",
       "source": "scout-documented"
     },
     "36862": {
@@ -13154,8 +13010,8 @@
       "source": "scout-documented"
     },
     "26115": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/26115_a203e19b-54ba-45da-914f-1261ad1ce90a.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/26115_a203e19b-54ba-45da-914f-1261ad1ce90a",
       "source": "scout-documented"
     },
     "26163": {
@@ -13169,18 +13025,18 @@
       "source": "scout-documented"
     },
     "27255": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27255_f5340b54-4a43-4b35-ad95-f87dc30d1c42.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27255_f5340b54-4a43-4b35-ad95-f87dc30d1c42",
       "source": "scout-documented"
     },
     "27377": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27377_af680930-f734-4e15-a7aa-cc8fc81ef6e7.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27377_af680930-f734-4e15-a7aa-cc8fc81ef6e7",
       "source": "scout-documented"
     },
     "27386": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27386_6100f637-764a-434b-971a-95bae68fb19e.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27386_6100f637-764a-434b-971a-95bae68fb19e",
       "source": "scout-documented"
     },
     "27489": {
@@ -13199,18 +13055,18 @@
       "source": "scout-documented"
     },
     "32236": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/32236_4092c636-e136-42d2-8e27-f2f253f253fe.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/32236_4092c636-e136-42d2-8e27-f2f253f253fe",
       "source": "scout-documented"
     },
     "32326": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/32326_74e8c1ef-0087-4af0-8ff8-7ccfb6fb9bfe.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/32326_74e8c1ef-0087-4af0-8ff8-7ccfb6fb9bfe",
       "source": "scout-documented"
     },
     "32395": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/32395_2f458aba-eac0-4f7f-93f1-c207f2caa493.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/32395_2f458aba-eac0-4f7f-93f1-c207f2caa493",
       "source": "scout-documented"
     },
     "34187": {
@@ -13234,8 +13090,8 @@
       "source": "scout-documented"
     },
     "38128": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/38128_473322bd-2132-4e15-9d74-2acfdb4a533c.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/38128_473322bd-2132-4e15-9d74-2acfdb4a533c",
       "source": "scout-documented"
     },
     "38644": {
@@ -13414,8 +13270,8 @@
       "source": "scout-documented"
     },
     "25780": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/25780_dcef6cca-3c60-4eca-8be4-cc6fa5120922.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/25780_dcef6cca-3c60-4eca-8be4-cc6fa5120922",
       "source": "scout-documented"
     },
     "26886": {
@@ -13424,8 +13280,8 @@
       "source": "scout-documented"
     },
     "31071": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31071_62afe71f-543e-4265-9b73-27885fed0fe4.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31071_62afe71f-543e-4265-9b73-27885fed0fe4",
       "source": "scout-documented"
     },
     "35812": {
@@ -13549,8 +13405,8 @@
       "source": "scout-documented"
     },
     "26394": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/26394_c16db6c5-e68f-4ed0-a428-1fe75bdff52e.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/26394_c16db6c5-e68f-4ed0-a428-1fe75bdff52e",
       "source": "scout-documented"
     },
     "26502": {
@@ -13564,13 +13420,13 @@
       "source": "scout-documented"
     },
     "31669": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31669_e2befabc-541d-4657-beb5-3f34ae6d2c8b.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31669_e2befabc-541d-4657-beb5-3f34ae6d2c8b",
       "source": "scout-documented"
     },
     "31711": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31711_135f386b-3a00-42b5-a584-e85477ea18f8.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31711_135f386b-3a00-42b5-a584-e85477ea18f8",
       "source": "scout-documented"
     },
     "31904": {
@@ -13579,8 +13435,8 @@
       "source": "scout-documented"
     },
     "31937": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31937_6f7f4d11-365e-4c17-9cfa-2404919cb35b.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31937_6f7f4d11-365e-4c17-9cfa-2404919cb35b",
       "source": "scout-documented"
     },
     "32188": {
@@ -13609,8 +13465,8 @@
       "source": "scout-documented"
     },
     "37823": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/37823_b197e8bd-026e-4bad-ab76-29d6f1b7563a.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/37823_b197e8bd-026e-4bad-ab76-29d6f1b7563a",
       "source": "scout-documented"
     },
     "38851": {
@@ -13704,8 +13560,8 @@
       "source": "scout-documented"
     },
     "30348": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/30348_765e7e5d-9c48-47a0-8872-8a27c4153c3e.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/30348_765e7e5d-9c48-47a0-8872-8a27c4153c3e",
       "source": "scout-documented"
     },
     "30623": {
@@ -13789,8 +13645,8 @@
       "source": "scout-documented"
     },
     "26079": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/26079_b21832fa-ef44-4652-b8f5-6308532ce9cb.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/26079_b21832fa-ef44-4652-b8f5-6308532ce9cb",
       "source": "scout-documented"
     },
     "30460": {
@@ -13799,13 +13655,13 @@
       "source": "scout-documented"
     },
     "30626": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/30626_a083dec3-ad12-42c0-9086-2fdd292260df.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/30626_a083dec3-ad12-42c0-9086-2fdd292260df",
       "source": "scout-documented"
     },
     "36668": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/36668_1488f8ce-39bd-481d-88b8-6364f996d081.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/36668_1488f8ce-39bd-481d-88b8-6364f996d081",
       "source": "scout-documented"
     },
     "38651": {
@@ -13894,8 +13750,8 @@
       "source": "scout-documented"
     },
     "26309": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/26309_aea15933-673b-473e-abd8-fcf7765a0927.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/26309_aea15933-673b-473e-abd8-fcf7765a0927",
       "source": "scout-documented"
     },
     "26873": {
@@ -13904,18 +13760,18 @@
       "source": "scout-documented"
     },
     "27019": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27019_097fdb91-6ed2-4dad-96f3-59d17bbd7d67.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27019_097fdb91-6ed2-4dad-96f3-59d17bbd7d67",
       "source": "scout-documented"
     },
     "31811": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31811_a543e1a4-3721-4171-91d3-9acf9aeba898.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31811_a543e1a4-3721-4171-91d3-9acf9aeba898",
       "source": "scout-documented"
     },
     "32086": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/32086_46bdfb75-c943-4fd6-9e34-18c1559f6a6f.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/32086_46bdfb75-c943-4fd6-9e34-18c1559f6a6f",
       "source": "scout-documented"
     },
     "35773": {
@@ -13959,8 +13815,8 @@
       "source": "scout-documented"
     },
     "30329": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/30329_c9a9ca9f-8d40-49a3-b2e9-447f5a6a98af.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/30329_c9a9ca9f-8d40-49a3-b2e9-447f5a6a98af",
       "source": "scout-documented"
     },
     "31828": {
@@ -14014,8 +13870,8 @@
       "source": "scout-documented"
     },
     "26073": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/26073_3dcb0313-2428-4f1e-8932-76634e62408f.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/26073_3dcb0313-2428-4f1e-8932-76634e62408f",
       "source": "scout-documented"
     },
     "26650": {
@@ -14109,8 +13965,8 @@
       "source": "scout-documented"
     },
     "27248": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27248_37045fbe-9a95-4c2c-b510-46d102135b3e.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27248_37045fbe-9a95-4c2c-b510-46d102135b3e",
       "source": "scout-documented"
     },
     "31871": {
@@ -14119,8 +13975,8 @@
       "source": "scout-documented"
     },
     "32161": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/32161_5c4bc377-31cc-4962-9f33-06c43a63bae8.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/32161_5c4bc377-31cc-4962-9f33-06c43a63bae8",
       "source": "scout-documented"
     },
     "37149": {
@@ -14134,8 +13990,8 @@
       "source": "scout-documented"
     },
     "30387": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/30387_f6662016-7afd-4eaa-9328-2494abd149c9.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/30387_f6662016-7afd-4eaa-9328-2494abd149c9",
       "source": "scout-documented"
     },
     "30681": {
@@ -14189,7 +14045,7 @@
       "source": "scout-documented"
     },
     "27427": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -14234,8 +14090,8 @@
       "source": "scout-documented"
     },
     "26826": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/26826_678560bd-85b5-42cb-8f06-c06c8ee532ad.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/26826_678560bd-85b5-42cb-8f06-c06c8ee532ad",
       "source": "scout-documented"
     },
     "30736": {
@@ -14244,8 +14100,8 @@
       "source": "scout-documented"
     },
     "31161": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31161_47f34d2f-f9e2-4bdb-912e-6670db747a49.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31161_47f34d2f-f9e2-4bdb-912e-6670db747a49",
       "source": "scout-documented"
     },
     "13270": {
@@ -14254,7 +14110,7 @@
       "source": "scout-documented"
     },
     "27164": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -14269,8 +14125,8 @@
       "source": "scout-documented"
     },
     "35763": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/35763_a7e354e5-f02a-4def-9fb3-95e7dff379e8.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/35763_a7e354e5-f02a-4def-9fb3-95e7dff379e8",
       "source": "scout-documented"
     },
     "37491": {
@@ -14589,8 +14445,8 @@
       "source": "scout-documented"
     },
     "25865": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/25865_c49f815b-b74a-4afc-ba15-b2620f5830b3.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/25865_c49f815b-b74a-4afc-ba15-b2620f5830b3",
       "source": "scout-documented"
     },
     "25958": {
@@ -14649,47 +14505,47 @@
       "source": "scout-documented"
     },
     "27054": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/27054_ffeb5fe3-4d83-46e2-9651-26d39b56cedc.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/27054_ffeb5fe3-4d83-46e2-9651-26d39b56cedc",
       "source": "scout-documented"
     },
     "27083": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
     "27122": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
     "27309": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
     "27321": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
     "27337": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
     "27380": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
     "27403": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
     "27459": {
-      "checked": 1798541244.941777,
+      "checked": 1798642110.56972,
       "avatar": null,
       "source": "scout-documented"
     },
@@ -14754,8 +14610,8 @@
       "source": "scout-documented"
     },
     "31945": {
-      "checked": 1798034158.153687,
-      "avatar": "https://ftcscout-api.mmathijs.nl/avatars/31945_2b4e147d-8d06-4a0f-bda2-1215ce49d4b0.png",
+      "checked": 1798642110.56972,
+      "avatar": "https://event-portal.firstinspires.org/ftc/2027/avatars/composed/31945_2b4e147d-8d06-4a0f-bda2-1215ce49d4b0",
       "source": "scout-documented"
     },
     "32336": {
